@@ -1,0 +1,14 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE ieee.numeric_std.all;
+
+entity top is 
+	Port (
+		inPort : in STD_LOGIC;
+		outPort : out STD_LOGIC);
+end top;
+
+architecture vhdl of top is
+	begin 
+	outPort <= not inPort;
+	end vhdl;

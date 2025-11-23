@@ -1,0 +1,645 @@
+Analysis & Synthesis report for tuto
+Mon Nov 10 18:19:57 2025
+Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. State Machine - |top|top_accel:UUT_accel|currentState
+  9. State Machine - |top|top_accel:UUT_accel|accelero:iacc|currentState
+ 10. User-Specified and Inferred Latches
+ 11. Registers Removed During Synthesis
+ 12. General Register Statistics
+ 13. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 14. Port Connectivity Checks: "aff:iaff"
+ 15. Port Connectivity Checks: "controlVGA:iCtlVga"
+ 16. Port Connectivity Checks: "digit:iDigit"
+ 17. Port Connectivity Checks: "top_accel:UUT_accel|accelero:iacc"
+ 18. Port Connectivity Checks: "top_accel:UUT_accel"
+ 19. Post-Synthesis Netlist Statistics for Top Partition
+ 20. Elapsed Time Per Partition
+ 21. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++--------------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                         ;
++------------------------------------+-------------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Mon Nov 10 18:19:57 2025           ;
+; Quartus Prime Version              ; 24.1std.0 Build 1077 03/04/2025 SC Lite Edition ;
+; Revision Name                      ; tuto                                            ;
+; Top-level Entity Name              ; top                                             ;
+; Family                             ; MAX 10                                          ;
+; Total logic elements               ; 446                                             ;
+;     Total combinational functions  ; 398                                             ;
+;     Dedicated logic registers      ; 161                                             ;
+; Total registers                    ; 161                                             ;
+; Total pins                         ; 72                                              ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 0                                               ;
+; Embedded Multiplier 9-bit elements ; 0                                               ;
+; Total PLLs                         ; 0                                               ;
+; UFM blocks                         ; 0                                               ;
+; ADC blocks                         ; 0                                               ;
++------------------------------------+-------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; 10M50DAF484C7G     ;                    ;
+; Top-level entity name                                            ; top                ; tuto               ;
+; Family name                                                      ; MAX 10             ; Cyclone V          ;
+; Type of Retiming Performed During Resynthesis                    ; Full               ;                    ;
+; Resynthesis Optimization Effort                                  ; Normal             ;                    ;
+; Physical Synthesis Level for Resynthesis                         ; Normal             ;                    ;
+; Use Generated Physical Constraints File                          ; On                 ;                    ;
+; Auto RAM Replacement                                             ; Off                ; On                 ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 24          ;
+; Maximum allowed            ; 16          ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 16          ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.0%      ;
+;     Processors 3-16        ;   0.0%      ;
++----------------------------+-------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                          ;
++----------------------------------+-----------------+-----------------+----------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type       ; File Name with Absolute Path                                   ; Library ;
++----------------------------------+-----------------+-----------------+----------------------------------------------------------------+---------+
+; top_accel.vhd                    ; yes             ; User VHDL File  ; /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd     ;         ;
+; controleurVGA.vhd                ; yes             ; User VHDL File  ; /home/tristan/Documents/ECE/VHDL/Lab/Projet2/controleurVGA.vhd ;         ;
+; aff.vhd                          ; yes             ; User VHDL File  ; /home/tristan/Documents/ECE/VHDL/Lab/Projet2/aff.vhd           ;         ;
+; digit.vhd                        ; yes             ; User VHDL File  ; /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd         ;         ;
+; Accelero.vhd                     ; yes             ; User VHDL File  ; /home/tristan/Documents/ECE/VHDL/Lab/Projet2/Accelero.vhd      ;         ;
+; top.vhd                          ; yes             ; User VHDL File  ; /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd           ;         ;
++----------------------------------+-----------------+-----------------+----------------------------------------------------------------+---------+
+
+
++-----------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary               ;
++---------------------------------------------+-------------+
+; Resource                                    ; Usage       ;
++---------------------------------------------+-------------+
+; Estimated Total logic elements              ; 446         ;
+;                                             ;             ;
+; Total combinational functions               ; 398         ;
+; Logic element usage by number of LUT inputs ;             ;
+;     -- 4 input functions                    ; 96          ;
+;     -- 3 input functions                    ; 134         ;
+;     -- <=2 input functions                  ; 168         ;
+;                                             ;             ;
+; Logic elements by mode                      ;             ;
+;     -- normal mode                          ; 207         ;
+;     -- arithmetic mode                      ; 191         ;
+;                                             ;             ;
+; Total registers                             ; 161         ;
+;     -- Dedicated logic registers            ; 161         ;
+;     -- I/O registers                        ; 0           ;
+;                                             ;             ;
+; I/O pins                                    ; 72          ;
+;                                             ;             ;
+; Embedded Multiplier 9-bit elements          ; 0           ;
+;                                             ;             ;
+; Maximum fan-out node                        ; clk50~input ;
+; Maximum fan-out                             ; 127         ;
+; Total fan-out                               ; 1681        ;
+; Average fan-out                             ; 2.39        ;
++---------------------------------------------+-------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                   ;
++----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------+-------------+--------------+
+; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                    ; Entity Name ; Library Name ;
++----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------+-------------+--------------+
+; |top                       ; 398 (235)           ; 161 (30)                  ; 0           ; 0          ; 0            ; 0       ; 0         ; 72   ; 0            ; 0          ; |top                                   ; top         ; work         ;
+;    |controlVGA:iCtlVga|    ; 81 (81)             ; 55 (55)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|controlVGA:iCtlVga                ; controlVGA  ; work         ;
+;    |top_accel:UUT_accel|   ; 82 (41)             ; 76 (16)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|top_accel:UUT_accel               ; top_accel   ; work         ;
+;       |accelero:iacc|      ; 41 (41)             ; 60 (60)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|top_accel:UUT_accel|accelero:iacc ; accelero    ; work         ;
++----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------+-------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
+Encoding Type:  One-Hot
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |top|top_accel:UUT_accel|currentState                                                                                                                                                                                                                                                                                                      ;
++--------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+
+; Name               ; currentState.WST08 ; currentState.ST08 ; currentState.WST07 ; currentState.ST07 ; currentState.WST06 ; currentState.ST06 ; currentState.WST05 ; currentState.ST05 ; currentState.WST04 ; currentState.ST04 ; currentState.WST03 ; currentState.ST03 ; currentState.WST02 ; currentState.ST02 ; currentState.WST01 ; currentState.ST01 ;
++--------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+
+; currentState.ST01  ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ;
+; currentState.WST01 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 1                  ; 1                 ;
+; currentState.ST02  ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ; 0                  ; 1                 ;
+; currentState.WST02 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 1                  ; 0                 ; 0                  ; 1                 ;
+; currentState.ST03  ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.WST03 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 1                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.ST04  ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.WST04 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 1                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.ST05  ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.WST05 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 1                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.ST06  ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.WST06 ; 0                  ; 0                 ; 0                  ; 0                 ; 1                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.ST07  ; 0                  ; 0                 ; 0                  ; 1                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.WST07 ; 0                  ; 0                 ; 1                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.ST08  ; 0                  ; 1                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
+; currentState.WST08 ; 1                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 0                 ; 0                  ; 1                 ;
++--------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+--------------------+-------------------+
+
+
+Encoding Type:  One-Hot
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |top|top_accel:UUT_accel|accelero:iacc|currentState                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ;
++---------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+---------------------+
+; Name                ; currentState.st35 ; currentState.st34 ; currentState.st33 ; currentState.st32 ; currentState.st31 ; currentState.st30 ; currentState.st29 ; currentState.st28 ; currentState.st27 ; currentState.st26 ; currentState.st25 ; currentState.st24 ; currentState.st23 ; currentState.st22 ; currentState.st21 ; currentState.st20 ; currentState.st19 ; currentState.st18 ; currentState.st17 ; currentState.st16 ; currentState.st15 ; currentState.st14 ; currentState.st13 ; currentState.st12 ; currentState.st11 ; currentState.st10 ; currentState.st09 ; currentState.st08 ; currentState.st07 ; currentState.st06 ; currentState.st05 ; currentState.st04 ; currentState.st03 ; currentState.st02 ; currentState.st01 ; currentState.st00 ; currentState.stIDLE ;
++---------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+---------------------+
+; currentState.stIDLE ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                   ;
+; currentState.st00   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 1                   ;
+; currentState.st01   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 1                   ;
+; currentState.st02   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st03   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st04   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st05   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st06   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st07   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st08   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st09   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st10   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st11   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st12   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st13   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st14   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st15   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st16   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st17   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st18   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st19   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st20   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st21   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st22   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st23   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st24   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st25   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st26   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st27   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st28   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st29   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st30   ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st31   ; 0                 ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st32   ; 0                 ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st33   ; 0                 ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st34   ; 0                 ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
+; currentState.st35   ; 1                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 0                 ; 1                   ;
++---------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+---------------------+
+
+
++---------------------------------------------------------------------------------------------------------------+
+; User-Specified and Inferred Latches                                                                           ;
++-----------------------------------------------------+--------------------------------+------------------------+
+; Latch Name                                          ; Latch Enable Signal            ; Free of Timing Hazards ;
++-----------------------------------------------------+--------------------------------+------------------------+
+; top_accel:UUT_accel|resY1[0]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY1[1]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY1[2]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY1[3]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY1[4]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY1[5]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY1[6]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY1[7]                        ; top_accel:UUT_accel|Selector12 ; yes                    ;
+; top_accel:UUT_accel|resY2[0]                        ; top_accel:UUT_accel|Selector14 ; yes                    ;
+; top_accel:UUT_accel|resY2[1]                        ; top_accel:UUT_accel|Selector14 ; yes                    ;
+; top_accel:UUT_accel|resX2[1]                        ; top_accel:UUT_accel|Selector8  ; yes                    ;
+; top_accel:UUT_accel|resX2[0]                        ; top_accel:UUT_accel|Selector8  ; yes                    ;
+; top_accel:UUT_accel|resX1[7]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; top_accel:UUT_accel|resX1[6]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; top_accel:UUT_accel|resX1[5]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; top_accel:UUT_accel|resX1[4]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; top_accel:UUT_accel|resX1[3]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; top_accel:UUT_accel|resX1[2]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; top_accel:UUT_accel|resX1[1]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; top_accel:UUT_accel|resX1[0]                        ; top_accel:UUT_accel|Selector6  ; yes                    ;
+; Number of user-specified and inferred latches = 20  ;                                ;                        ;
++-----------------------------------------------------+--------------------------------+------------------------+
+Note: All latches listed above may not be present at the end of synthesis due to various synthesis optimizations.
+
+
++-----------------------------------------------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                                                                    ;
++--------------------------------------------------------+--------------------------------------------------------------+
+; Register name                                          ; Reason for Removal                                           ;
++--------------------------------------------------------+--------------------------------------------------------------+
+; top_accel:UUT_accel|accelero:iacc|wvalue_reg[0]        ; Stuck at GND due to stuck port data_in                       ;
+; top_accel:UUT_accel|accelero:iacc|address_reg[6]       ; Stuck at GND due to stuck port data_in                       ;
+; top_accel:UUT_accel|accelero:iacc|wvalue_reg[1,2,4..7] ; Stuck at GND due to stuck port data_in                       ;
+; top_accel:UUT_accel|accelero:iacc|wvalue_reg[3]        ; Merged with top_accel:UUT_accel|accelero:iacc|address_reg[3] ;
+; Total Number of Removed Registers = 9                  ;                                                              ;
++--------------------------------------------------------+--------------------------------------------------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 161   ;
+; Number of registers using Synchronous Clear  ; 18    ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 101   ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 44    ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output      ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------+
+; 3:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |top|controlVGA:iCtlVga|cptv[4] ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |top|muxposX[8]                 ;
+; 13:1               ; 5 bits    ; 40 LEs        ; 40 LEs               ; 0 LEs                  ; No         ; |top|aff:iaff|hex0[0]           ;
+; 13:1               ; 5 bits    ; 40 LEs        ; 40 LEs               ; 0 LEs                  ; No         ; |top|aff:iaff|hex1[0]           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------+
+
+
++----------------------------------------+
+; Port Connectivity Checks: "aff:iaff"   ;
++------+-------+----------+--------------+
+; Port ; Type  ; Severity ; Details      ;
++------+-------+----------+--------------+
+; ch2  ; Input ; Info     ; Stuck at GND ;
+; ch3  ; Input ; Info     ; Stuck at GND ;
+; ch4  ; Input ; Info     ; Stuck at GND ;
+; ch5  ; Input ; Info     ; Stuck at GND ;
++------+-------+----------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "controlVGA:iCtlVga"                                                                                      ;
++-------+-------+----------+----------------------------------------------------------------------------------------------------------+
+; Port  ; Type  ; Severity ; Details                                                                                                  ;
++-------+-------+----------+----------------------------------------------------------------------------------------------------------+
+; blank ; Bidir ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
++-------+-------+----------+----------------------------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "digit:iDigit"                                                                             ;
++------------+--------+----------+-------------------------------------------------------------------------------------+
+; Port       ; Type   ; Severity ; Details                                                                             ;
++------------+--------+----------+-------------------------------------------------------------------------------------+
+; val[1..0]  ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; val[3]     ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; val[2]     ; Input  ; Info     ; Stuck at GND                                                                        ;
+; posx[6..5] ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; posx[9..7] ; Input  ; Info     ; Stuck at GND                                                                        ;
+; posx[4..3] ; Input  ; Info     ; Stuck at GND                                                                        ;
+; posx[1..0] ; Input  ; Info     ; Stuck at GND                                                                        ;
+; posx[2]    ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; posy[6..5] ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; posy[9..7] ; Input  ; Info     ; Stuck at GND                                                                        ;
+; posy[4..3] ; Input  ; Info     ; Stuck at GND                                                                        ;
+; posy[1..0] ; Input  ; Info     ; Stuck at GND                                                                        ;
+; posy[2]    ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; red        ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; green      ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; blue       ; Input  ; Info     ; Stuck at VCC                                                                        ;
+; redout     ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; greenout   ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; blueout    ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "top_accel:UUT_accel|accelero:iacc" ;
++--------------+-------+----------+-----------------------------+
+; Port         ; Type  ; Severity ; Details                     ;
++--------------+-------+----------+-----------------------------+
+; address[6]   ; Input ; Info     ; Stuck at GND                ;
+; wvalue[7..4] ; Input ; Info     ; Stuck at GND                ;
+; wvalue[2..0] ; Input ; Info     ; Stuck at GND                ;
++--------------+-------+----------+-----------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "top_accel:UUT_accel"                                                                       ;
++-------------+--------+----------+-------------------------------------------------------------------------------------+
+; Port        ; Type   ; Severity ; Details                                                                             ;
++-------------+--------+----------+-------------------------------------------------------------------------------------+
+; resx2[7..2] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; resy2[7..2] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++-------------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 72                          ;
+; cycloneiii_ff         ; 161                         ;
+;     CLR               ; 39                          ;
+;     CLR SCLR          ; 18                          ;
+;     ENA CLR           ; 44                          ;
+;     plain             ; 60                          ;
+; cycloneiii_lcell_comb ; 402                         ;
+;     arith             ; 191                         ;
+;         2 data inputs ; 108                         ;
+;         3 data inputs ; 83                          ;
+;     normal            ; 211                         ;
+;         0 data inputs ; 4                           ;
+;         1 data inputs ; 12                          ;
+;         2 data inputs ; 48                          ;
+;         3 data inputs ; 51                          ;
+;         4 data inputs ; 96                          ;
+;                       ;                             ;
+; Max LUT depth         ; 7.80                        ;
+; Average LUT depth     ; 3.91                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:00     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Processing started: Mon Nov 10 18:19:52 2025
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off tuto -c tuto
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 16 of the 24 processors detected
+Info (12021): Found 2 design units, including 1 entities, in source file top_accel.vhd
+    Info (12022): Found design unit 1: top_accel-vhdl File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 18
+    Info (12023): Found entity 1: top_accel File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file controleurVGA.vhd
+    Info (12022): Found design unit 1: controlVGA-rtl File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/controleurVGA.vhd Line: 19
+    Info (12023): Found entity 1: controlVGA File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/controleurVGA.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file aff.vhd
+    Info (12022): Found design unit 1: aff-vhdl File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/aff.vhd Line: 15
+    Info (12023): Found entity 1: aff File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/aff.vhd Line: 8
+Info (12021): Found 2 design units, including 1 entities, in source file digit.vhd
+    Info (12022): Found design unit 1: digit-vhdl File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 47
+    Info (12023): Found entity 1: digit File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 32
+Info (12021): Found 2 design units, including 1 entities, in source file Accelero.vhd
+    Info (12022): Found design unit 1: accelero-vhdl File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/Accelero.vhd Line: 16
+    Info (12023): Found entity 1: accelero File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/Accelero.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file top.vhd
+    Info (12022): Found design unit 1: top-Behavioral File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 37
+    Info (12023): Found entity 1: top File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 5
+Info (12127): Elaborating entity "top" for the top level hierarchy
+Warning (10036): Verilog HDL or VHDL warning at top.vhd(89): object "rHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 89
+Warning (10036): Verilog HDL or VHDL warning at top.vhd(89): object "gHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 89
+Warning (10036): Verilog HDL or VHDL warning at top.vhd(89): object "bHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 89
+Warning (10541): VHDL Signal Declaration warning at top.vhd(107): used implicit default value for signal "score" because signal was never assigned a value or an explicit default value. Use of implicit default value may introduce unintended design optimizations. File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 107
+Info (12128): Elaborating entity "top_accel" for hierarchy "top_accel:UUT_accel" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 129
+Warning (10631): VHDL Process Statement warning at top_accel.vhd(70): inferring latch(es) for signal or variable "resX1", which holds its previous value in one or more paths through the process File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Warning (10631): VHDL Process Statement warning at top_accel.vhd(70): inferring latch(es) for signal or variable "resX2", which holds its previous value in one or more paths through the process File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Warning (10631): VHDL Process Statement warning at top_accel.vhd(70): inferring latch(es) for signal or variable "resY1", which holds its previous value in one or more paths through the process File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Warning (10631): VHDL Process Statement warning at top_accel.vhd(70): inferring latch(es) for signal or variable "resY2", which holds its previous value in one or more paths through the process File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[0]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[1]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[2]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[3]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[4]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[5]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[6]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY2[7]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[0]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[1]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[2]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[3]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[4]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[5]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[6]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resY1[7]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[0]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[1]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[2]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[3]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[4]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[5]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[6]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX2[7]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[0]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[1]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[2]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[3]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[4]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[5]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[6]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (10041): Inferred latch for "resX1[7]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
+Info (12128): Elaborating entity "accelero" for hierarchy "top_accel:UUT_accel|accelero:iacc" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 52
+Info (12128): Elaborating entity "digit" for hierarchy "digit:iDigit" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 270
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(50): used explicit default value for signal "Rom_0" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 50
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(59): used explicit default value for signal "Rom_1" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 59
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(68): used explicit default value for signal "Rom_2" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 68
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(77): used explicit default value for signal "Rom_3" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 77
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(86): used explicit default value for signal "Rom_4" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 86
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(95): used explicit default value for signal "Rom_5" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 95
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(104): used explicit default value for signal "Rom_6" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 104
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(113): used explicit default value for signal "Rom_7" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 113
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(122): used explicit default value for signal "Rom_8" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 122
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(131): used explicit default value for signal "Rom_9" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 131
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(140): used explicit default value for signal "Rom_A" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 140
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(149): used explicit default value for signal "Rom_B" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 149
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(158): used explicit default value for signal "Rom_C" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 158
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(167): used explicit default value for signal "Rom_D" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 167
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(176): used explicit default value for signal "Rom_E" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 176
+Warning (10540): VHDL Signal Declaration warning at digit.vhd(185): used explicit default value for signal "Rom_F" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 185
+Info (12128): Elaborating entity "controlVGA" for hierarchy "controlVGA:iCtlVga" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 286
+Info (12128): Elaborating entity "aff" for hierarchy "aff:iaff" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 302
+Warning (12241): 1 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "hex0top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex0top[1]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex0top[2]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex0top[3]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex0top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex0top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex0top[6]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex0top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex1top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex1top[1]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex1top[2]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex1top[3]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex1top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex1top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex1top[6]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex1top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
+    Warning (13410): Pin "hex2top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex2top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex2top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex2top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex2top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex2top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex2top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex2top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
+    Warning (13410): Pin "hex3top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex3top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex3top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex3top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex3top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex3top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex3top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex3top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
+    Warning (13410): Pin "hex4top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex4top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex4top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex4top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex4top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex4top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex4top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex4top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
+    Warning (13410): Pin "hex5top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex5top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex5top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex5top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex5top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex5top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex5top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex5top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+Info (286030): Timing-Driven Synthesis is running
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 3 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "swiX" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 21
+    Warning (15610): No output dependent on input pin "swiY" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (15610): No output dependent on input pin "swiZ" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+Info (21057): Implemented 527 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 7 input pins
+    Info (21059): Implemented 65 output pins
+    Info (21061): Implemented 455 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 79 warnings
+    Info: Peak virtual memory: 501 megabytes
+    Info: Processing ended: Mon Nov 10 18:19:57 2025
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:14
+
+
