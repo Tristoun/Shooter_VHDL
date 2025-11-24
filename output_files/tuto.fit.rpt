@@ -1,5 +1,5 @@
 Fitter report for tuto
-Mon Nov 10 18:20:03 2025
+Mon Nov 24 01:24:08 2025
 Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
 
 
@@ -67,17 +67,17 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Fitter Summary                                                                       ;
 +------------------------------------+-------------------------------------------------+
-; Fitter Status                      ; Successful - Mon Nov 10 18:20:03 2025           ;
+; Fitter Status                      ; Successful - Mon Nov 24 01:24:08 2025           ;
 ; Quartus Prime Version              ; 24.1std.0 Build 1077 03/04/2025 SC Lite Edition ;
 ; Revision Name                      ; tuto                                            ;
 ; Top-level Entity Name              ; top                                             ;
 ; Family                             ; MAX 10                                          ;
 ; Device                             ; 10M50DAF484C7G                                  ;
 ; Timing Models                      ; Final                                           ;
-; Total logic elements               ; 447 / 49,760 ( < 1 % )                          ;
-;     Total combinational functions  ; 400 / 49,760 ( < 1 % )                          ;
-;     Dedicated logic registers      ; 161 / 49,760 ( < 1 % )                          ;
-; Total registers                    ; 161                                             ;
+; Total logic elements               ; 535 / 49,760 ( 1 % )                            ;
+;     Total combinational functions  ; 485 / 49,760 ( < 1 % )                          ;
+;     Dedicated logic registers      ; 182 / 49,760 ( < 1 % )                          ;
+; Total registers                    ; 182                                             ;
 ; Total pins                         ; 72 / 360 ( 20 % )                               ;
 ; Total virtual pins                 ; 0                                               ;
 ; Total memory bits                  ; 0 / 1,677,312 ( 0 % )                           ;
@@ -153,13 +153,13 @@ on the Quartus Prime software download page.
 ; Number detected on machine ; 24          ;
 ; Maximum allowed            ; 16          ;
 ;                            ;             ;
-; Average used               ; 1.42        ;
+; Average used               ; 1.41        ;
 ; Maximum used               ; 16          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
 ;     Processor 2            ;   2.8%      ;
-;     Processors 3-16        ;   2.8%      ;
+;     Processors 3-16        ;   2.7%      ;
 +----------------------------+-------------+
 
 
@@ -169,8 +169,8 @@ on the Quartus Prime software download page.
 ; Type                ; Total [A + B]      ; From Design Partitions [A] ; From Rapid Recompile [B] ;
 +---------------------+--------------------+----------------------------+--------------------------+
 ; Placement (by node) ;                    ;                            ;                          ;
-;     -- Requested    ; 0.00 % ( 0 / 729 ) ; 0.00 % ( 0 / 729 )         ; 0.00 % ( 0 / 729 )       ;
-;     -- Achieved     ; 0.00 % ( 0 / 729 ) ; 0.00 % ( 0 / 729 )         ; 0.00 % ( 0 / 729 )       ;
+;     -- Requested    ; 0.00 % ( 0 / 835 ) ; 0.00 % ( 0 / 835 )         ; 0.00 % ( 0 / 835 )       ;
+;     -- Achieved     ; 0.00 % ( 0 / 835 ) ; 0.00 % ( 0 / 835 )         ; 0.00 % ( 0 / 835 )       ;
 ;                     ;                    ;                            ;                          ;
 ; Routing (by net)    ;                    ;                            ;                          ;
 ;     -- Requested    ; 0.00 % ( 0 / 0 )   ; 0.00 % ( 0 / 0 )           ; 0.00 % ( 0 / 0 )         ;
@@ -193,7 +193,7 @@ on the Quartus Prime software download page.
 +--------------------------------+-----------------------+-------------------------+-------------------+---------------------+-------+
 ; Partition Name                 ; Preservation Achieved ; Preservation Level Used ; Netlist Type Used ; Preservation Method ; Notes ;
 +--------------------------------+-----------------------+-------------------------+-------------------+---------------------+-------+
-; Top                            ; 0.00 % ( 0 / 713 )    ; N/A                     ; Source File       ; N/A                 ;       ;
+; Top                            ; 0.00 % ( 0 / 819 )    ; N/A                     ; Source File       ; N/A                 ;       ;
 ; hard_block:auto_generated_inst ; 0.00 % ( 0 / 16 )     ; N/A                     ; Source File       ; N/A                 ;       ;
 +--------------------------------+-----------------------+-------------------------+-------------------+---------------------+-------+
 
@@ -209,26 +209,26 @@ The pin-out file can be found in /home/tristan/Documents/ECE/VHDL/Lab/Projet2/ou
 +---------------------------------------------+------------------------+
 ; Resource                                    ; Usage                  ;
 +---------------------------------------------+------------------------+
-; Total logic elements                        ; 447 / 49,760 ( < 1 % ) ;
-;     -- Combinational with no register       ; 286                    ;
-;     -- Register only                        ; 47                     ;
-;     -- Combinational with a register        ; 114                    ;
+; Total logic elements                        ; 535 / 49,760 ( 1 % )   ;
+;     -- Combinational with no register       ; 353                    ;
+;     -- Register only                        ; 50                     ;
+;     -- Combinational with a register        ; 132                    ;
 ;                                             ;                        ;
 ; Logic element usage by number of LUT inputs ;                        ;
-;     -- 4 input functions                    ; 96                     ;
-;     -- 3 input functions                    ; 134                    ;
-;     -- <=2 input functions                  ; 170                    ;
-;     -- Register only                        ; 47                     ;
+;     -- 4 input functions                    ; 123                    ;
+;     -- 3 input functions                    ; 178                    ;
+;     -- <=2 input functions                  ; 184                    ;
+;     -- Register only                        ; 50                     ;
 ;                                             ;                        ;
 ; Logic elements by mode                      ;                        ;
-;     -- normal mode                          ; 209                    ;
-;     -- arithmetic mode                      ; 191                    ;
+;     -- normal mode                          ; 243                    ;
+;     -- arithmetic mode                      ; 242                    ;
 ;                                             ;                        ;
-; Total registers*                            ; 161 / 51,509 ( < 1 % ) ;
-;     -- Dedicated logic registers            ; 161 / 49,760 ( < 1 % ) ;
+; Total registers*                            ; 182 / 51,509 ( < 1 % ) ;
+;     -- Dedicated logic registers            ; 182 / 49,760 ( < 1 % ) ;
 ;     -- I/O registers                        ; 0 / 1,749 ( 0 % )      ;
 ;                                             ;                        ;
-; Total LABs:  partially or completely used   ; 39 / 3,110 ( 1 % )     ;
+; Total LABs:  partially or completely used   ; 45 / 3,110 ( 1 % )     ;
 ; Virtual pins                                ; 0                      ;
 ; I/O pins                                    ; 72 / 360 ( 20 % )      ;
 ;     -- Clock pins                           ; 1 / 8 ( 13 % )         ;
@@ -248,12 +248,12 @@ The pin-out file can be found in /home/tristan/Documents/ECE/VHDL/Lab/Projet2/ou
 ; Remote update blocks                        ; 0 / 1 ( 0 % )          ;
 ; Oscillator blocks                           ; 0 / 1 ( 0 % )          ;
 ; Impedance control blocks                    ; 0 / 1 ( 0 % )          ;
-; Average interconnect usage (total/H/V)      ; 0.4% / 0.3% / 0.5%     ;
-; Peak interconnect usage (total/H/V)         ; 5.7% / 5.6% / 5.8%     ;
-; Maximum fan-out                             ; 123                    ;
-; Highest non-global fan-out                  ; 101                    ;
-; Total fan-out                               ; 1745                   ;
-; Average fan-out                             ; 2.25                   ;
+; Average interconnect usage (total/H/V)      ; 0.4% / 0.4% / 0.5%     ;
+; Peak interconnect usage (total/H/V)         ; 5.9% / 5.3% / 6.9%     ;
+; Maximum fan-out                             ; 144                    ;
+; Highest non-global fan-out                  ; 118                    ;
+; Total fan-out                               ; 2132                   ;
+; Average fan-out                             ; 2.41                   ;
 +---------------------------------------------+------------------------+
 *  Register count does not include registers inside RAM blocks or DSP blocks.
 
@@ -266,26 +266,26 @@ The pin-out file can be found in /home/tristan/Documents/ECE/VHDL/Lab/Projet2/ou
 +---------------------------------------------+-----------------------+--------------------------------+
 ; Difficulty Clustering Region                ; Low                   ; Low                            ;
 ;                                             ;                       ;                                ;
-; Total logic elements                        ; 447 / 49760 ( < 1 % ) ; 0 / 49760 ( 0 % )              ;
-;     -- Combinational with no register       ; 286                   ; 0                              ;
-;     -- Register only                        ; 47                    ; 0                              ;
-;     -- Combinational with a register        ; 114                   ; 0                              ;
+; Total logic elements                        ; 535 / 49760 ( 1 % )   ; 0 / 49760 ( 0 % )              ;
+;     -- Combinational with no register       ; 353                   ; 0                              ;
+;     -- Register only                        ; 50                    ; 0                              ;
+;     -- Combinational with a register        ; 132                   ; 0                              ;
 ;                                             ;                       ;                                ;
 ; Logic element usage by number of LUT inputs ;                       ;                                ;
-;     -- 4 input functions                    ; 96                    ; 0                              ;
-;     -- 3 input functions                    ; 134                   ; 0                              ;
-;     -- <=2 input functions                  ; 170                   ; 0                              ;
-;     -- Register only                        ; 47                    ; 0                              ;
+;     -- 4 input functions                    ; 123                   ; 0                              ;
+;     -- 3 input functions                    ; 178                   ; 0                              ;
+;     -- <=2 input functions                  ; 184                   ; 0                              ;
+;     -- Register only                        ; 50                    ; 0                              ;
 ;                                             ;                       ;                                ;
 ; Logic elements by mode                      ;                       ;                                ;
-;     -- normal mode                          ; 209                   ; 0                              ;
-;     -- arithmetic mode                      ; 191                   ; 0                              ;
+;     -- normal mode                          ; 243                   ; 0                              ;
+;     -- arithmetic mode                      ; 242                   ; 0                              ;
 ;                                             ;                       ;                                ;
-; Total registers                             ; 161                   ; 0                              ;
-;     -- Dedicated logic registers            ; 161 / 49760 ( < 1 % ) ; 0 / 49760 ( 0 % )              ;
+; Total registers                             ; 182                   ; 0                              ;
+;     -- Dedicated logic registers            ; 182 / 49760 ( < 1 % ) ; 0 / 49760 ( 0 % )              ;
 ;     -- I/O registers                        ; 0                     ; 0                              ;
 ;                                             ;                       ;                                ;
-; Total LABs:  partially or completely used   ; 39 / 3110 ( 1 % )     ; 0 / 3110 ( 0 % )               ;
+; Total LABs:  partially or completely used   ; 45 / 3110 ( 1 % )     ; 0 / 3110 ( 0 % )               ;
 ;                                             ;                       ;                                ;
 ; Virtual pins                                ; 0                     ; 0                              ;
 ; I/O pins                                    ; 72                    ; 0                              ;
@@ -303,8 +303,8 @@ The pin-out file can be found in /home/tristan/Documents/ECE/VHDL/Lab/Projet2/ou
 ;     -- Registered Output Connections        ; 0                     ; 0                              ;
 ;                                             ;                       ;                                ;
 ; Internal Connections                        ;                       ;                                ;
-;     -- Total Connections                    ; 1751                  ; 8                              ;
-;     -- Registered Connections               ; 565                   ; 0                              ;
+;     -- Total Connections                    ; 2138                  ; 8                              ;
+;     -- Registered Connections               ; 615                   ; 0                              ;
 ;                                             ;                       ;                                ;
 ; External Connections                        ;                       ;                                ;
 ;     -- Top                                  ; 0                     ; 0                              ;
@@ -337,9 +337,9 @@ The pin-out file can be found in /home/tristan/Documents/ECE/VHDL/Lab/Projet2/ou
 ; Name   ; Pin # ; I/O Bank ; X coordinate ; Y coordinate ; Z coordinate ; Combinational Fan-Out ; Registered Fan-Out ; Global ; Input Register ; Power Up High ; PCI I/O Enabled ; Bus Hold ; Weak Pull Up ; I/O Standard ; Termination Control Block ; Location assigned by ; Slew Rate ;
 +--------+-------+----------+--------------+--------------+--------------+-----------------------+--------------------+--------+----------------+---------------+-----------------+----------+--------------+--------------+---------------------------+----------------------+-----------+
 ; SPI_DI ; V12   ; 4        ; 38           ; 0            ; 21           ; 8                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
-; clk50  ; P11   ; 3        ; 34           ; 0            ; 28           ; 127                   ; 0                  ; yes    ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
-; reset  ; C10   ; 7        ; 51           ; 54           ; 28           ; 101                   ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
-; shoot  ; A7    ; 7        ; 49           ; 54           ; 28           ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
+; clk50  ; P11   ; 3        ; 34           ; 0            ; 28           ; 148                   ; 0                  ; yes    ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
+; reset  ; C10   ; 7        ; 51           ; 54           ; 28           ; 118                   ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
+; shoot  ; A7    ; 7        ; 49           ; 54           ; 28           ; 3                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
 ; swiX   ; C11   ; 7        ; 51           ; 54           ; 21           ; 0                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
 ; swiY   ; D12   ; 7        ; 51           ; 54           ; 0            ; 0                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
 ; swiZ   ; C12   ; 7        ; 54           ; 54           ; 28           ; 0                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ; 0         ;
@@ -1030,10 +1030,11 @@ Note: Pin directions (input, output or bidir) are based on device operating in u
 +----------------------------+-------------+---------------------------+---------------+-------------+------+------------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+------------+----------------------------------------+-------------+--------------+
 ; Compilation Hierarchy Node ; Logic Cells ; Dedicated Logic Registers ; I/O Registers ; Memory Bits ; M9Ks ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; LUT-Only LCs ; Register-Only LCs ; LUT/Register LCs ; ADC blocks ; Full Hierarchy Name                    ; Entity Name ; Library Name ;
 +----------------------------+-------------+---------------------------+---------------+-------------+------+------------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+------------+----------------------------------------+-------------+--------------+
-; |top                       ; 447 (233)   ; 161 (30)                  ; 0 (0)         ; 0           ; 0    ; 1          ; 0            ; 0       ; 0         ; 72   ; 0            ; 286 (202)    ; 47 (0)            ; 114 (34)         ; 0          ; |top                                   ; top         ; work         ;
-;    |controlVGA:iCtlVga|    ; 98 (98)     ; 55 (55)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 43 (43)      ; 13 (13)           ; 42 (42)          ; 0          ; |top|controlVGA:iCtlVga                ; controlVGA  ; work         ;
-;    |top_accel:UUT_accel|   ; 118 (42)    ; 76 (16)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 41 (26)      ; 34 (5)            ; 43 (16)          ; 0          ; |top|top_accel:UUT_accel               ; top_accel   ; work         ;
-;       |accelero:iacc|      ; 76 (76)     ; 60 (60)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 15 (15)      ; 29 (29)           ; 32 (32)          ; 0          ; |top|top_accel:UUT_accel|accelero:iacc ; accelero    ; work         ;
+; |top                       ; 535 (308)   ; 182 (51)                  ; 0 (0)         ; 0           ; 0    ; 1          ; 0            ; 0       ; 0         ; 72   ; 0            ; 353 (255)    ; 50 (0)            ; 132 (55)         ; 0          ; |top                                   ; top         ; work         ;
+;    |aff:iaff|              ; 15 (15)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 15 (15)      ; 0 (0)             ; 0 (0)            ; 0          ; |top|aff:iaff                          ; aff         ; work         ;
+;    |controlVGA:iCtlVga|    ; 98 (98)     ; 55 (55)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 43 (43)      ; 18 (18)           ; 37 (37)          ; 0          ; |top|controlVGA:iCtlVga                ; controlVGA  ; work         ;
+;    |top_accel:UUT_accel|   ; 116 (40)    ; 76 (16)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 40 (24)      ; 32 (4)            ; 44 (18)          ; 0          ; |top|top_accel:UUT_accel               ; top_accel   ; work         ;
+;       |accelero:iacc|      ; 76 (76)     ; 60 (60)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 16 (16)      ; 28 (28)           ; 32 (32)          ; 0          ; |top|top_accel:UUT_accel|accelero:iacc ; accelero    ; work         ;
 +----------------------------+-------------+---------------------------+---------------+-------------+------+------------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+------------+----------------------------------------+-------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -1128,12 +1129,11 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; swiZ                                                         ;                   ;         ;
 ; shoot                                                        ;                   ;         ;
 ;      - controlVGA:iCtlVga|greenComb[0]~0                     ; 0                 ; 6       ;
+;      - shoot_prev                                            ; 0                 ; 6       ;
+;      - mux~0                                                 ; 0                 ; 6       ;
 ; clk50                                                        ;                   ;         ;
 ; reset                                                        ;                   ;         ;
-;      - cptpos[0]                                             ; 0                 ; 6       ;
-;      - cptpos[1]                                             ; 0                 ; 6       ;
-;      - cptpos[2]                                             ; 0                 ; 6       ;
-;      - cptpos[3]                                             ; 0                 ; 6       ;
+;      - score[0]                                              ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|address_reg[0]      ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|address_reg[1]      ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|address_reg[2]      ; 0                 ; 6       ;
@@ -1180,6 +1180,21 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ;      - top_accel:UUT_accel|accelero:iacc|currentState.st31   ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|currentState.st33   ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|currentState.st35   ; 0                 ; 6       ;
+;      - cptpos[3]                                             ; 0                 ; 6       ;
+;      - cptpos[1]                                             ; 0                 ; 6       ;
+;      - timer_sec[0]                                          ; 0                 ; 6       ;
+;      - timer_sec[2]                                          ; 0                 ; 6       ;
+;      - timer_sec[3]                                          ; 0                 ; 6       ;
+;      - timer_sec[4]                                          ; 0                 ; 6       ;
+;      - timer_sec[5]                                          ; 0                 ; 6       ;
+;      - score[1]                                              ; 0                 ; 6       ;
+;      - timer_sec[1]                                          ; 0                 ; 6       ;
+;      - score[2]                                              ; 0                 ; 6       ;
+;      - score[3]                                              ; 0                 ; 6       ;
+;      - score[4]                                              ; 0                 ; 6       ;
+;      - score[5]                                              ; 0                 ; 6       ;
+;      - score[7]                                              ; 0                 ; 6       ;
+;      - score[6]                                              ; 0                 ; 6       ;
 ;      - controlVGA:iCtlVga|cpth[0]                            ; 0                 ; 6       ;
 ;      - controlVGA:iCtlVga|cpth[1]                            ; 0                 ; 6       ;
 ;      - controlVGA:iCtlVga|cpth[2]                            ; 0                 ; 6       ;
@@ -1214,30 +1229,35 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ;      - top_accel:UUT_accel|accelero:iacc|currentState.st22   ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|currentState.st24   ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|currentState.st30   ; 0                 ; 6       ;
+;      - timer_sec[0]~8                                        ; 0                 ; 6       ;
 ;      - controlVGA:iCtlVga|cptv[0]                            ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|accelero:iacc|result_reg[1]~reg0  ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|currentState.WST04                ; 0                 ; 6       ;
+;      - mux[2]~5                                              ; 0                 ; 6       ;
+;      - cptpos[1]~0                                           ; 0                 ; 6       ;
+;      - mux[0]~6                                              ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_reg[0]~reg0  ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|currentState.WST07                ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_reg[7]~reg0  ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|currentState.WST03                ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|currentState.WST06                ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_reg[6]~reg0  ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_reg[5]~reg0  ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_reg[4]~reg0  ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|accelero:iacc|result_reg[1]~reg0  ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|currentState.WST04                ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|currentState.WST03                ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_reg[3]~reg0  ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_reg[2]~reg0  ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|currentState.WST06                ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|currentState.WST07                ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|currentState.WST01                ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|currentState.WST02                ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|currentState.WST08                ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|currentState.WST05                ; 0                 ; 6       ;
+;      - mux_timer~0                                           ; 0                 ; 6       ;
 ; SPI_DI                                                       ;                   ;         ;
-;      - top_accel:UUT_accel|accelero:iacc|result_mux[1]~0     ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|accelero:iacc|result_mux[0]~1     ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|accelero:iacc|result_mux[7]~2     ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|accelero:iacc|result_mux[6]~3     ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|accelero:iacc|result_mux[5]~4     ; 0                 ; 6       ;
-;      - top_accel:UUT_accel|accelero:iacc|result_mux[4]~5     ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|accelero:iacc|result_mux[0]~0     ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|accelero:iacc|result_mux[7]~1     ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|accelero:iacc|result_mux[6]~2     ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|accelero:iacc|result_mux[5]~3     ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|accelero:iacc|result_mux[4]~4     ; 0                 ; 6       ;
+;      - top_accel:UUT_accel|accelero:iacc|result_mux[1]~5     ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_mux[3]~6     ; 0                 ; 6       ;
 ;      - top_accel:UUT_accel|accelero:iacc|result_mux[2]~7     ; 0                 ; 6       ;
 +--------------------------------------------------------------+-------------------+---------+
@@ -1248,19 +1268,23 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +-------------------------------------------------------+--------------------+---------+---------------------------+--------+----------------------+------------------+---------------------------+
 ; Name                                                  ; Location           ; Fan-Out ; Usage                     ; Global ; Global Resource Used ; Global Line Name ; Enable Signal Source Name ;
 +-------------------------------------------------------+--------------------+---------+---------------------------+--------+----------------------+------------------+---------------------------+
+; clk50                                                 ; PIN_P11            ; 144     ; Clock                     ; yes    ; Global Clock         ; GCLK19           ; --                        ;
 ; clk50                                                 ; PIN_P11            ; 5       ; Clock                     ; no     ; --                   ; --               ; --                        ;
-; clk50                                                 ; PIN_P11            ; 123     ; Clock                     ; yes    ; Global Clock         ; GCLK19           ; --                        ;
-; controlVGA:iCtlVga|LessThan3~2                        ; LCCOMB_X47_Y36_N6  ; 19      ; Sync. clear               ; no     ; --                   ; --               ; --                        ;
-; controlVGA:iCtlVga|ckdiv2                             ; FF_X45_Y50_N23     ; 34      ; Clock                     ; yes    ; Global Clock         ; GCLK10           ; --                        ;
-; controlVGA:iCtlVga|cptv[4]~0                          ; LCCOMB_X47_Y38_N14 ; 2       ; Clock enable              ; no     ; --                   ; --               ; --                        ;
-; reset                                                 ; PIN_C10            ; 101     ; Async. clear              ; no     ; --                   ; --               ; --                        ;
-; top_accel:UUT_accel|Selector12~0                      ; LCCOMB_X45_Y42_N28 ; 8       ; Latch enable              ; yes    ; Global Clock         ; GCLK11           ; --                        ;
-; top_accel:UUT_accel|Selector14~0                      ; LCCOMB_X45_Y42_N2  ; 2       ; Latch enable              ; yes    ; Global Clock         ; GCLK12           ; --                        ;
-; top_accel:UUT_accel|Selector6~0                       ; LCCOMB_X45_Y42_N12 ; 8       ; Latch enable              ; yes    ; Global Clock         ; GCLK14           ; --                        ;
-; top_accel:UUT_accel|Selector8~0                       ; LCCOMB_X45_Y42_N30 ; 2       ; Latch enable              ; yes    ; Global Clock         ; GCLK13           ; --                        ;
-; top_accel:UUT_accel|accelero:iacc|LessThan0~2         ; LCCOMB_X47_Y42_N16 ; 45      ; Clock enable, Sync. clear ; no     ; --                   ; --               ; --                        ;
-; top_accel:UUT_accel|accelero:iacc|address_reg[7]~0    ; LCCOMB_X44_Y42_N2  ; 7       ; Clock enable              ; no     ; --                   ; --               ; --                        ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; FF_X45_Y42_N21     ; 20      ; Clock enable              ; no     ; --                   ; --               ; --                        ;
+; controlVGA:iCtlVga|LessThan3~2                        ; LCCOMB_X49_Y36_N26 ; 19      ; Sync. clear               ; no     ; --                   ; --               ; --                        ;
+; controlVGA:iCtlVga|ckdiv2                             ; FF_X45_Y50_N25     ; 34      ; Clock                     ; yes    ; Global Clock         ; GCLK14           ; --                        ;
+; controlVGA:iCtlVga|cptv[0]~0                          ; LCCOMB_X44_Y36_N0  ; 2       ; Clock enable              ; no     ; --                   ; --               ; --                        ;
+; cptpos[1]~0                                           ; LCCOMB_X46_Y39_N8  ; 4       ; Clock enable              ; no     ; --                   ; --               ; --                        ;
+; mux_timer~0                                           ; LCCOMB_X54_Y43_N8  ; 32      ; Sync. clear               ; no     ; --                   ; --               ; --                        ;
+; mux~4                                                 ; LCCOMB_X45_Y39_N12 ; 7       ; Clock enable              ; no     ; --                   ; --               ; --                        ;
+; reset                                                 ; PIN_C10            ; 118     ; Async. clear, Sync. clear ; no     ; --                   ; --               ; --                        ;
+; timer_sec[0]~8                                        ; LCCOMB_X52_Y43_N10 ; 6       ; Clock enable              ; no     ; --                   ; --               ; --                        ;
+; top_accel:UUT_accel|Selector12~0                      ; LCCOMB_X45_Y50_N16 ; 8       ; Latch enable              ; yes    ; Global Clock         ; GCLK11           ; --                        ;
+; top_accel:UUT_accel|Selector14~0                      ; LCCOMB_X45_Y50_N14 ; 2       ; Latch enable              ; yes    ; Global Clock         ; GCLK12           ; --                        ;
+; top_accel:UUT_accel|Selector6~0                       ; LCCOMB_X45_Y50_N2  ; 8       ; Latch enable              ; yes    ; Global Clock         ; GCLK13           ; --                        ;
+; top_accel:UUT_accel|Selector8~0                       ; LCCOMB_X45_Y50_N0  ; 2       ; Latch enable              ; yes    ; Global Clock         ; GCLK10           ; --                        ;
+; top_accel:UUT_accel|accelero:iacc|LessThan0~2         ; LCCOMB_X46_Y42_N4  ; 45      ; Clock enable, Sync. clear ; no     ; --                   ; --               ; --                        ;
+; top_accel:UUT_accel|accelero:iacc|address_reg[7]~0    ; LCCOMB_X46_Y50_N28 ; 7       ; Clock enable              ; no     ; --                   ; --               ; --                        ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; FF_X45_Y50_N23     ; 20      ; Clock enable              ; no     ; --                   ; --               ; --                        ;
 +-------------------------------------------------------+--------------------+---------+---------------------------+--------+----------------------+------------------+---------------------------+
 
 
@@ -1269,12 +1293,12 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------+--------------------+---------+--------------------------------------+----------------------+------------------+---------------------------+
 ; Name                             ; Location           ; Fan-Out ; Fan-Out Using Intentional Clock Skew ; Global Resource Used ; Global Line Name ; Enable Signal Source Name ;
 +----------------------------------+--------------------+---------+--------------------------------------+----------------------+------------------+---------------------------+
-; clk50                            ; PIN_P11            ; 123     ; 11                                   ; Global Clock         ; GCLK19           ; --                        ;
-; controlVGA:iCtlVga|ckdiv2        ; FF_X45_Y50_N23     ; 34      ; 13                                   ; Global Clock         ; GCLK10           ; --                        ;
-; top_accel:UUT_accel|Selector12~0 ; LCCOMB_X45_Y42_N28 ; 8       ; 0                                    ; Global Clock         ; GCLK11           ; --                        ;
-; top_accel:UUT_accel|Selector14~0 ; LCCOMB_X45_Y42_N2  ; 2       ; 0                                    ; Global Clock         ; GCLK12           ; --                        ;
-; top_accel:UUT_accel|Selector6~0  ; LCCOMB_X45_Y42_N12 ; 8       ; 0                                    ; Global Clock         ; GCLK14           ; --                        ;
-; top_accel:UUT_accel|Selector8~0  ; LCCOMB_X45_Y42_N30 ; 2       ; 0                                    ; Global Clock         ; GCLK13           ; --                        ;
+; clk50                            ; PIN_P11            ; 144     ; 10                                   ; Global Clock         ; GCLK19           ; --                        ;
+; controlVGA:iCtlVga|ckdiv2        ; FF_X45_Y50_N25     ; 34      ; 13                                   ; Global Clock         ; GCLK14           ; --                        ;
+; top_accel:UUT_accel|Selector12~0 ; LCCOMB_X45_Y50_N16 ; 8       ; 0                                    ; Global Clock         ; GCLK11           ; --                        ;
+; top_accel:UUT_accel|Selector14~0 ; LCCOMB_X45_Y50_N14 ; 2       ; 0                                    ; Global Clock         ; GCLK12           ; --                        ;
+; top_accel:UUT_accel|Selector6~0  ; LCCOMB_X45_Y50_N2  ; 8       ; 0                                    ; Global Clock         ; GCLK13           ; --                        ;
+; top_accel:UUT_accel|Selector8~0  ; LCCOMB_X45_Y50_N0  ; 2       ; 0                                    ; Global Clock         ; GCLK10           ; --                        ;
 +----------------------------------+--------------------+---------+--------------------------------------+----------------------+------------------+---------------------------+
 
 
@@ -1283,38 +1307,38 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +-----------------------+-------------------------+
 ; Routing Resource Type ; Usage                   ;
 +-----------------------+-------------------------+
-; Block interconnects   ; 605 / 148,641 ( < 1 % ) ;
-; C16 interconnects     ; 35 / 5,382 ( < 1 % )    ;
-; C4 interconnects      ; 417 / 106,704 ( < 1 % ) ;
-; Direct links          ; 135 / 148,641 ( < 1 % ) ;
+; Block interconnects   ; 694 / 148,641 ( < 1 % ) ;
+; C16 interconnects     ; 47 / 5,382 ( < 1 % )    ;
+; C4 interconnects      ; 451 / 106,704 ( < 1 % ) ;
+; Direct links          ; 142 / 148,641 ( < 1 % ) ;
 ; Global clocks         ; 6 / 20 ( 30 % )         ;
-; Local interconnects   ; 186 / 49,760 ( < 1 % )  ;
+; Local interconnects   ; 229 / 49,760 ( < 1 % )  ;
 ; NSLEEPs               ; 0 / 500 ( 0 % )         ;
-; R24 interconnects     ; 26 / 5,406 ( < 1 % )    ;
-; R4 interconnects      ; 429 / 147,764 ( < 1 % ) ;
+; R24 interconnects     ; 39 / 5,406 ( < 1 % )    ;
+; R4 interconnects      ; 444 / 147,764 ( < 1 % ) ;
 +-----------------------+-------------------------+
 
 
 +----------------------------------------------------------------------------+
 ; LAB Logic Elements                                                         ;
 +---------------------------------------------+------------------------------+
-; Number of Logic Elements  (Average = 11.46) ; Number of LABs  (Total = 39) ;
+; Number of Logic Elements  (Average = 11.89) ; Number of LABs  (Total = 45) ;
 +---------------------------------------------+------------------------------+
-; 1                                           ; 4                            ;
-; 2                                           ; 3                            ;
-; 3                                           ; 1                            ;
+; 1                                           ; 3                            ;
+; 2                                           ; 1                            ;
+; 3                                           ; 0                            ;
 ; 4                                           ; 1                            ;
-; 5                                           ; 0                            ;
+; 5                                           ; 2                            ;
 ; 6                                           ; 0                            ;
-; 7                                           ; 1                            ;
-; 8                                           ; 0                            ;
-; 9                                           ; 1                            ;
-; 10                                          ; 1                            ;
-; 11                                          ; 2                            ;
+; 7                                           ; 3                            ;
+; 8                                           ; 1                            ;
+; 9                                           ; 3                            ;
+; 10                                          ; 2                            ;
+; 11                                          ; 1                            ;
 ; 12                                          ; 0                            ;
-; 13                                          ; 4                            ;
+; 13                                          ; 3                            ;
 ; 14                                          ; 2                            ;
-; 15                                          ; 2                            ;
+; 15                                          ; 6                            ;
 ; 16                                          ; 17                           ;
 +---------------------------------------------+------------------------------+
 
@@ -1322,11 +1346,12 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +-------------------------------------------------------------------+
 ; LAB-wide Signals                                                  ;
 +------------------------------------+------------------------------+
-; LAB-wide Signals  (Average = 1.41) ; Number of LABs  (Total = 39) ;
+; LAB-wide Signals  (Average = 1.22) ; Number of LABs  (Total = 45) ;
 +------------------------------------+------------------------------+
-; 1 Async. clear                     ; 20                           ;
-; 1 Clock                            ; 27                           ;
-; 1 Clock enable                     ; 4                            ;
+; 1 Async. clear                     ; 16                           ;
+; 1 Clock                            ; 25                           ;
+; 1 Clock enable                     ; 6                            ;
+; 1 Sync. clear                      ; 4                            ;
 ; 2 Clock enables                    ; 1                            ;
 ; 2 Clocks                           ; 3                            ;
 +------------------------------------+------------------------------+
@@ -1335,104 +1360,103 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +-----------------------------------------------------------------------------+
 ; LAB Signals Sourced                                                         ;
 +----------------------------------------------+------------------------------+
-; Number of Signals Sourced  (Average = 13.62) ; Number of LABs  (Total = 39) ;
+; Number of Signals Sourced  (Average = 13.49) ; Number of LABs  (Total = 45) ;
 +----------------------------------------------+------------------------------+
 ; 0                                            ; 0                            ;
-; 1                                            ; 5                            ;
-; 2                                            ; 2                            ;
-; 3                                            ; 2                            ;
-; 4                                            ; 1                            ;
+; 1                                            ; 6                            ;
+; 2                                            ; 0                            ;
+; 3                                            ; 0                            ;
+; 4                                            ; 2                            ;
 ; 5                                            ; 2                            ;
-; 6                                            ; 1                            ;
-; 7                                            ; 1                            ;
-; 8                                            ; 0                            ;
-; 9                                            ; 2                            ;
+; 6                                            ; 2                            ;
+; 7                                            ; 3                            ;
+; 8                                            ; 1                            ;
+; 9                                            ; 6                            ;
 ; 10                                           ; 1                            ;
-; 11                                           ; 1                            ;
-; 12                                           ; 2                            ;
+; 11                                           ; 3                            ;
+; 12                                           ; 0                            ;
 ; 13                                           ; 0                            ;
 ; 14                                           ; 0                            ;
-; 15                                           ; 0                            ;
-; 16                                           ; 4                            ;
+; 15                                           ; 2                            ;
+; 16                                           ; 2                            ;
 ; 17                                           ; 1                            ;
 ; 18                                           ; 0                            ;
-; 19                                           ; 2                            ;
-; 20                                           ; 0                            ;
-; 21                                           ; 0                            ;
-; 22                                           ; 4                            ;
-; 23                                           ; 0                            ;
-; 24                                           ; 2                            ;
-; 25                                           ; 0                            ;
-; 26                                           ; 2                            ;
-; 27                                           ; 0                            ;
-; 28                                           ; 1                            ;
+; 19                                           ; 1                            ;
+; 20                                           ; 1                            ;
+; 21                                           ; 1                            ;
+; 22                                           ; 0                            ;
+; 23                                           ; 1                            ;
+; 24                                           ; 0                            ;
+; 25                                           ; 1                            ;
+; 26                                           ; 3                            ;
+; 27                                           ; 1                            ;
+; 28                                           ; 0                            ;
 ; 29                                           ; 1                            ;
-; 30                                           ; 1                            ;
+; 30                                           ; 2                            ;
 ; 31                                           ; 0                            ;
-; 32                                           ; 1                            ;
+; 32                                           ; 2                            ;
 +----------------------------------------------+------------------------------+
 
 
 +--------------------------------------------------------------------------------+
 ; LAB Signals Sourced Out                                                        ;
 +-------------------------------------------------+------------------------------+
-; Number of Signals Sourced Out  (Average = 7.85) ; Number of LABs  (Total = 39) ;
+; Number of Signals Sourced Out  (Average = 7.60) ; Number of LABs  (Total = 45) ;
 +-------------------------------------------------+------------------------------+
 ; 0                                               ; 0                            ;
 ; 1                                               ; 7                            ;
 ; 2                                               ; 2                            ;
-; 3                                               ; 1                            ;
-; 4                                               ; 4                            ;
-; 5                                               ; 0                            ;
+; 3                                               ; 3                            ;
+; 4                                               ; 3                            ;
+; 5                                               ; 3                            ;
 ; 6                                               ; 3                            ;
-; 7                                               ; 0                            ;
-; 8                                               ; 1                            ;
-; 9                                               ; 4                            ;
-; 10                                              ; 5                            ;
-; 11                                              ; 1                            ;
-; 12                                              ; 2                            ;
-; 13                                              ; 2                            ;
-; 14                                              ; 3                            ;
-; 15                                              ; 3                            ;
-; 16                                              ; 1                            ;
+; 7                                               ; 4                            ;
+; 8                                               ; 2                            ;
+; 9                                               ; 2                            ;
+; 10                                              ; 1                            ;
+; 11                                              ; 2                            ;
+; 12                                              ; 3                            ;
+; 13                                              ; 1                            ;
+; 14                                              ; 4                            ;
+; 15                                              ; 2                            ;
+; 16                                              ; 3                            ;
 +-------------------------------------------------+------------------------------+
 
 
 +-----------------------------------------------------------------------------+
 ; LAB Distinct Inputs                                                         ;
 +----------------------------------------------+------------------------------+
-; Number of Distinct Inputs  (Average = 13.31) ; Number of LABs  (Total = 39) ;
+; Number of Distinct Inputs  (Average = 13.53) ; Number of LABs  (Total = 45) ;
 +----------------------------------------------+------------------------------+
 ; 0                                            ; 0                            ;
-; 1                                            ; 0                            ;
+; 1                                            ; 1                            ;
 ; 2                                            ; 2                            ;
 ; 3                                            ; 1                            ;
 ; 4                                            ; 2                            ;
-; 5                                            ; 1                            ;
-; 6                                            ; 4                            ;
-; 7                                            ; 0                            ;
+; 5                                            ; 2                            ;
+; 6                                            ; 1                            ;
+; 7                                            ; 1                            ;
 ; 8                                            ; 1                            ;
-; 9                                            ; 1                            ;
-; 10                                           ; 2                            ;
-; 11                                           ; 2                            ;
-; 12                                           ; 1                            ;
-; 13                                           ; 4                            ;
+; 9                                            ; 3                            ;
+; 10                                           ; 1                            ;
+; 11                                           ; 4                            ;
+; 12                                           ; 3                            ;
+; 13                                           ; 1                            ;
 ; 14                                           ; 2                            ;
 ; 15                                           ; 1                            ;
 ; 16                                           ; 1                            ;
-; 17                                           ; 1                            ;
-; 18                                           ; 1                            ;
-; 19                                           ; 0                            ;
-; 20                                           ; 4                            ;
-; 21                                           ; 1                            ;
+; 17                                           ; 2                            ;
+; 18                                           ; 2                            ;
+; 19                                           ; 1                            ;
+; 20                                           ; 5                            ;
+; 21                                           ; 0                            ;
 ; 22                                           ; 1                            ;
 ; 23                                           ; 0                            ;
-; 24                                           ; 0                            ;
-; 25                                           ; 1                            ;
+; 24                                           ; 1                            ;
+; 25                                           ; 0                            ;
 ; 26                                           ; 1                            ;
-; 27                                           ; 1                            ;
-; 28                                           ; 1                            ;
-; 29                                           ; 1                            ;
+; 27                                           ; 0                            ;
+; 28                                           ; 4                            ;
 +----------------------------------------------+------------------------------+
 
 
@@ -1614,9 +1638,9 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +---------------------------+-------------------------------------------------------+-------------------+
 ; Source Clock(s)           ; Destination Clock(s)                                  ; Delay Added in ns ;
 +---------------------------+-------------------------------------------------------+-------------------+
-; clk50                     ; clk50                                                 ; 89.5              ;
-; clk50                     ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 22.0              ;
-; controlVGA:iCtlVga|ckdiv2 ; clk50                                                 ; 13.9              ;
+; clk50                     ; clk50                                                 ; 81.4              ;
+; controlVGA:iCtlVga|ckdiv2 ; clk50                                                 ; 11.4              ;
+; clk50                     ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.7               ;
 +---------------------------+-------------------------------------------------------+-------------------+
 Note: For more information on problematic transfers, consider running the Fitter again with the Optimize hold timing option (Settings Menu) turned off.
 This will disable optimization of problematic paths and expose them for further analysis using the Timing Analyzer.
@@ -1627,54 +1651,51 @@ This will disable optimization of problematic paths and expose them for further 
 +-------------------------------------------------------+-------------------------------------------------------+-------------------+
 ; Source Register                                       ; Destination Register                                  ; Delay Added in ns ;
 +-------------------------------------------------------+-------------------------------------------------------+-------------------+
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; top_accel:UUT_accel|currentState.WST03                ; 4.904             ;
-; controlVGA:iCtlVga|ckdiv2                             ; controlVGA:iCtlVga|ckdiv2                             ; 4.112             ;
-; top_accel:UUT_accel|currentState.WST07                ; top_accel:UUT_accel|currentState.ST08                 ; 4.084             ;
-; top_accel:UUT_accel|currentState.WST04                ; top_accel:UUT_accel|currentState.ST05                 ; 3.869             ;
-; top_accel:UUT_accel|currentState.WST03                ; top_accel:UUT_accel|currentState.ST04                 ; 3.715             ;
-; top_accel:UUT_accel|currentState.WST06                ; top_accel:UUT_accel|currentState.ST07                 ; 3.665             ;
-; top_accel:UUT_accel|currentState.WST08                ; top_accel:UUT_accel|currentState.WST08                ; 2.323             ;
-; top_accel:UUT_accel|currentState.ST05                 ; top_accel:UUT_accel|currentState.WST05                ; 2.323             ;
-; top_accel:UUT_accel|currentState.WST05                ; top_accel:UUT_accel|currentState.WST05                ; 2.323             ;
-; top_accel:UUT_accel|currentState.ST08                 ; top_accel:UUT_accel|currentState.WST08                ; 2.323             ;
-; top_accel:UUT_accel|currentState.ST01                 ; top_accel:UUT_accel|currentState.WST01                ; 2.166             ;
-; top_accel:UUT_accel|currentState.WST01                ; top_accel:UUT_accel|currentState.WST01                ; 2.166             ;
-; top_accel:UUT_accel|currentState.ST02                 ; top_accel:UUT_accel|currentState.WST02                ; 2.135             ;
-; top_accel:UUT_accel|currentState.WST02                ; top_accel:UUT_accel|currentState.WST02                ; 2.135             ;
-; top_accel:UUT_accel|currentState.ST03                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.079             ;
-; top_accel:UUT_accel|currentState.ST04                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.079             ;
-; top_accel:UUT_accel|currentState.ST06                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.079             ;
-; top_accel:UUT_accel|currentState.ST07                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.079             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[1]~reg0  ; top_accel:UUT_accel|resY2[1]                          ; 1.305             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[5]~reg0  ; top_accel:UUT_accel|resY1[5]                          ; 1.251             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[4]~reg0  ; top_accel:UUT_accel|resY1[4]                          ; 1.251             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[7]~reg0  ; top_accel:UUT_accel|resY1[7]                          ; 1.250             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[3]~reg0  ; top_accel:UUT_accel|resY1[3]                          ; 1.250             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[2]~reg0  ; top_accel:UUT_accel|resY1[2]                          ; 1.250             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[6]~reg0  ; top_accel:UUT_accel|resY1[6]                          ; 1.249             ;
-; top_accel:UUT_accel|accelero:iacc|result_reg[0]~reg0  ; top_accel:UUT_accel|resX1[0]                          ; 1.153             ;
-; controlVGA:iCtlVga|cptv[9]                            ; controlVGA:iCtlVga|beamY[9]                           ; 1.078             ;
-; controlVGA:iCtlVga|cpth[9]                            ; controlVGA:iCtlVga|beamX[9]                           ; 0.873             ;
-; controlVGA:iCtlVga|cptv[5]                            ; controlVGA:iCtlVga|beamY[5]                           ; 0.828             ;
-; controlVGA:iCtlVga|cptv[4]                            ; controlVGA:iCtlVga|beamY[4]                           ; 0.807             ;
-; controlVGA:iCtlVga|cptv[8]                            ; controlVGA:iCtlVga|beamY[8]                           ; 0.768             ;
-; controlVGA:iCtlVga|cptv[6]                            ; controlVGA:iCtlVga|beamY[6]                           ; 0.767             ;
-; controlVGA:iCtlVga|cpth[5]                            ; controlVGA:iCtlVga|beamX[5]                           ; 0.745             ;
-; controlVGA:iCtlVga|cpth[6]                            ; controlVGA:iCtlVga|beamX[6]                           ; 0.739             ;
-; controlVGA:iCtlVga|cpth[8]                            ; controlVGA:iCtlVga|beamX[8]                           ; 0.738             ;
-; controlVGA:iCtlVga|cpth[7]                            ; controlVGA:iCtlVga|beamX[7]                           ; 0.738             ;
-; controlVGA:iCtlVga|cptv[7]                            ; controlVGA:iCtlVga|beamY[7]                           ; 0.737             ;
-; controlVGA:iCtlVga|cptv[3]                            ; controlVGA:iCtlVga|beamY[3]                           ; 0.736             ;
-; controlVGA:iCtlVga|cptv[2]                            ; controlVGA:iCtlVga|beamY[3]                           ; 0.693             ;
-; controlVGA:iCtlVga|cptv[0]                            ; controlVGA:iCtlVga|beamY[0]                           ; 0.631             ;
-; controlVGA:iCtlVga|cpth[0]                            ; controlVGA:iCtlVga|beamX[0]                           ; 0.585             ;
-; controlVGA:iCtlVga|cptv[1]                            ; controlVGA:iCtlVga|beamY[1]                           ; 0.538             ;
-; controlVGA:iCtlVga|cpth[4]                            ; controlVGA:iCtlVga|beamX[4]                           ; 0.456             ;
-; controlVGA:iCtlVga|cpth[3]                            ; controlVGA:iCtlVga|beamX[3]                           ; 0.388             ;
-; controlVGA:iCtlVga|cpth[2]                            ; controlVGA:iCtlVga|beamX[2]                           ; 0.325             ;
-; controlVGA:iCtlVga|cpth[1]                            ; controlVGA:iCtlVga|beamX[2]                           ; 0.284             ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; top_accel:UUT_accel|currentState.WST06                ; 4.674             ;
+; top_accel:UUT_accel|currentState.WST07                ; top_accel:UUT_accel|currentState.ST08                 ; 3.673             ;
+; top_accel:UUT_accel|currentState.WST04                ; top_accel:UUT_accel|currentState.ST05                 ; 3.422             ;
+; controlVGA:iCtlVga|ckdiv2                             ; controlVGA:iCtlVga|ckdiv2                             ; 3.411             ;
+; top_accel:UUT_accel|currentState.WST03                ; top_accel:UUT_accel|currentState.ST04                 ; 3.361             ;
+; top_accel:UUT_accel|currentState.WST06                ; top_accel:UUT_accel|currentState.ST07                 ; 3.279             ;
+; top_accel:UUT_accel|currentState.WST05                ; top_accel:UUT_accel|currentState.WST05                ; 2.117             ;
+; top_accel:UUT_accel|currentState.ST05                 ; top_accel:UUT_accel|currentState.WST05                ; 2.117             ;
+; top_accel:UUT_accel|currentState.ST01                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.076             ;
+; top_accel:UUT_accel|currentState.ST06                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.066             ;
+; top_accel:UUT_accel|currentState.ST02                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.066             ;
+; top_accel:UUT_accel|currentState.ST03                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.066             ;
+; top_accel:UUT_accel|currentState.ST04                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.066             ;
+; top_accel:UUT_accel|currentState.ST07                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.066             ;
+; top_accel:UUT_accel|currentState.ST08                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 2.066             ;
+; top_accel:UUT_accel|currentState.WST02                ; top_accel:UUT_accel|currentState.WST02                ; 1.951             ;
+; top_accel:UUT_accel|currentState.WST08                ; top_accel:UUT_accel|currentState.WST08                ; 1.951             ;
+; top_accel:UUT_accel|currentState.WST01                ; top_accel:UUT_accel|currentState.WST01                ; 1.908             ;
+; controlVGA:iCtlVga|cptv[9]                            ; controlVGA:iCtlVga|beamY[9]                           ; 1.309             ;
+; controlVGA:iCtlVga|cpth[9]                            ; controlVGA:iCtlVga|beamX[9]                           ; 0.951             ;
+; controlVGA:iCtlVga|cptv[5]                            ; controlVGA:iCtlVga|beamY[5]                           ; 0.693             ;
+; controlVGA:iCtlVga|cpth[5]                            ; controlVGA:iCtlVga|beamX[5]                           ; 0.662             ;
+; controlVGA:iCtlVga|cptv[4]                            ; controlVGA:iCtlVga|beamY[4]                           ; 0.651             ;
+; controlVGA:iCtlVga|cptv[8]                            ; controlVGA:iCtlVga|beamY[8]                           ; 0.609             ;
+; controlVGA:iCtlVga|cptv[6]                            ; controlVGA:iCtlVga|beamY[6]                           ; 0.609             ;
+; controlVGA:iCtlVga|cpth[7]                            ; controlVGA:iCtlVga|beamX[7]                           ; 0.603             ;
+; controlVGA:iCtlVga|cpth[8]                            ; controlVGA:iCtlVga|beamX[8]                           ; 0.602             ;
+; controlVGA:iCtlVga|cpth[6]                            ; controlVGA:iCtlVga|beamX[6]                           ; 0.602             ;
+; controlVGA:iCtlVga|cptv[7]                            ; controlVGA:iCtlVga|beamY[7]                           ; 0.602             ;
+; controlVGA:iCtlVga|cptv[3]                            ; controlVGA:iCtlVga|beamY[3]                           ; 0.593             ;
+; controlVGA:iCtlVga|cptv[0]                            ; controlVGA:iCtlVga|beamY[0]                           ; 0.574             ;
+; controlVGA:iCtlVga|cptv[2]                            ; controlVGA:iCtlVga|beamY[3]                           ; 0.550             ;
+; controlVGA:iCtlVga|cptv[1]                            ; controlVGA:iCtlVga|beamY[1]                           ; 0.463             ;
+; top_accel:UUT_accel|accelero:iacc|result_reg[1]~reg0  ; top_accel:UUT_accel|resY2[1]                          ; 0.444             ;
+; top_accel:UUT_accel|accelero:iacc|result_reg[5]~reg0  ; top_accel:UUT_accel|resY1[5]                          ; 0.407             ;
+; controlVGA:iCtlVga|cpth[4]                            ; controlVGA:iCtlVga|beamX[4]                           ; 0.358             ;
+; controlVGA:iCtlVga|cpth[3]                            ; controlVGA:iCtlVga|beamX[3]                           ; 0.300             ;
+; controlVGA:iCtlVga|cpth[0]                            ; controlVGA:iCtlVga|beamX[0]                           ; 0.288             ;
+; top_accel:UUT_accel|accelero:iacc|result_reg[4]~reg0  ; top_accel:UUT_accel|resY1[4]                          ; 0.279             ;
+; top_accel:UUT_accel|accelero:iacc|result_reg[0]~reg0  ; top_accel:UUT_accel|resX2[0]                          ; 0.261             ;
+; top_accel:UUT_accel|accelero:iacc|result_reg[7]~reg0  ; top_accel:UUT_accel|resY1[7]                          ; 0.257             ;
+; controlVGA:iCtlVga|cpth[2]                            ; controlVGA:iCtlVga|beamX[2]                           ; 0.227             ;
+; controlVGA:iCtlVga|cpth[1]                            ; controlVGA:iCtlVga|beamX[2]                           ; 0.185             ;
 +-------------------------------------------------------+-------------------------------------------------------+-------------------+
-Note: This table only shows the top 46 path(s) that have the largest delay added for hold.
+Note: This table only shows the top 43 path(s) that have the largest delay added for hold.
 
 
 +-----------------+
@@ -1721,13 +1742,13 @@ Info (332144): No user constrained base clocks found in the design
 Info (332143): No user constrained clock uncertainty found in the design. Calling "derive_clock_uncertainty"
 Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
 Info (332130): Timing requirements not specified -- quality metrics such as performance may be sacrificed to reduce compilation time.
-Info (176353): Automatically promoted node clk50~input (placed in PIN P11 (CLK7p, DIFFIO_TX_RX_B20p, DIFFOUT_B20p, High_Speed)) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 8
+Info (176353): Automatically promoted node clk50~input (placed in PIN P11 (CLK7p, DIFFIO_TX_RX_B20p, DIFFOUT_B20p, High_Speed)) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 7
     Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G19
     Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node top_accel:UUT_accel|currentState.WST07 File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 44
+        Info (176357): Destination node top_accel:UUT_accel|currentState.WST06 File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 44
         Info (176357): Destination node top_accel:UUT_accel|currentState.WST04 File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 44
         Info (176357): Destination node top_accel:UUT_accel|currentState.WST03 File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 44
-        Info (176357): Destination node top_accel:UUT_accel|currentState.WST06 File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 44
-        Info (176357): Destination node top_accel:UUT_accel|currentState.WST07 File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 44
 Info (176353): Automatically promoted node controlVGA:iCtlVga|ckdiv2  File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/controleurVGA.vhd Line: 42
     Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
     Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
@@ -1751,7 +1772,7 @@ Info (176353): Automatically promoted node top_accel:UUT_accel|Selector8~0  File
 Info (176233): Starting register packing
 Info (176235): Finished register packing
     Extra Info (176219): No registers were packed into other blocks
-Info (171121): Fitter preparation operations ending: elapsed time is 00:00:00
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:01
 Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
 Info (170189): Fitter placement preparation operations beginning
 Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
@@ -1764,15 +1785,15 @@ Info (170195): Router estimated average interconnect usage is 0% of the availabl
 Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
     Info (170201): Optimizations that may affect the design's routability were skipped
 Info (170194): Fitter routing operations ending: elapsed time is 00:00:01
-Info (11888): Total time spent on timing analysis during the Fitter is 0.19 seconds.
+Info (11888): Total time spent on timing analysis during the Fitter is 0.24 seconds.
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
-Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:00
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
 Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
-    Info: Peak virtual memory: 2113 megabytes
-    Info: Processing ended: Mon Nov 10 18:20:03 2025
+    Info: Peak virtual memory: 2061 megabytes
+    Info: Processing ended: Mon Nov 24 01:24:08 2025
     Info: Elapsed time: 00:00:06
     Info: Total CPU time (on all processors): 00:00:12
 

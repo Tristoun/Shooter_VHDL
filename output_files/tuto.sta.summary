@@ -2,53 +2,53 @@
 Timing Analyzer Summary
 ------------------------------------------------------------
 
-Type  : Slow 1200mV 85C Model Setup 'controlVGA:iCtlVga|ckdiv2'
-Slack : -7.705
-TNS   : -131.316
-
 Type  : Slow 1200mV 85C Model Setup 'clk50'
-Slack : -4.751
-TNS   : -255.755
+Slack : -6.995
+TNS   : -410.175
+
+Type  : Slow 1200mV 85C Model Setup 'controlVGA:iCtlVga|ckdiv2'
+Slack : -6.520
+TNS   : -116.824
 
 Type  : Slow 1200mV 85C Model Setup 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : -1.580
-TNS   : -26.517
-
-Type  : Slow 1200mV 85C Model Hold 'clk50'
-Slack : 0.340
-TNS   : 0.000
+Slack : -1.926
+TNS   : -22.541
 
 Type  : Slow 1200mV 85C Model Hold 'controlVGA:iCtlVga|ckdiv2'
 Slack : 0.340
 TNS   : 0.000
 
+Type  : Slow 1200mV 85C Model Hold 'clk50'
+Slack : 0.341
+TNS   : 0.000
+
 Type  : Slow 1200mV 85C Model Hold 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : 0.673
+Slack : 0.523
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk50'
 Slack : -3.000
-TNS   : -181.181
+TNS   : -210.644
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'controlVGA:iCtlVga|ckdiv2'
 Slack : -1.403
 TNS   : -47.702
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : 0.360
+Slack : 0.393
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Setup 'controlVGA:iCtlVga|ckdiv2'
-Slack : -7.017
-TNS   : -117.323
-
 Type  : Slow 1200mV 0C Model Setup 'clk50'
-Slack : -4.351
-TNS   : -223.550
+Slack : -6.346
+TNS   : -363.846
+
+Type  : Slow 1200mV 0C Model Setup 'controlVGA:iCtlVga|ckdiv2'
+Slack : -5.850
+TNS   : -103.827
 
 Type  : Slow 1200mV 0C Model Setup 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : -1.464
-TNS   : -24.216
+Slack : -1.754
+TNS   : -20.297
 
 Type  : Slow 1200mV 0C Model Hold 'controlVGA:iCtlVga|ckdiv2'
 Slack : 0.305
@@ -59,32 +59,32 @@ Slack : 0.306
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Hold 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : 0.641
+Slack : 0.542
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk50'
 Slack : -3.000
-TNS   : -181.181
+TNS   : -210.644
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'controlVGA:iCtlVga|ckdiv2'
 Slack : -1.403
 TNS   : -47.702
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : 0.326
+Slack : 0.367
 TNS   : 0.000
 
-Type  : Fast 1200mV 0C Model Setup 'controlVGA:iCtlVga|ckdiv2'
-Slack : -2.758
-TNS   : -36.018
-
 Type  : Fast 1200mV 0C Model Setup 'clk50'
-Slack : -1.701
-TNS   : -46.175
+Slack : -2.303
+TNS   : -97.950
+
+Type  : Fast 1200mV 0C Model Setup 'controlVGA:iCtlVga|ckdiv2'
+Slack : -2.040
+TNS   : -28.221
 
 Type  : Fast 1200mV 0C Model Setup 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : -0.110
-TNS   : -0.453
+Slack : -0.284
+TNS   : -0.299
 
 Type  : Fast 1200mV 0C Model Hold 'clk50'
 Slack : 0.148
@@ -95,19 +95,19 @@ Slack : 0.148
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Hold 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : 0.203
+Slack : 0.202
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk50'
 Slack : -3.000
-TNS   : -134.481
+TNS   : -156.071
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'controlVGA:iCtlVga|ckdiv2'
 Slack : -1.000
 TNS   : -34.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'top_accel:UUT_accel|accelero:iacc|currentState.stIDLE'
-Slack : 0.424
+Slack : 0.453
 TNS   : 0.000
 
 ------------------------------------------------------------

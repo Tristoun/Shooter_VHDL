@@ -1,5 +1,5 @@
 Timing Analyzer report for tuto
-Mon Nov 10 18:20:07 2025
+Mon Nov 24 01:24:12 2025
 Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
 
 
@@ -92,15 +92,15 @@ on the Quartus Prime software download page.
 ; Number detected on machine ; 24          ;
 ; Maximum allowed            ; 16          ;
 ;                            ;             ;
-; Average used               ; 1.80        ;
+; Average used               ; 1.73        ;
 ; Maximum used               ; 16          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;   5.5%      ;
-;     Processor 3            ;   5.4%      ;
-;     Processor 4            ;   5.3%      ;
-;     Processors 5-16        ;   5.3%      ;
+;     Processor 2            ;   5.0%      ;
+;     Processor 3            ;   4.9%      ;
+;     Processor 4            ;   4.9%      ;
+;     Processors 5-16        ;   4.8%      ;
 +----------------------------+-------------+
 
 
@@ -120,8 +120,8 @@ on the Quartus Prime software download page.
 +------------+-----------------+---------------------------+------+
 ; Fmax       ; Restricted Fmax ; Clock Name                ; Note ;
 +------------+-----------------+---------------------------+------+
-; 173.88 MHz ; 173.88 MHz      ; clk50                     ;      ;
-; 235.52 MHz ; 235.52 MHz      ; controlVGA:iCtlVga|ckdiv2 ;      ;
+; 125.08 MHz ; 125.08 MHz      ; clk50                     ;      ;
+; 233.92 MHz ; 233.92 MHz      ; controlVGA:iCtlVga|ckdiv2 ;      ;
 +------------+-----------------+---------------------------+------+
 This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
 
@@ -131,9 +131,9 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +-------------------------------------------------------+--------+---------------+
 ; Clock                                                 ; Slack  ; End Point TNS ;
 +-------------------------------------------------------+--------+---------------+
-; controlVGA:iCtlVga|ckdiv2                             ; -7.705 ; -131.316      ;
-; clk50                                                 ; -4.751 ; -255.755      ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -1.580 ; -26.517       ;
+; clk50                                                 ; -6.995 ; -410.175      ;
+; controlVGA:iCtlVga|ckdiv2                             ; -6.520 ; -116.824      ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -1.926 ; -22.541       ;
 +-------------------------------------------------------+--------+---------------+
 
 
@@ -142,9 +142,9 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +-------------------------------------------------------+-------+---------------+
 ; Clock                                                 ; Slack ; End Point TNS ;
 +-------------------------------------------------------+-------+---------------+
-; clk50                                                 ; 0.340 ; 0.000         ;
 ; controlVGA:iCtlVga|ckdiv2                             ; 0.340 ; 0.000         ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.673 ; 0.000         ;
+; clk50                                                 ; 0.341 ; 0.000         ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.523 ; 0.000         ;
 +-------------------------------------------------------+-------+---------------+
 
 
@@ -165,9 +165,9 @@ No paths to report.
 +-------------------------------------------------------+--------+---------------+
 ; Clock                                                 ; Slack  ; End Point TNS ;
 +-------------------------------------------------------+--------+---------------+
-; clk50                                                 ; -3.000 ; -181.181      ;
+; clk50                                                 ; -3.000 ; -210.644      ;
 ; controlVGA:iCtlVga|ckdiv2                             ; -1.403 ; -47.702       ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.360  ; 0.000         ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.393  ; 0.000         ;
 +-------------------------------------------------------+--------+---------------+
 
 
@@ -182,8 +182,8 @@ No synchronizer chains to report.
 +------------+-----------------+---------------------------+------+
 ; Fmax       ; Restricted Fmax ; Clock Name                ; Note ;
 +------------+-----------------+---------------------------+------+
-; 186.88 MHz ; 186.88 MHz      ; clk50                     ;      ;
-; 252.91 MHz ; 252.91 MHz      ; controlVGA:iCtlVga|ckdiv2 ;      ;
+; 136.13 MHz ; 136.13 MHz      ; clk50                     ;      ;
+; 253.61 MHz ; 253.61 MHz      ; controlVGA:iCtlVga|ckdiv2 ;      ;
 +------------+-----------------+---------------------------+------+
 This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
 
@@ -193,9 +193,9 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +-------------------------------------------------------+--------+---------------+
 ; Clock                                                 ; Slack  ; End Point TNS ;
 +-------------------------------------------------------+--------+---------------+
-; controlVGA:iCtlVga|ckdiv2                             ; -7.017 ; -117.323      ;
-; clk50                                                 ; -4.351 ; -223.550      ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -1.464 ; -24.216       ;
+; clk50                                                 ; -6.346 ; -363.846      ;
+; controlVGA:iCtlVga|ckdiv2                             ; -5.850 ; -103.827      ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -1.754 ; -20.297       ;
 +-------------------------------------------------------+--------+---------------+
 
 
@@ -206,7 +206,7 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +-------------------------------------------------------+-------+---------------+
 ; controlVGA:iCtlVga|ckdiv2                             ; 0.305 ; 0.000         ;
 ; clk50                                                 ; 0.306 ; 0.000         ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.641 ; 0.000         ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.542 ; 0.000         ;
 +-------------------------------------------------------+-------+---------------+
 
 
@@ -227,9 +227,9 @@ No paths to report.
 +-------------------------------------------------------+--------+---------------+
 ; Clock                                                 ; Slack  ; End Point TNS ;
 +-------------------------------------------------------+--------+---------------+
-; clk50                                                 ; -3.000 ; -181.181      ;
+; clk50                                                 ; -3.000 ; -210.644      ;
 ; controlVGA:iCtlVga|ckdiv2                             ; -1.403 ; -47.702       ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.326  ; 0.000         ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.367  ; 0.000         ;
 +-------------------------------------------------------+--------+---------------+
 
 
@@ -244,9 +244,9 @@ No synchronizer chains to report.
 +-------------------------------------------------------+--------+---------------+
 ; Clock                                                 ; Slack  ; End Point TNS ;
 +-------------------------------------------------------+--------+---------------+
-; controlVGA:iCtlVga|ckdiv2                             ; -2.758 ; -36.018       ;
-; clk50                                                 ; -1.701 ; -46.175       ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -0.110 ; -0.453        ;
+; clk50                                                 ; -2.303 ; -97.950       ;
+; controlVGA:iCtlVga|ckdiv2                             ; -2.040 ; -28.221       ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -0.284 ; -0.299        ;
 +-------------------------------------------------------+--------+---------------+
 
 
@@ -257,7 +257,7 @@ No synchronizer chains to report.
 +-------------------------------------------------------+-------+---------------+
 ; clk50                                                 ; 0.148 ; 0.000         ;
 ; controlVGA:iCtlVga|ckdiv2                             ; 0.148 ; 0.000         ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.203 ; 0.000         ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.202 ; 0.000         ;
 +-------------------------------------------------------+-------+---------------+
 
 
@@ -278,9 +278,9 @@ No paths to report.
 +-------------------------------------------------------+--------+---------------+
 ; Clock                                                 ; Slack  ; End Point TNS ;
 +-------------------------------------------------------+--------+---------------+
-; clk50                                                 ; -3.000 ; -134.481      ;
+; clk50                                                 ; -3.000 ; -156.071      ;
 ; controlVGA:iCtlVga|ckdiv2                             ; -1.000 ; -34.000       ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.424  ; 0.000         ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 0.453  ; 0.000         ;
 +-------------------------------------------------------+--------+---------------+
 
 
@@ -295,14 +295,14 @@ No synchronizer chains to report.
 +--------------------------------------------------------+----------+-------+----------+---------+---------------------+
 ; Clock                                                  ; Setup    ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
 +--------------------------------------------------------+----------+-------+----------+---------+---------------------+
-; Worst-case Slack                                       ; -7.705   ; 0.148 ; N/A      ; N/A     ; -3.000              ;
-;  clk50                                                 ; -4.751   ; 0.148 ; N/A      ; N/A     ; -3.000              ;
-;  controlVGA:iCtlVga|ckdiv2                             ; -7.705   ; 0.148 ; N/A      ; N/A     ; -1.403              ;
-;  top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -1.580   ; 0.203 ; N/A      ; N/A     ; 0.326               ;
-; Design-wide TNS                                        ; -413.588 ; 0.0   ; 0.0      ; 0.0     ; -228.883            ;
-;  clk50                                                 ; -255.755 ; 0.000 ; N/A      ; N/A     ; -181.181            ;
-;  controlVGA:iCtlVga|ckdiv2                             ; -131.316 ; 0.000 ; N/A      ; N/A     ; -47.702             ;
-;  top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -26.517  ; 0.000 ; N/A      ; N/A     ; 0.000               ;
+; Worst-case Slack                                       ; -6.995   ; 0.148 ; N/A      ; N/A     ; -3.000              ;
+;  clk50                                                 ; -6.995   ; 0.148 ; N/A      ; N/A     ; -3.000              ;
+;  controlVGA:iCtlVga|ckdiv2                             ; -6.520   ; 0.148 ; N/A      ; N/A     ; -1.403              ;
+;  top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -1.926   ; 0.202 ; N/A      ; N/A     ; 0.367               ;
+; Design-wide TNS                                        ; -549.54  ; 0.0   ; 0.0      ; 0.0     ; -258.346            ;
+;  clk50                                                 ; -410.175 ; 0.000 ; N/A      ; N/A     ; -210.644            ;
+;  controlVGA:iCtlVga|ckdiv2                             ; -116.824 ; 0.000 ; N/A      ; N/A     ; -47.702             ;
+;  top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; -22.541  ; 0.000 ; N/A      ; N/A     ; 0.000               ;
 +--------------------------------------------------------+----------+-------+----------+---------+---------------------+
 
 
@@ -629,12 +629,12 @@ No synchronizer chains to report.
 +-------------------------------------------------------+-------------------------------------------------------+----------+----------+----------+----------+
 ; From Clock                                            ; To Clock                                              ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
 +-------------------------------------------------------+-------------------------------------------------------+----------+----------+----------+----------+
-; clk50                                                 ; clk50                                                 ; 1376     ; 0        ; 0        ; 0        ;
+; clk50                                                 ; clk50                                                 ; 7676     ; 0        ; 0        ; 0        ;
 ; controlVGA:iCtlVga|ckdiv2                             ; clk50                                                 ; 85       ; 1        ; 0        ; 0        ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; clk50                                                 ; 25       ; 25       ; 0        ; 0        ;
-; clk50                                                 ; controlVGA:iCtlVga|ckdiv2                             ; 2456     ; 0        ; 0        ; 0        ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; clk50                                                 ; 3049     ; 25       ; 0        ; 0        ;
+; clk50                                                 ; controlVGA:iCtlVga|ckdiv2                             ; 2516     ; 0        ; 0        ; 0        ;
 ; controlVGA:iCtlVga|ckdiv2                             ; controlVGA:iCtlVga|ckdiv2                             ; 725      ; 0        ; 0        ; 0        ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; controlVGA:iCtlVga|ckdiv2                             ; 6776     ; 0        ; 0        ; 0        ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; controlVGA:iCtlVga|ckdiv2                             ; 6816     ; 0        ; 0        ; 0        ;
 ; clk50                                                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 20       ; 0        ; 0        ; 0        ;
 +-------------------------------------------------------+-------------------------------------------------------+----------+----------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
@@ -645,12 +645,12 @@ Entries labeled "false path" only account for clock-to-clock false paths and not
 +-------------------------------------------------------+-------------------------------------------------------+----------+----------+----------+----------+
 ; From Clock                                            ; To Clock                                              ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
 +-------------------------------------------------------+-------------------------------------------------------+----------+----------+----------+----------+
-; clk50                                                 ; clk50                                                 ; 1376     ; 0        ; 0        ; 0        ;
+; clk50                                                 ; clk50                                                 ; 7676     ; 0        ; 0        ; 0        ;
 ; controlVGA:iCtlVga|ckdiv2                             ; clk50                                                 ; 85       ; 1        ; 0        ; 0        ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; clk50                                                 ; 25       ; 25       ; 0        ; 0        ;
-; clk50                                                 ; controlVGA:iCtlVga|ckdiv2                             ; 2456     ; 0        ; 0        ; 0        ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; clk50                                                 ; 3049     ; 25       ; 0        ; 0        ;
+; clk50                                                 ; controlVGA:iCtlVga|ckdiv2                             ; 2516     ; 0        ; 0        ; 0        ;
 ; controlVGA:iCtlVga|ckdiv2                             ; controlVGA:iCtlVga|ckdiv2                             ; 725      ; 0        ; 0        ; 0        ;
-; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; controlVGA:iCtlVga|ckdiv2                             ; 6776     ; 0        ; 0        ; 0        ;
+; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; controlVGA:iCtlVga|ckdiv2                             ; 6816     ; 0        ; 0        ; 0        ;
 ; clk50                                                 ; top_accel:UUT_accel|accelero:iacc|currentState.stIDLE ; 20       ; 0        ; 0        ; 0        ;
 +-------------------------------------------------------+-------------------------------------------------------+----------+----------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
@@ -676,9 +676,9 @@ No non-DPA dedicated SERDES Receiver circuitry present in device or used in desi
 ; Illegal Clocks                  ; 0     ; 0    ;
 ; Unconstrained Clocks            ; 0     ; 0    ;
 ; Unconstrained Input Ports       ; 3     ; 3    ;
-; Unconstrained Input Port Paths  ; 113   ; 113  ;
-; Unconstrained Output Ports      ; 17    ; 17   ;
-; Unconstrained Output Port Paths ; 62    ; 62   ;
+; Unconstrained Input Port Paths  ; 172   ; 172  ;
+; Unconstrained Output Ports      ; 31    ; 31   ;
+; Unconstrained Output Port Paths ; 188   ; 188  ;
 +---------------------------------+-------+------+
 
 
@@ -720,6 +720,20 @@ No non-DPA dedicated SERDES Receiver circuitry present in device or used in desi
 ; green[1]    ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; green[2]    ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; green[3]    ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[0]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[1]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[2]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[3]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[4]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[5]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[6]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[0]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[1]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[2]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[3]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[4]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[5]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[6]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; hsync       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; red[0]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; red[1]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
@@ -756,6 +770,20 @@ No non-DPA dedicated SERDES Receiver circuitry present in device or used in desi
 ; green[1]    ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; green[2]    ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; green[3]    ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[0]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[1]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[2]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[3]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[4]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[5]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex0top[6]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[0]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[1]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[2]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[3]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[4]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[5]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex1top[6]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; hsync       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; red[0]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
 ; red[1]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
@@ -771,7 +799,7 @@ No non-DPA dedicated SERDES Receiver circuitry present in device or used in desi
 Info: *******************************************************************
 Info: Running Quartus Prime Timing Analyzer
     Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
-    Info: Processing started: Mon Nov 10 18:20:06 2025
+    Info: Processing started: Mon Nov 24 01:24:11 2025
 Info: Command: quartus_sta tuto -c tuto
 Info: qsta_default_script.tcl version: #1
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
@@ -782,88 +810,88 @@ Warning (335093): The Timing Analyzer is analyzing 20 combinational loops as lat
 Critical Warning (332012): Synopsys Design Constraints File file not found: 'tuto.sdc'. A Synopsys Design Constraints File is required by the Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
 Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
 Info (332105): Deriving Clocks
-    Info (332105): create_clock -period 1.000 -name controlVGA:iCtlVga|ckdiv2 controlVGA:iCtlVga|ckdiv2
     Info (332105): create_clock -period 1.000 -name clk50 clk50
     Info (332105): create_clock -period 1.000 -name top_accel:UUT_accel|accelero:iacc|currentState.stIDLE top_accel:UUT_accel|accelero:iacc|currentState.stIDLE
+    Info (332105): create_clock -period 1.000 -name controlVGA:iCtlVga|ckdiv2 controlVGA:iCtlVga|ckdiv2
 Info (332143): No user constrained clock uncertainty found in the design. Calling "derive_clock_uncertainty"
 Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
 Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
 Info: Analyzing Slow 1200mV 85C Model
 Info: Can't run Report Timing Closure Recommendations. The current device family is not supported.
 Critical Warning (332148): Timing requirements not met
-Info (332146): Worst-case setup slack is -7.705
+Info (332146): Worst-case setup slack is -6.995
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -7.705            -131.316 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):    -4.751            -255.755 clk50 
-    Info (332119):    -1.580             -26.517 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):    -6.995            -410.175 clk50 
+    Info (332119):    -6.520            -116.824 controlVGA:iCtlVga|ckdiv2 
+    Info (332119):    -1.926             -22.541 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info (332146): Worst-case hold slack is 0.340
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):     0.340               0.000 clk50 
     Info (332119):     0.340               0.000 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):     0.673               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):     0.341               0.000 clk50 
+    Info (332119):     0.523               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info (332140): No Recovery paths to report
 Info (332140): No Removal paths to report
 Info (332146): Worst-case minimum pulse width slack is -3.000
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -3.000            -181.181 clk50 
+    Info (332119):    -3.000            -210.644 clk50 
     Info (332119):    -1.403             -47.702 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):     0.360               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):     0.393               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info: Analyzing Slow 1200mV 0C Model
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
 Critical Warning (332148): Timing requirements not met
-Info (332146): Worst-case setup slack is -7.017
+Info (332146): Worst-case setup slack is -6.346
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -7.017            -117.323 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):    -4.351            -223.550 clk50 
-    Info (332119):    -1.464             -24.216 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):    -6.346            -363.846 clk50 
+    Info (332119):    -5.850            -103.827 controlVGA:iCtlVga|ckdiv2 
+    Info (332119):    -1.754             -20.297 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info (332146): Worst-case hold slack is 0.305
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
     Info (332119):     0.305               0.000 controlVGA:iCtlVga|ckdiv2 
     Info (332119):     0.306               0.000 clk50 
-    Info (332119):     0.641               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):     0.542               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info (332140): No Recovery paths to report
 Info (332140): No Removal paths to report
 Info (332146): Worst-case minimum pulse width slack is -3.000
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -3.000            -181.181 clk50 
+    Info (332119):    -3.000            -210.644 clk50 
     Info (332119):    -1.403             -47.702 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):     0.326               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):     0.367               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info: Analyzing Fast 1200mV 0C Model
 Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
 Critical Warning (332148): Timing requirements not met
-Info (332146): Worst-case setup slack is -2.758
+Info (332146): Worst-case setup slack is -2.303
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -2.758             -36.018 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):    -1.701             -46.175 clk50 
-    Info (332119):    -0.110              -0.453 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):    -2.303             -97.950 clk50 
+    Info (332119):    -2.040             -28.221 controlVGA:iCtlVga|ckdiv2 
+    Info (332119):    -0.284              -0.299 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info (332146): Worst-case hold slack is 0.148
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
     Info (332119):     0.148               0.000 clk50 
     Info (332119):     0.148               0.000 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):     0.203               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):     0.202               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info (332140): No Recovery paths to report
 Info (332140): No Removal paths to report
 Info (332146): Worst-case minimum pulse width slack is -3.000
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -3.000            -134.481 clk50 
+    Info (332119):    -3.000            -156.071 clk50 
     Info (332119):    -1.000             -34.000 controlVGA:iCtlVga|ckdiv2 
-    Info (332119):     0.424               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
+    Info (332119):     0.453               0.000 top_accel:UUT_accel|accelero:iacc|currentState.stIDLE 
 Info (332102): Design is not fully constrained for setup requirements
 Info (332102): Design is not fully constrained for hold requirements
 Info: Quartus Prime Timing Analyzer was successful. 0 errors, 6 warnings
-    Info: Peak virtual memory: 645 megabytes
-    Info: Processing ended: Mon Nov 10 18:20:07 2025
+    Info: Peak virtual memory: 695 megabytes
+    Info: Processing ended: Mon Nov 24 01:24:12 2025
     Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:02
 

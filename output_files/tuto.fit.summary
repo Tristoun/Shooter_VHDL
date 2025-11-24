@@ -1,14 +1,14 @@
-Fitter Status : Successful - Mon Nov 10 18:20:03 2025
+Fitter Status : Successful - Mon Nov 24 01:24:08 2025
 Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
 Revision Name : tuto
 Top-level Entity Name : top
 Family : MAX 10
 Device : 10M50DAF484C7G
 Timing Models : Final
-Total logic elements : 447 / 49,760 ( < 1 % )
-    Total combinational functions : 400 / 49,760 ( < 1 % )
-    Dedicated logic registers : 161 / 49,760 ( < 1 % )
-Total registers : 161
+Total logic elements : 535 / 49,760 ( 1 % )
+    Total combinational functions : 485 / 49,760 ( < 1 % )
+    Dedicated logic registers : 182 / 49,760 ( < 1 % )
+Total registers : 182
 Total pins : 72 / 360 ( 20 % )
 Total virtual pins : 0
 Total memory bits : 0 / 1,677,312 ( 0 % )

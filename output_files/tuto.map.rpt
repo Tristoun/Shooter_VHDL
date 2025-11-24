@@ -1,5 +1,5 @@
 Analysis & Synthesis report for tuto
-Mon Nov 10 18:19:57 2025
+Mon Nov 24 01:24:02 2025
 Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
 
 
@@ -53,15 +53,15 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Mon Nov 10 18:19:57 2025           ;
+; Analysis & Synthesis Status        ; Successful - Mon Nov 24 01:24:02 2025           ;
 ; Quartus Prime Version              ; 24.1std.0 Build 1077 03/04/2025 SC Lite Edition ;
 ; Revision Name                      ; tuto                                            ;
 ; Top-level Entity Name              ; top                                             ;
 ; Family                             ; MAX 10                                          ;
-; Total logic elements               ; 446                                             ;
-;     Total combinational functions  ; 398                                             ;
-;     Dedicated logic registers      ; 161                                             ;
-; Total registers                    ; 161                                             ;
+; Total logic elements               ; 532                                             ;
+;     Total combinational functions  ; 483                                             ;
+;     Dedicated logic registers      ; 182                                             ;
+; Total registers                    ; 182                                             ;
 ; Total pins                         ; 72                                              ;
 ; Total virtual pins                 ; 0                                               ;
 ; Total memory bits                  ; 0                                               ;
@@ -199,20 +199,20 @@ on the Quartus Prime software download page.
 +---------------------------------------------+-------------+
 ; Resource                                    ; Usage       ;
 +---------------------------------------------+-------------+
-; Estimated Total logic elements              ; 446         ;
+; Estimated Total logic elements              ; 532         ;
 ;                                             ;             ;
-; Total combinational functions               ; 398         ;
+; Total combinational functions               ; 483         ;
 ; Logic element usage by number of LUT inputs ;             ;
-;     -- 4 input functions                    ; 96          ;
-;     -- 3 input functions                    ; 134         ;
-;     -- <=2 input functions                  ; 168         ;
+;     -- 4 input functions                    ; 123         ;
+;     -- 3 input functions                    ; 178         ;
+;     -- <=2 input functions                  ; 182         ;
 ;                                             ;             ;
 ; Logic elements by mode                      ;             ;
-;     -- normal mode                          ; 207         ;
-;     -- arithmetic mode                      ; 191         ;
+;     -- normal mode                          ; 241         ;
+;     -- arithmetic mode                      ; 242         ;
 ;                                             ;             ;
-; Total registers                             ; 161         ;
-;     -- Dedicated logic registers            ; 161         ;
+; Total registers                             ; 182         ;
+;     -- Dedicated logic registers            ; 182         ;
 ;     -- I/O registers                        ; 0           ;
 ;                                             ;             ;
 ; I/O pins                                    ; 72          ;
@@ -220,9 +220,9 @@ on the Quartus Prime software download page.
 ; Embedded Multiplier 9-bit elements          ; 0           ;
 ;                                             ;             ;
 ; Maximum fan-out node                        ; clk50~input ;
-; Maximum fan-out                             ; 127         ;
-; Total fan-out                               ; 1681        ;
-; Average fan-out                             ; 2.39        ;
+; Maximum fan-out                             ; 148         ;
+; Total fan-out                               ; 2064        ;
+; Average fan-out                             ; 2.55        ;
 +---------------------------------------------+-------------+
 
 
@@ -231,8 +231,9 @@ on the Quartus Prime software download page.
 +----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------+-------------+--------------+
 ; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                    ; Entity Name ; Library Name ;
 +----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------+-------------+--------------+
-; |top                       ; 398 (235)           ; 161 (30)                  ; 0           ; 0          ; 0            ; 0       ; 0         ; 72   ; 0            ; 0          ; |top                                   ; top         ; work         ;
-;    |controlVGA:iCtlVga|    ; 81 (81)             ; 55 (55)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|controlVGA:iCtlVga                ; controlVGA  ; work         ;
+; |top                       ; 483 (309)           ; 182 (51)                  ; 0           ; 0          ; 0            ; 0       ; 0         ; 72   ; 0            ; 0          ; |top                                   ; top         ; work         ;
+;    |aff:iaff|              ; 15 (15)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|aff:iaff                          ; aff         ; work         ;
+;    |controlVGA:iCtlVga|    ; 77 (77)             ; 55 (55)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|controlVGA:iCtlVga                ; controlVGA  ; work         ;
 ;    |top_accel:UUT_accel|   ; 82 (41)             ; 76 (16)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|top_accel:UUT_accel               ; top_accel   ; work         ;
 ;       |accelero:iacc|      ; 41 (41)             ; 60 (60)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|top_accel:UUT_accel|accelero:iacc ; accelero    ; work         ;
 +----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------+-------------+--------------+
@@ -358,12 +359,12 @@ Note: All latches listed above may not be present at the end of synthesis due to
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 161   ;
-; Number of registers using Synchronous Clear  ; 18    ;
+; Total registers                              ; 182   ;
+; Number of registers using Synchronous Clear  ; 58    ;
 ; Number of registers using Synchronous Load   ; 0     ;
-; Number of registers using Asynchronous Clear ; 101   ;
+; Number of registers using Asynchronous Clear ; 105   ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 44    ;
+; Number of registers using Clock Enable       ; 61    ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -373,10 +374,12 @@ Note: All latches listed above may not be present at the end of synthesis due to
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output      ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------+
-; 3:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |top|controlVGA:iCtlVga|cptv[4] ;
-; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |top|muxposX[8]                 ;
-; 13:1               ; 5 bits    ; 40 LEs        ; 40 LEs               ; 0 LEs                  ; No         ; |top|aff:iaff|hex0[0]           ;
-; 13:1               ; 5 bits    ; 40 LEs        ; 40 LEs               ; 0 LEs                  ; No         ; |top|aff:iaff|hex1[0]           ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |top|cptpos[1]                  ;
+; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|timer_sec[0]               ;
+; 3:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |top|controlVGA:iCtlVga|cptv[0] ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |top|muxposY[0]                 ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 6 LEs                ; 0 LEs                  ; No         ; |top|muxposX[0]                 ;
+; 16:1               ; 2 bits    ; 20 LEs        ; 14 LEs               ; 6 LEs                  ; No         ; |top|muxposY[4]                 ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------+
 
 
@@ -455,24 +458,27 @@ Note: All latches listed above may not be present at the end of synthesis due to
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
 ; boundary_port         ; 72                          ;
-; cycloneiii_ff         ; 161                         ;
-;     CLR               ; 39                          ;
+; cycloneiii_ff         ; 182                         ;
+;     CLR               ; 36                          ;
 ;     CLR SCLR          ; 18                          ;
-;     ENA CLR           ; 44                          ;
-;     plain             ; 60                          ;
-; cycloneiii_lcell_comb ; 402                         ;
-;     arith             ; 191                         ;
-;         2 data inputs ; 108                         ;
-;         3 data inputs ; 83                          ;
-;     normal            ; 211                         ;
+;     ENA               ; 2                           ;
+;     ENA CLR           ; 51                          ;
+;     ENA SCLR          ; 8                           ;
+;     SCLR              ; 32                          ;
+;     plain             ; 35                          ;
+; cycloneiii_lcell_comb ; 488                         ;
+;     arith             ; 242                         ;
+;         2 data inputs ; 123                         ;
+;         3 data inputs ; 119                         ;
+;     normal            ; 246                         ;
 ;         0 data inputs ; 4                           ;
-;         1 data inputs ; 12                          ;
-;         2 data inputs ; 48                          ;
-;         3 data inputs ; 51                          ;
-;         4 data inputs ; 96                          ;
+;         1 data inputs ; 15                          ;
+;         2 data inputs ; 45                          ;
+;         3 data inputs ; 59                          ;
+;         4 data inputs ; 123                         ;
 ;                       ;                             ;
-; Max LUT depth         ; 7.80                        ;
-; Average LUT depth     ; 3.91                        ;
+; Max LUT depth         ; 6.80                        ;
+; Average LUT depth     ; 3.76                        ;
 +-----------------------+-----------------------------+
 
 
@@ -491,7 +497,7 @@ Note: All latches listed above may not be present at the end of synthesis due to
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
-    Info: Processing started: Mon Nov 10 18:19:52 2025
+    Info: Processing started: Mon Nov 24 01:23:57 2025
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off tuto -c tuto
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 24 processors detected
@@ -511,14 +517,13 @@ Info (12021): Found 2 design units, including 1 entities, in source file Acceler
     Info (12022): Found design unit 1: accelero-vhdl File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/Accelero.vhd Line: 16
     Info (12023): Found entity 1: accelero File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/Accelero.vhd Line: 5
 Info (12021): Found 2 design units, including 1 entities, in source file top.vhd
-    Info (12022): Found design unit 1: top-Behavioral File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 37
+    Info (12022): Found design unit 1: top-vhdl File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
     Info (12023): Found entity 1: top File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 5
 Info (12127): Elaborating entity "top" for the top level hierarchy
-Warning (10036): Verilog HDL or VHDL warning at top.vhd(89): object "rHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 89
-Warning (10036): Verilog HDL or VHDL warning at top.vhd(89): object "gHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 89
-Warning (10036): Verilog HDL or VHDL warning at top.vhd(89): object "bHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 89
-Warning (10541): VHDL Signal Declaration warning at top.vhd(107): used implicit default value for signal "score" because signal was never assigned a value or an explicit default value. Use of implicit default value may introduce unintended design optimizations. File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 107
-Info (12128): Elaborating entity "top_accel" for hierarchy "top_accel:UUT_accel" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 129
+Warning (10036): Verilog HDL or VHDL warning at top.vhd(79): object "rHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 79
+Warning (10036): Verilog HDL or VHDL warning at top.vhd(79): object "gHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 79
+Warning (10036): Verilog HDL or VHDL warning at top.vhd(79): object "bHex" assigned a value but never read File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 79
+Info (12128): Elaborating entity "top_accel" for hierarchy "top_accel:UUT_accel" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 160
 Warning (10631): VHDL Process Statement warning at top_accel.vhd(70): inferring latch(es) for signal or variable "resX1", which holds its previous value in one or more paths through the process File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
 Warning (10631): VHDL Process Statement warning at top_accel.vhd(70): inferring latch(es) for signal or variable "resX2", which holds its previous value in one or more paths through the process File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
 Warning (10631): VHDL Process Statement warning at top_accel.vhd(70): inferring latch(es) for signal or variable "resY1", which holds its previous value in one or more paths through the process File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
@@ -556,7 +561,7 @@ Info (10041): Inferred latch for "resX1[5]" at top_accel.vhd(70) File: /home/tri
 Info (10041): Inferred latch for "resX1[6]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
 Info (10041): Inferred latch for "resX1[7]" at top_accel.vhd(70) File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 70
 Info (12128): Elaborating entity "accelero" for hierarchy "top_accel:UUT_accel|accelero:iacc" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top_accel.vhd Line: 52
-Info (12128): Elaborating entity "digit" for hierarchy "digit:iDigit" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 270
+Info (12128): Elaborating entity "digit" for hierarchy "digit:iDigit" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 278
 Warning (10540): VHDL Signal Declaration warning at digit.vhd(50): used explicit default value for signal "Rom_0" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 50
 Warning (10540): VHDL Signal Declaration warning at digit.vhd(59): used explicit default value for signal "Rom_1" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 59
 Warning (10540): VHDL Signal Declaration warning at digit.vhd(68): used explicit default value for signal "Rom_2" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 68
@@ -573,73 +578,59 @@ Warning (10540): VHDL Signal Declaration warning at digit.vhd(158): used explici
 Warning (10540): VHDL Signal Declaration warning at digit.vhd(167): used explicit default value for signal "Rom_D" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 167
 Warning (10540): VHDL Signal Declaration warning at digit.vhd(176): used explicit default value for signal "Rom_E" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 176
 Warning (10540): VHDL Signal Declaration warning at digit.vhd(185): used explicit default value for signal "Rom_F" because signal was never assigned a value File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/digit.vhd Line: 185
-Info (12128): Elaborating entity "controlVGA" for hierarchy "controlVGA:iCtlVga" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 286
-Info (12128): Elaborating entity "aff" for hierarchy "aff:iaff" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 302
+Info (12128): Elaborating entity "controlVGA" for hierarchy "controlVGA:iCtlVga" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 294
+Info (12128): Elaborating entity "aff" for hierarchy "aff:iaff" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 311
 Warning (12241): 1 hierarchies have connectivity warnings - see the Connectivity Checks report folder
 Warning (13024): Output pins are stuck at VCC or GND
-    Warning (13410): Pin "hex0top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex0top[1]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex0top[2]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex0top[3]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex0top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex0top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex0top[6]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex0top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
-    Warning (13410): Pin "hex1top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex1top[1]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex1top[2]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex1top[3]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex1top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex1top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex1top[6]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex1top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 26
-    Warning (13410): Pin "hex2top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex2top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex2top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex2top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex2top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex2top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex2top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex2top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 27
-    Warning (13410): Pin "hex3top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex3top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex3top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex3top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex3top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex3top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex3top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex3top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 28
-    Warning (13410): Pin "hex4top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex4top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex4top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex4top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex4top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex4top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex4top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex4top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 29
-    Warning (13410): Pin "hex5top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
-    Warning (13410): Pin "hex5top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
-    Warning (13410): Pin "hex5top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
-    Warning (13410): Pin "hex5top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
-    Warning (13410): Pin "hex5top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
-    Warning (13410): Pin "hex5top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
-    Warning (13410): Pin "hex5top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
-    Warning (13410): Pin "hex5top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 30
+    Warning (13410): Pin "hex0top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 20
+    Warning (13410): Pin "hex1top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 21
+    Warning (13410): Pin "hex2top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex2top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex2top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex2top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex2top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex2top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex2top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex2top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
+    Warning (13410): Pin "hex3top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex3top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex3top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex3top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex3top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex3top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex3top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex3top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
+    Warning (13410): Pin "hex4top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex4top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex4top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex4top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex4top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex4top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex4top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex4top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 24
+    Warning (13410): Pin "hex5top[0]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex5top[1]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex5top[2]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex5top[3]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex5top[4]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex5top[5]" is stuck at GND File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex5top[6]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
+    Warning (13410): Pin "hex5top[7]" is stuck at VCC File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 25
 Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
 Warning (21074): Design contains 3 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "swiX" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 21
-    Warning (15610): No output dependent on input pin "swiY" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 22
-    Warning (15610): No output dependent on input pin "swiZ" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 23
-Info (21057): Implemented 527 device resources after synthesis - the final resource count might be different
+    Warning (15610): No output dependent on input pin "swiX" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 17
+    Warning (15610): No output dependent on input pin "swiY" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 18
+    Warning (15610): No output dependent on input pin "swiZ" File: /home/tristan/Documents/ECE/VHDL/Lab/Projet2/top.vhd Line: 19
+Info (21057): Implemented 613 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 7 input pins
     Info (21059): Implemented 65 output pins
-    Info (21061): Implemented 455 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 79 warnings
-    Info: Peak virtual memory: 501 megabytes
-    Info: Processing ended: Mon Nov 10 18:19:57 2025
+    Info (21061): Implemented 541 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 64 warnings
+    Info: Peak virtual memory: 504 megabytes
+    Info: Processing ended: Mon Nov 24 01:24:02 2025
     Info: Elapsed time: 00:00:05
-    Info: Total CPU time (on all processors): 00:00:14
+    Info: Total CPU time (on all processors): 00:00:13
 
 

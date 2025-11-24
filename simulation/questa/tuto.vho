@@ -17,7 +17,7 @@
 -- PROGRAM "Quartus Prime"
 -- VERSION "Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition"
 
--- DATE "11/10/2025 18:20:08"
+-- DATE "11/24/2025 01:24:13"
 
 -- 
 -- Device: Altera 10M50DAF484C7G Package FBGA484
@@ -308,13 +308,11 @@ SIGNAL \reset~input_o\ : std_logic;
 SIGNAL \iCtlVga|ckdiv2~q\ : std_logic;
 SIGNAL \iCtlVga|ckdiv2~clkctrl_outclk\ : std_logic;
 SIGNAL \iCtlVga|cpth[0]~10_combout\ : std_logic;
-SIGNAL \iCtlVga|LessThan3~0_combout\ : std_logic;
-SIGNAL \iCtlVga|cpth[6]~23\ : std_logic;
-SIGNAL \iCtlVga|cpth[7]~24_combout\ : std_logic;
 SIGNAL \iCtlVga|cpth[7]~25\ : std_logic;
 SIGNAL \iCtlVga|cpth[8]~26_combout\ : std_logic;
 SIGNAL \iCtlVga|cpth[8]~27\ : std_logic;
 SIGNAL \iCtlVga|cpth[9]~28_combout\ : std_logic;
+SIGNAL \iCtlVga|LessThan3~0_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan3~1_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan3~2_combout\ : std_logic;
 SIGNAL \iCtlVga|cpth[0]~11\ : std_logic;
@@ -329,17 +327,13 @@ SIGNAL \iCtlVga|cpth[4]~19\ : std_logic;
 SIGNAL \iCtlVga|cpth[5]~20_combout\ : std_logic;
 SIGNAL \iCtlVga|cpth[5]~21\ : std_logic;
 SIGNAL \iCtlVga|cpth[6]~22_combout\ : std_logic;
+SIGNAL \iCtlVga|cpth[6]~23\ : std_logic;
+SIGNAL \iCtlVga|cpth[7]~24_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan0~0_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan0~1_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan0~2_combout\ : std_logic;
 SIGNAL \iCtlVga|hsync~q\ : std_logic;
 SIGNAL \iCtlVga|Add1~0_combout\ : std_logic;
-SIGNAL \iCtlVga|cptvmux[0]~1_combout\ : std_logic;
-SIGNAL \iCtlVga|cptv[4]~0_combout\ : std_logic;
-SIGNAL \iCtlVga|Add1~1\ : std_logic;
-SIGNAL \iCtlVga|Add1~2_combout\ : std_logic;
-SIGNAL \iCtlVga|cptvmux[1]~0_combout\ : std_logic;
-SIGNAL \iCtlVga|Add1~3\ : std_logic;
 SIGNAL \iCtlVga|Add1~5\ : std_logic;
 SIGNAL \iCtlVga|Add1~6_combout\ : std_logic;
 SIGNAL \iCtlVga|cptv[3]~7_combout\ : std_logic;
@@ -361,143 +355,20 @@ SIGNAL \iCtlVga|cptv[8]~4_combout\ : std_logic;
 SIGNAL \iCtlVga|Add1~17\ : std_logic;
 SIGNAL \iCtlVga|Add1~18_combout\ : std_logic;
 SIGNAL \iCtlVga|cptv[9]~1_combout\ : std_logic;
-SIGNAL \iCtlVga|LessThan7~1_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan7~0_combout\ : std_logic;
+SIGNAL \iCtlVga|LessThan7~1_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan7~2_combout\ : std_logic;
+SIGNAL \iCtlVga|cptvmux[0]~1_combout\ : std_logic;
+SIGNAL \iCtlVga|cptv[0]~0_combout\ : std_logic;
+SIGNAL \iCtlVga|Add1~1\ : std_logic;
+SIGNAL \iCtlVga|Add1~2_combout\ : std_logic;
+SIGNAL \iCtlVga|cptvmux[1]~0_combout\ : std_logic;
+SIGNAL \iCtlVga|Add1~3\ : std_logic;
 SIGNAL \iCtlVga|Add1~4_combout\ : std_logic;
 SIGNAL \iCtlVga|cptv[2]~8_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan4~2_combout\ : std_logic;
 SIGNAL \iCtlVga|LessThan4~3_combout\ : std_logic;
 SIGNAL \iCtlVga|vsync~q\ : std_logic;
-SIGNAL \iCtlVga|beamY[3]~8_cout\ : std_logic;
-SIGNAL \iCtlVga|beamY[3]~10\ : std_logic;
-SIGNAL \iCtlVga|beamY[4]~12\ : std_logic;
-SIGNAL \iCtlVga|beamY[5]~14\ : std_logic;
-SIGNAL \iCtlVga|beamY[6]~16\ : std_logic;
-SIGNAL \iCtlVga|beamY[7]~18\ : std_logic;
-SIGNAL \iCtlVga|beamY[8]~20\ : std_logic;
-SIGNAL \iCtlVga|beamY[9]~21_combout\ : std_logic;
-SIGNAL \add2[0]~0_combout\ : std_logic;
-SIGNAL \mux2[0]~12_combout\ : std_logic;
-SIGNAL \add2[0]~1\ : std_logic;
-SIGNAL \add2[1]~2_combout\ : std_logic;
-SIGNAL \Equal0~7_combout\ : std_logic;
-SIGNAL \add2[1]~3\ : std_logic;
-SIGNAL \add2[2]~4_combout\ : std_logic;
-SIGNAL \add2[2]~5\ : std_logic;
-SIGNAL \add2[3]~6_combout\ : std_logic;
-SIGNAL \add2[3]~7\ : std_logic;
-SIGNAL \add2[4]~8_combout\ : std_logic;
-SIGNAL \add2[4]~9\ : std_logic;
-SIGNAL \add2[5]~10_combout\ : std_logic;
-SIGNAL \add2[5]~11\ : std_logic;
-SIGNAL \add2[6]~12_combout\ : std_logic;
-SIGNAL \add2[6]~13\ : std_logic;
-SIGNAL \add2[7]~14_combout\ : std_logic;
-SIGNAL \mux2[7]~11_combout\ : std_logic;
-SIGNAL \add2[7]~15\ : std_logic;
-SIGNAL \add2[8]~16_combout\ : std_logic;
-SIGNAL \add2[8]~17\ : std_logic;
-SIGNAL \add2[9]~18_combout\ : std_logic;
-SIGNAL \Equal0~5_combout\ : std_logic;
-SIGNAL \Equal0~6_combout\ : std_logic;
-SIGNAL \add2[9]~19\ : std_logic;
-SIGNAL \add2[10]~20_combout\ : std_logic;
-SIGNAL \add2[10]~21\ : std_logic;
-SIGNAL \add2[11]~22_combout\ : std_logic;
-SIGNAL \add2[11]~23\ : std_logic;
-SIGNAL \add2[12]~24_combout\ : std_logic;
-SIGNAL \mux2[12]~10_combout\ : std_logic;
-SIGNAL \add2[12]~25\ : std_logic;
-SIGNAL \add2[13]~26_combout\ : std_logic;
-SIGNAL \mux2[13]~9_combout\ : std_logic;
-SIGNAL \add2[13]~27\ : std_logic;
-SIGNAL \add2[14]~28_combout\ : std_logic;
-SIGNAL \mux2[14]~8_combout\ : std_logic;
-SIGNAL \add2[14]~29\ : std_logic;
-SIGNAL \add2[15]~30_combout\ : std_logic;
-SIGNAL \mux2[15]~7_combout\ : std_logic;
-SIGNAL \add2[15]~31\ : std_logic;
-SIGNAL \add2[16]~32_combout\ : std_logic;
-SIGNAL \add2[16]~33\ : std_logic;
-SIGNAL \add2[17]~34_combout\ : std_logic;
-SIGNAL \mux2[17]~6_combout\ : std_logic;
-SIGNAL \add2[17]~35\ : std_logic;
-SIGNAL \add2[18]~36_combout\ : std_logic;
-SIGNAL \add2[18]~37\ : std_logic;
-SIGNAL \add2[19]~38_combout\ : std_logic;
-SIGNAL \mux2[19]~5_combout\ : std_logic;
-SIGNAL \add2[19]~39\ : std_logic;
-SIGNAL \add2[20]~40_combout\ : std_logic;
-SIGNAL \mux2[20]~4_combout\ : std_logic;
-SIGNAL \add2[20]~41\ : std_logic;
-SIGNAL \add2[21]~42_combout\ : std_logic;
-SIGNAL \mux2[21]~3_combout\ : std_logic;
-SIGNAL \add2[21]~43\ : std_logic;
-SIGNAL \add2[22]~44_combout\ : std_logic;
-SIGNAL \mux2[22]~2_combout\ : std_logic;
-SIGNAL \add2[22]~45\ : std_logic;
-SIGNAL \add2[23]~46_combout\ : std_logic;
-SIGNAL \mux2[23]~1_combout\ : std_logic;
-SIGNAL \add2[23]~47\ : std_logic;
-SIGNAL \add2[24]~48_combout\ : std_logic;
-SIGNAL \add2[24]~49\ : std_logic;
-SIGNAL \add2[25]~50_combout\ : std_logic;
-SIGNAL \mux2[25]~0_combout\ : std_logic;
-SIGNAL \Equal0~0_combout\ : std_logic;
-SIGNAL \Equal0~2_combout\ : std_logic;
-SIGNAL \Equal0~1_combout\ : std_logic;
-SIGNAL \Equal0~3_combout\ : std_logic;
-SIGNAL \Equal0~4_combout\ : std_logic;
-SIGNAL \Equal0~8_combout\ : std_logic;
-SIGNAL \cptpos[0]~2_combout\ : std_logic;
-SIGNAL \cptpos[1]~4_combout\ : std_logic;
-SIGNAL \cptpos[2]~3_combout\ : std_logic;
-SIGNAL \cptpos[2]~6_combout\ : std_logic;
-SIGNAL \cptpos[3]~5_combout\ : std_logic;
-SIGNAL \muxposY[8]~0_combout\ : std_logic;
-SIGNAL \muxposY[7]~1_combout\ : std_logic;
-SIGNAL \muxposY[6]~2_combout\ : std_logic;
-SIGNAL \muxposY[5]~3_combout\ : std_logic;
-SIGNAL \muxposY[4]~4_combout\ : std_logic;
-SIGNAL \muxposY[3]~5_combout\ : std_logic;
-SIGNAL \muxposY[2]~6_combout\ : std_logic;
-SIGNAL \muxposY[1]~7_combout\ : std_logic;
-SIGNAL \Add7~1_cout\ : std_logic;
-SIGNAL \Add7~3\ : std_logic;
-SIGNAL \Add7~5\ : std_logic;
-SIGNAL \Add7~7\ : std_logic;
-SIGNAL \Add7~9\ : std_logic;
-SIGNAL \Add7~11\ : std_logic;
-SIGNAL \Add7~13\ : std_logic;
-SIGNAL \Add7~15\ : std_logic;
-SIGNAL \Add7~16_combout\ : std_logic;
-SIGNAL \Add7~14_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[8]~19_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[7]~17_combout\ : std_logic;
-SIGNAL \Add7~12_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[6]~15_combout\ : std_logic;
-SIGNAL \Add7~10_combout\ : std_logic;
-SIGNAL \Add7~8_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[5]~13_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[4]~11_combout\ : std_logic;
-SIGNAL \Add7~6_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[3]~9_combout\ : std_logic;
-SIGNAL \Add7~4_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[2]~23_combout\ : std_logic;
-SIGNAL \iCtlVga|beamY[2]~feeder_combout\ : std_logic;
-SIGNAL \Add7~2_combout\ : std_logic;
-SIGNAL \muxposY[0]~8_combout\ : std_logic;
-SIGNAL \LessThan3~1_cout\ : std_logic;
-SIGNAL \LessThan3~3_cout\ : std_logic;
-SIGNAL \LessThan3~5_cout\ : std_logic;
-SIGNAL \LessThan3~7_cout\ : std_logic;
-SIGNAL \LessThan3~9_cout\ : std_logic;
-SIGNAL \LessThan3~11_cout\ : std_logic;
-SIGNAL \LessThan3~13_cout\ : std_logic;
-SIGNAL \LessThan3~15_cout\ : std_logic;
-SIGNAL \LessThan3~17_cout\ : std_logic;
-SIGNAL \LessThan3~18_combout\ : std_logic;
 SIGNAL \iCtlVga|beamX[2]~9_cout\ : std_logic;
 SIGNAL \iCtlVga|beamX[2]~11\ : std_logic;
 SIGNAL \iCtlVga|beamX[3]~13\ : std_logic;
@@ -508,109 +379,19 @@ SIGNAL \iCtlVga|beamX[7]~21\ : std_logic;
 SIGNAL \iCtlVga|beamX[8]~23\ : std_logic;
 SIGNAL \iCtlVga|beamX[9]~24_combout\ : std_logic;
 SIGNAL \iCtlVga|beamX[8]~22_combout\ : std_logic;
-SIGNAL \muxposX[8]~0_combout\ : std_logic;
-SIGNAL \muxposX[7]~1_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[7]~20_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[6]~18_combout\ : std_logic;
-SIGNAL \muxposX[6]~2_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[5]~16_combout\ : std_logic;
-SIGNAL \muxposX[5]~3_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[4]~14_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[4]~feeder_combout\ : std_logic;
-SIGNAL \muxposX[4]~4_combout\ : std_logic;
-SIGNAL \muxposX[3]~5_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[3]~12_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[3]~feeder_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[2]~10_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[2]~feeder_combout\ : std_logic;
-SIGNAL \muxposX[2]~6_combout\ : std_logic;
-SIGNAL \muxposX[1]~7_combout\ : std_logic;
-SIGNAL \iCtlVga|beamX[1]~26_combout\ : std_logic;
-SIGNAL \muxposX[0]~8_combout\ : std_logic;
-SIGNAL \LessThan0~1_cout\ : std_logic;
-SIGNAL \LessThan0~3_cout\ : std_logic;
-SIGNAL \LessThan0~5_cout\ : std_logic;
-SIGNAL \LessThan0~7_cout\ : std_logic;
-SIGNAL \LessThan0~9_cout\ : std_logic;
-SIGNAL \LessThan0~11_cout\ : std_logic;
-SIGNAL \LessThan0~13_cout\ : std_logic;
-SIGNAL \LessThan0~15_cout\ : std_logic;
-SIGNAL \LessThan0~16_combout\ : std_logic;
-SIGNAL \LessThan2~1_cout\ : std_logic;
-SIGNAL \LessThan2~3_cout\ : std_logic;
-SIGNAL \LessThan2~5_cout\ : std_logic;
-SIGNAL \LessThan2~7_cout\ : std_logic;
-SIGNAL \LessThan2~9_cout\ : std_logic;
-SIGNAL \LessThan2~11_cout\ : std_logic;
-SIGNAL \LessThan2~13_cout\ : std_logic;
-SIGNAL \LessThan2~15_cout\ : std_logic;
-SIGNAL \LessThan2~16_combout\ : std_logic;
-SIGNAL \iCtlVga|redComb[0]~0_combout\ : std_logic;
-SIGNAL \Add6~1_cout\ : std_logic;
-SIGNAL \Add6~3\ : std_logic;
-SIGNAL \Add6~5\ : std_logic;
-SIGNAL \Add6~7\ : std_logic;
-SIGNAL \Add6~9\ : std_logic;
-SIGNAL \Add6~11\ : std_logic;
-SIGNAL \Add6~13\ : std_logic;
-SIGNAL \Add6~15\ : std_logic;
-SIGNAL \Add6~16_combout\ : std_logic;
-SIGNAL \Add6~14_combout\ : std_logic;
-SIGNAL \Add6~12_combout\ : std_logic;
-SIGNAL \Add6~10_combout\ : std_logic;
-SIGNAL \Add6~8_combout\ : std_logic;
-SIGNAL \Add6~6_combout\ : std_logic;
-SIGNAL \Add6~4_combout\ : std_logic;
-SIGNAL \Add6~2_combout\ : std_logic;
-SIGNAL \LessThan1~1_cout\ : std_logic;
-SIGNAL \LessThan1~3_cout\ : std_logic;
-SIGNAL \LessThan1~5_cout\ : std_logic;
-SIGNAL \LessThan1~7_cout\ : std_logic;
-SIGNAL \LessThan1~9_cout\ : std_logic;
-SIGNAL \LessThan1~11_cout\ : std_logic;
-SIGNAL \LessThan1~13_cout\ : std_logic;
-SIGNAL \LessThan1~15_cout\ : std_logic;
-SIGNAL \LessThan1~17_cout\ : std_logic;
-SIGNAL \LessThan1~18_combout\ : std_logic;
-SIGNAL \iCtlVga|blank~2_combout\ : std_logic;
-SIGNAL \iCtlVga|blank~5_combout\ : std_logic;
-SIGNAL \iCtlVga|blank~4_combout\ : std_logic;
-SIGNAL \iCtlVga|blank~7_combout\ : std_logic;
-SIGNAL \iCtlVga|LessThan1~0_combout\ : std_logic;
-SIGNAL \iCtlVga|LessThan1~1_combout\ : std_logic;
-SIGNAL \iCtlVga|blank~3_combout\ : std_logic;
-SIGNAL \iCtlVga|blank~6_combout\ : std_logic;
-SIGNAL \iCtlVga|redComb[0]~1_combout\ : std_logic;
-SIGNAL \iCtlVga|rOut[0]~feeder_combout\ : std_logic;
-SIGNAL \iCtlVga|rOut[1]~feeder_combout\ : std_logic;
-SIGNAL \iCtlVga|rOut[2]~feeder_combout\ : std_logic;
-SIGNAL \iCtlVga|rOut[3]~feeder_combout\ : std_logic;
-SIGNAL \SPI_DI~input_o\ : std_logic;
+SIGNAL \mux[0]~6_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.ST08~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.ST08~q\ : std_logic;
 SIGNAL \UUT_accel|currentState.ST01~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|currentState.ST01~q\ : std_logic;
 SIGNAL \UUT_accel|Selector1~0_combout\ : std_logic;
 SIGNAL \UUT_accel|currentState.WST01~q\ : std_logic;
 SIGNAL \UUT_accel|Selector2~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.ST02~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|currentState.ST02~q\ : std_logic;
-SIGNAL \UUT_accel|Selector9~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.WST05~q\ : std_logic;
-SIGNAL \UUT_accel|Selector10~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.ST06~q\ : std_logic;
-SIGNAL \UUT_accel|Selector11~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.WST06~q\ : std_logic;
-SIGNAL \UUT_accel|Selector12~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.ST07~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.ST07~q\ : std_logic;
-SIGNAL \UUT_accel|Selector13~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.WST07~q\ : std_logic;
-SIGNAL \UUT_accel|Selector14~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.ST08~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.ST08~q\ : std_logic;
-SIGNAL \UUT_accel|Selector15~0_combout\ : std_logic;
-SIGNAL \UUT_accel|currentState.WST08~q\ : std_logic;
 SIGNAL \UUT_accel|Selector3~0_combout\ : std_logic;
 SIGNAL \UUT_accel|currentState.WST02~q\ : std_logic;
+SIGNAL \UUT_accel|Selector15~0_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.WST08~q\ : std_logic;
 SIGNAL \UUT_accel|Selector4~0_combout\ : std_logic;
 SIGNAL \UUT_accel|currentState.ST03~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|currentState.ST03~q\ : std_logic;
@@ -624,10 +405,18 @@ SIGNAL \UUT_accel|currentState.WST04~q\ : std_logic;
 SIGNAL \UUT_accel|Selector8~0_combout\ : std_logic;
 SIGNAL \UUT_accel|currentState.ST05~q\ : std_logic;
 SIGNAL \UUT_accel|WideOr0~0_combout\ : std_logic;
+SIGNAL \UUT_accel|Selector9~0_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.WST05~q\ : std_logic;
+SIGNAL \UUT_accel|Selector10~0_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.ST06~q\ : std_logic;
+SIGNAL \UUT_accel|Selector11~0_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.WST06~q\ : std_logic;
+SIGNAL \UUT_accel|Selector12~0_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.ST07~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.ST07~q\ : std_logic;
 SIGNAL \UUT_accel|address[1]~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|address_mux~0_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|Selector0~0_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st24~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|address_reg[7]~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|cpt1Mhz_reg[0]~8_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|cpt1Mhz_reg[0]~9\ : std_logic;
 SIGNAL \UUT_accel|iacc|cpt1Mhz_reg[1]~10_combout\ : std_logic;
@@ -646,31 +435,6 @@ SIGNAL \UUT_accel|iacc|cpt1Mhz_reg[7]~22_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|LessThan0~1_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|LessThan0~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|LessThan0~2_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st24~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st25~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st25~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st26~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st26~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st27~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st27~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st28~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st29~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st29~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st30~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st30~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st31~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st31~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st32~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st32~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st33~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st33~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st34~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st34~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st35~feeder_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st35~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|Selector0~1_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.stIDLE~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|address_reg[7]~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|Selector1~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st00~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st01~feeder_combout\ : std_logic;
@@ -689,6 +453,7 @@ SIGNAL \UUT_accel|iacc|currentState.st07~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st08~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st09~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st09~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st10~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st10~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st11~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st11~q\ : std_logic;
@@ -699,7 +464,6 @@ SIGNAL \UUT_accel|iacc|currentState.st13~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st14~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st15~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st15~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|currentState.st16~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st16~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st17~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st17~q\ : std_logic;
@@ -714,89 +478,425 @@ SIGNAL \UUT_accel|iacc|currentState.st22~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st22~q\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st23~feeder_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|currentState.st23~q\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_mux[5]~4_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st24~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st24~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st25~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st25~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st26~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st26~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st27~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st27~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st28~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st29~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st29~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st30~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st30~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st31~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st32~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st32~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st33~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st33~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st34~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st34~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st35~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.st35~q\ : std_logic;
+SIGNAL \UUT_accel|iacc|Selector0~0_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|Selector0~1_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|currentState.stIDLE~q\ : std_logic;
+SIGNAL \UUT_accel|Selector13~0_combout\ : std_logic;
+SIGNAL \UUT_accel|currentState.WST07~q\ : std_logic;
+SIGNAL \UUT_accel|Selector14~0_combout\ : std_logic;
+SIGNAL \UUT_accel|Selector14~0clkctrl_outclk\ : std_logic;
+SIGNAL \SPI_DI~input_o\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_mux[0]~0_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_reg[0]~reg0_q\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_mux[1]~5_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_reg[1]~reg0_q\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_mux[5]~3_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|result_reg[5]~reg0_q\ : std_logic;
-SIGNAL \UUT_accel|Selector6~0clkctrl_outclk\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_mux[4]~5_combout\ : std_logic;
+SIGNAL \UUT_accel|Selector12~0clkctrl_outclk\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_mux[4]~4_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|result_reg[4]~reg0_q\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_mux[6]~2_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_reg[6]~reg0_q\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_mux[7]~1_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|result_reg[7]~reg0_q\ : std_logic;
+SIGNAL \Add8~0_combout\ : std_logic;
+SIGNAL \Add8~1_combout\ : std_logic;
+SIGNAL \Add8~2_combout\ : std_logic;
+SIGNAL \Add4~1_combout\ : std_logic;
+SIGNAL \muxposY[8]~9_combout\ : std_logic;
+SIGNAL \muxposY[7]~1_combout\ : std_logic;
+SIGNAL \Add8~4_combout\ : std_logic;
+SIGNAL \Add8~3_combout\ : std_logic;
+SIGNAL \muxposY[6]~2_combout\ : std_logic;
+SIGNAL \Add8~7_combout\ : std_logic;
+SIGNAL \muxposY[5]~3_combout\ : std_logic;
+SIGNAL \muxposY[4]~4_combout\ : std_logic;
+SIGNAL \muxposY[3]~5_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|result_mux[3]~6_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|result_reg[3]~reg0_q\ : std_logic;
+SIGNAL \muxposY[2]~6_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|result_mux[2]~7_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|result_reg[2]~reg0_q\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_mux[1]~0_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_reg[1]~reg0_q\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_mux[0]~1_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_reg[0]~reg0_q\ : std_logic;
-SIGNAL \Add3~1_cout\ : std_logic;
-SIGNAL \Add3~3\ : std_logic;
-SIGNAL \Add3~5\ : std_logic;
-SIGNAL \Add3~7\ : std_logic;
-SIGNAL \Add3~9\ : std_logic;
-SIGNAL \Add3~10_combout\ : std_logic;
-SIGNAL \Add3~8_combout\ : std_logic;
-SIGNAL \Equal36~0_combout\ : std_logic;
-SIGNAL \Add3~4_combout\ : std_logic;
-SIGNAL \Add3~6_combout\ : std_logic;
-SIGNAL \gin~10_combout\ : std_logic;
-SIGNAL \gin~11_combout\ : std_logic;
+SIGNAL \muxposY[1]~7_combout\ : std_logic;
+SIGNAL \muxposY[0]~8_combout\ : std_logic;
+SIGNAL \LessThan3~3_cout\ : std_logic;
+SIGNAL \LessThan3~5_cout\ : std_logic;
+SIGNAL \LessThan3~7_cout\ : std_logic;
+SIGNAL \LessThan3~9_cout\ : std_logic;
+SIGNAL \LessThan3~11_cout\ : std_logic;
+SIGNAL \LessThan3~13_cout\ : std_logic;
+SIGNAL \LessThan3~15_cout\ : std_logic;
+SIGNAL \LessThan3~17_cout\ : std_logic;
+SIGNAL \LessThan3~18_combout\ : std_logic;
+SIGNAL \LessThan3~20_combout\ : std_logic;
 SIGNAL \shoot~input_o\ : std_logic;
-SIGNAL \iCtlVga|greenComb[0]~0_combout\ : std_logic;
-SIGNAL \iCtlVga|greenComb[0]~1_combout\ : std_logic;
-SIGNAL \iCtlVga|greenComb[0]~2_combout\ : std_logic;
-SIGNAL \iCtlVga|greenComb[0]~3_combout\ : std_logic;
+SIGNAL \shoot_prev~q\ : std_logic;
+SIGNAL \mux~0_combout\ : std_logic;
+SIGNAL \Add8~8_combout\ : std_logic;
+SIGNAL \muxposY[8]~0_combout\ : std_logic;
+SIGNAL \Add10~1_cout\ : std_logic;
+SIGNAL \Add10~3\ : std_logic;
+SIGNAL \Add10~5\ : std_logic;
+SIGNAL \Add10~7\ : std_logic;
+SIGNAL \Add10~9\ : std_logic;
+SIGNAL \Add10~11\ : std_logic;
+SIGNAL \Add10~13\ : std_logic;
+SIGNAL \Add10~15\ : std_logic;
+SIGNAL \Add10~16_combout\ : std_logic;
+SIGNAL \Add10~14_combout\ : std_logic;
+SIGNAL \Add10~12_combout\ : std_logic;
+SIGNAL \Add10~10_combout\ : std_logic;
+SIGNAL \Add10~8_combout\ : std_logic;
+SIGNAL \Add10~6_combout\ : std_logic;
+SIGNAL \Add10~4_combout\ : std_logic;
+SIGNAL \Add10~2_combout\ : std_logic;
+SIGNAL \LessThan4~1_cout\ : std_logic;
+SIGNAL \LessThan4~3_cout\ : std_logic;
+SIGNAL \LessThan4~5_cout\ : std_logic;
+SIGNAL \LessThan4~7_cout\ : std_logic;
+SIGNAL \LessThan4~9_cout\ : std_logic;
+SIGNAL \LessThan4~11_cout\ : std_logic;
+SIGNAL \LessThan4~13_cout\ : std_logic;
+SIGNAL \LessThan4~15_cout\ : std_logic;
+SIGNAL \LessThan4~17_cout\ : std_logic;
+SIGNAL \LessThan4~18_combout\ : std_logic;
+SIGNAL \timer_sec[0]~6_combout\ : std_logic;
+SIGNAL \timer_cpt[0]~32_combout\ : std_logic;
+SIGNAL \mux_timer~0_combout\ : std_logic;
+SIGNAL \timer_cpt[0]~33\ : std_logic;
+SIGNAL \timer_cpt[1]~34_combout\ : std_logic;
+SIGNAL \timer_cpt[1]~35\ : std_logic;
+SIGNAL \timer_cpt[2]~36_combout\ : std_logic;
+SIGNAL \timer_cpt[2]~37\ : std_logic;
+SIGNAL \timer_cpt[3]~38_combout\ : std_logic;
+SIGNAL \timer_cpt[3]~39\ : std_logic;
+SIGNAL \timer_cpt[4]~40_combout\ : std_logic;
+SIGNAL \timer_cpt[4]~41\ : std_logic;
+SIGNAL \timer_cpt[5]~42_combout\ : std_logic;
+SIGNAL \timer_cpt[5]~43\ : std_logic;
+SIGNAL \timer_cpt[6]~44_combout\ : std_logic;
+SIGNAL \timer_cpt[6]~45\ : std_logic;
+SIGNAL \timer_cpt[7]~46_combout\ : std_logic;
+SIGNAL \timer_cpt[7]~47\ : std_logic;
+SIGNAL \timer_cpt[8]~48_combout\ : std_logic;
+SIGNAL \timer_cpt[8]~49\ : std_logic;
+SIGNAL \timer_cpt[9]~50_combout\ : std_logic;
+SIGNAL \timer_cpt[9]~51\ : std_logic;
+SIGNAL \timer_cpt[10]~52_combout\ : std_logic;
+SIGNAL \timer_cpt[10]~53\ : std_logic;
+SIGNAL \timer_cpt[11]~54_combout\ : std_logic;
+SIGNAL \timer_cpt[11]~55\ : std_logic;
+SIGNAL \timer_cpt[12]~56_combout\ : std_logic;
+SIGNAL \timer_cpt[12]~57\ : std_logic;
+SIGNAL \timer_cpt[13]~58_combout\ : std_logic;
+SIGNAL \timer_cpt[13]~59\ : std_logic;
+SIGNAL \timer_cpt[14]~60_combout\ : std_logic;
+SIGNAL \timer_cpt[14]~61\ : std_logic;
+SIGNAL \timer_cpt[15]~62_combout\ : std_logic;
+SIGNAL \timer_cpt[15]~63\ : std_logic;
+SIGNAL \timer_cpt[16]~64_combout\ : std_logic;
+SIGNAL \timer_cpt[16]~65\ : std_logic;
+SIGNAL \timer_cpt[17]~66_combout\ : std_logic;
+SIGNAL \timer_cpt[17]~67\ : std_logic;
+SIGNAL \timer_cpt[18]~68_combout\ : std_logic;
+SIGNAL \timer_cpt[18]~69\ : std_logic;
+SIGNAL \timer_cpt[19]~70_combout\ : std_logic;
+SIGNAL \timer_cpt[19]~71\ : std_logic;
+SIGNAL \timer_cpt[20]~72_combout\ : std_logic;
+SIGNAL \timer_cpt[20]~73\ : std_logic;
+SIGNAL \timer_cpt[21]~74_combout\ : std_logic;
+SIGNAL \timer_cpt[21]~75\ : std_logic;
+SIGNAL \timer_cpt[22]~76_combout\ : std_logic;
+SIGNAL \timer_cpt[22]~77\ : std_logic;
+SIGNAL \timer_cpt[23]~78_combout\ : std_logic;
+SIGNAL \Equal0~6_combout\ : std_logic;
+SIGNAL \Equal0~5_combout\ : std_logic;
+SIGNAL \timer_cpt[23]~79\ : std_logic;
+SIGNAL \timer_cpt[24]~80_combout\ : std_logic;
+SIGNAL \timer_cpt[24]~81\ : std_logic;
+SIGNAL \timer_cpt[25]~82_combout\ : std_logic;
+SIGNAL \timer_cpt[25]~83\ : std_logic;
+SIGNAL \timer_cpt[26]~84_combout\ : std_logic;
+SIGNAL \timer_cpt[26]~85\ : std_logic;
+SIGNAL \timer_cpt[27]~86_combout\ : std_logic;
+SIGNAL \timer_cpt[27]~87\ : std_logic;
+SIGNAL \timer_cpt[28]~88_combout\ : std_logic;
+SIGNAL \timer_cpt[28]~89\ : std_logic;
+SIGNAL \timer_cpt[29]~90_combout\ : std_logic;
+SIGNAL \Equal0~8_combout\ : std_logic;
+SIGNAL \Equal0~7_combout\ : std_logic;
+SIGNAL \timer_cpt[29]~91\ : std_logic;
+SIGNAL \timer_cpt[30]~92_combout\ : std_logic;
+SIGNAL \timer_cpt[30]~93\ : std_logic;
+SIGNAL \timer_cpt[31]~94_combout\ : std_logic;
+SIGNAL \Equal0~9_combout\ : std_logic;
+SIGNAL \Equal0~2_combout\ : std_logic;
+SIGNAL \Equal0~1_combout\ : std_logic;
+SIGNAL \Equal0~3_combout\ : std_logic;
+SIGNAL \Equal0~0_combout\ : std_logic;
+SIGNAL \Equal0~4_combout\ : std_logic;
+SIGNAL \Equal0~10_combout\ : std_logic;
+SIGNAL \timer_sec[0]~8_combout\ : std_logic;
+SIGNAL \timer_sec[0]~7\ : std_logic;
+SIGNAL \timer_sec[1]~9_combout\ : std_logic;
+SIGNAL \timer_sec[1]~10\ : std_logic;
+SIGNAL \timer_sec[2]~11_combout\ : std_logic;
+SIGNAL \timer_sec[2]~12\ : std_logic;
+SIGNAL \timer_sec[3]~13_combout\ : std_logic;
+SIGNAL \timer_sec[3]~14\ : std_logic;
+SIGNAL \timer_sec[4]~15_combout\ : std_logic;
+SIGNAL \timer_sec[4]~16\ : std_logic;
+SIGNAL \timer_sec[5]~17_combout\ : std_logic;
+SIGNAL \LessThan0~0_combout\ : std_logic;
+SIGNAL \muxposX[7]~5_combout\ : std_logic;
+SIGNAL \muxposX[6]~11_combout\ : std_logic;
+SIGNAL \muxposX[5]~6_combout\ : std_logic;
+SIGNAL \muxposX[4]~7_combout\ : std_logic;
+SIGNAL \muxposX[3]~8_combout\ : std_logic;
+SIGNAL \muxposX[2]~9_combout\ : std_logic;
+SIGNAL \muxposX[1]~10_combout\ : std_logic;
+SIGNAL \Add9~1_cout\ : std_logic;
+SIGNAL \Add9~3\ : std_logic;
+SIGNAL \Add9~5\ : std_logic;
+SIGNAL \Add9~7\ : std_logic;
+SIGNAL \Add9~9\ : std_logic;
+SIGNAL \Add9~11\ : std_logic;
+SIGNAL \Add9~13\ : std_logic;
+SIGNAL \Add9~15\ : std_logic;
+SIGNAL \Add9~16_combout\ : std_logic;
+SIGNAL \UUT_accel|Selector6~0clkctrl_outclk\ : std_logic;
+SIGNAL \Add6~1_cout\ : std_logic;
+SIGNAL \Add6~3\ : std_logic;
+SIGNAL \Add6~5\ : std_logic;
+SIGNAL \Add6~7\ : std_logic;
+SIGNAL \Add6~9\ : std_logic;
+SIGNAL \Add6~11\ : std_logic;
+SIGNAL \Add6~13\ : std_logic;
+SIGNAL \Add6~14_combout\ : std_logic;
 SIGNAL \UUT_accel|Selector8~0clkctrl_outclk\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_mux[7]~2_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_reg[7]~reg0_q\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_mux[6]~3_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|result_reg[6]~reg0_q\ : std_logic;
-SIGNAL \Add3~11\ : std_logic;
-SIGNAL \Add3~13\ : std_logic;
-SIGNAL \Add3~15\ : std_logic;
-SIGNAL \Add3~17\ : std_logic;
-SIGNAL \Add3~18_combout\ : std_logic;
-SIGNAL \Add3~16_combout\ : std_logic;
-SIGNAL \Add3~12_combout\ : std_logic;
-SIGNAL \Add3~14_combout\ : std_logic;
-SIGNAL \Add4~1_combout\ : std_logic;
-SIGNAL \Add3~2_combout\ : std_logic;
-SIGNAL \gin~7_combout\ : std_logic;
-SIGNAL \gin~8_combout\ : std_logic;
+SIGNAL \Add6~15\ : std_logic;
+SIGNAL \Add6~16_combout\ : std_logic;
+SIGNAL \Add6~12_combout\ : std_logic;
+SIGNAL \Add6~17\ : std_logic;
+SIGNAL \Add6~18_combout\ : std_logic;
+SIGNAL \Add7~2_combout\ : std_logic;
+SIGNAL \Add9~14_combout\ : std_logic;
+SIGNAL \Add7~3_combout\ : std_logic;
+SIGNAL \Add7~4_combout\ : std_logic;
+SIGNAL \Add9~12_combout\ : std_logic;
+SIGNAL \Add9~10_combout\ : std_logic;
+SIGNAL \Add6~10_combout\ : std_logic;
+SIGNAL \Add9~8_combout\ : std_logic;
+SIGNAL \Add6~8_combout\ : std_logic;
+SIGNAL \Add9~6_combout\ : std_logic;
+SIGNAL \Add9~4_combout\ : std_logic;
+SIGNAL \Add6~6_combout\ : std_logic;
+SIGNAL \Add9~2_combout\ : std_logic;
+SIGNAL \Add6~4_combout\ : std_logic;
+SIGNAL \Add6~2_combout\ : std_logic;
+SIGNAL \muxposX[0]~12_combout\ : std_logic;
+SIGNAL \LessThan2~1_cout\ : std_logic;
+SIGNAL \LessThan2~3_cout\ : std_logic;
+SIGNAL \LessThan2~5_cout\ : std_logic;
+SIGNAL \LessThan2~7_cout\ : std_logic;
+SIGNAL \LessThan2~9_cout\ : std_logic;
+SIGNAL \LessThan2~11_cout\ : std_logic;
+SIGNAL \LessThan2~13_cout\ : std_logic;
+SIGNAL \LessThan2~15_cout\ : std_logic;
+SIGNAL \LessThan2~17_cout\ : std_logic;
+SIGNAL \LessThan2~18_combout\ : std_logic;
+SIGNAL \mux~1_combout\ : std_logic;
+SIGNAL \LessThan1~1_cout\ : std_logic;
+SIGNAL \LessThan1~3_cout\ : std_logic;
+SIGNAL \LessThan1~5_cout\ : std_logic;
+SIGNAL \LessThan1~7_cout\ : std_logic;
+SIGNAL \LessThan1~9_cout\ : std_logic;
+SIGNAL \LessThan1~11_cout\ : std_logic;
+SIGNAL \LessThan1~13_cout\ : std_logic;
+SIGNAL \LessThan1~15_cout\ : std_logic;
+SIGNAL \LessThan1~16_combout\ : std_logic;
+SIGNAL \LessThan1~18_combout\ : std_logic;
+SIGNAL \cptpos[1]~0_combout\ : std_logic;
 SIGNAL \Add4~0_combout\ : std_logic;
+SIGNAL \mux[2]~5_combout\ : std_logic;
+SIGNAL \muxposX[8]~4_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[7]~20_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[6]~18_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[5]~16_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[4]~14_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[4]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[3]~12_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[3]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[2]~10_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[2]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|beamX[1]~26_combout\ : std_logic;
+SIGNAL \LessThan5~1_cout\ : std_logic;
+SIGNAL \LessThan5~3_cout\ : std_logic;
+SIGNAL \LessThan5~5_cout\ : std_logic;
+SIGNAL \LessThan5~7_cout\ : std_logic;
+SIGNAL \LessThan5~9_cout\ : std_logic;
+SIGNAL \LessThan5~11_cout\ : std_logic;
+SIGNAL \LessThan5~13_cout\ : std_logic;
+SIGNAL \LessThan5~15_cout\ : std_logic;
+SIGNAL \LessThan5~16_combout\ : std_logic;
+SIGNAL \iCtlVga|redComb[0]~1_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[3]~8_cout\ : std_logic;
+SIGNAL \iCtlVga|beamY[3]~10\ : std_logic;
+SIGNAL \iCtlVga|beamY[4]~12\ : std_logic;
+SIGNAL \iCtlVga|beamY[5]~14\ : std_logic;
+SIGNAL \iCtlVga|beamY[6]~16\ : std_logic;
+SIGNAL \iCtlVga|beamY[7]~18\ : std_logic;
+SIGNAL \iCtlVga|beamY[8]~20\ : std_logic;
+SIGNAL \iCtlVga|beamY[9]~21_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[8]~19_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[7]~17_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[6]~15_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[5]~13_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[4]~11_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[3]~9_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[3]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[2]~23_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[2]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|beamY[0]~feeder_combout\ : std_logic;
+SIGNAL \LessThan8~1_cout\ : std_logic;
+SIGNAL \LessThan8~3_cout\ : std_logic;
+SIGNAL \LessThan8~5_cout\ : std_logic;
+SIGNAL \LessThan8~7_cout\ : std_logic;
+SIGNAL \LessThan8~9_cout\ : std_logic;
+SIGNAL \LessThan8~11_cout\ : std_logic;
+SIGNAL \LessThan8~13_cout\ : std_logic;
+SIGNAL \LessThan8~15_cout\ : std_logic;
+SIGNAL \LessThan8~17_cout\ : std_logic;
+SIGNAL \LessThan8~18_combout\ : std_logic;
+SIGNAL \LessThan7~1_cout\ : std_logic;
+SIGNAL \LessThan7~3_cout\ : std_logic;
+SIGNAL \LessThan7~5_cout\ : std_logic;
+SIGNAL \LessThan7~7_cout\ : std_logic;
+SIGNAL \LessThan7~9_cout\ : std_logic;
+SIGNAL \LessThan7~11_cout\ : std_logic;
+SIGNAL \LessThan7~13_cout\ : std_logic;
+SIGNAL \LessThan7~15_cout\ : std_logic;
+SIGNAL \LessThan7~16_combout\ : std_logic;
+SIGNAL \iCtlVga|blank~7_combout\ : std_logic;
+SIGNAL \iCtlVga|blank~4_combout\ : std_logic;
+SIGNAL \iCtlVga|blank~2_combout\ : std_logic;
+SIGNAL \iCtlVga|blank~5_combout\ : std_logic;
+SIGNAL \iCtlVga|LessThan1~0_combout\ : std_logic;
+SIGNAL \iCtlVga|LessThan1~1_combout\ : std_logic;
+SIGNAL \iCtlVga|blank~3_combout\ : std_logic;
+SIGNAL \iCtlVga|blank~6_combout\ : std_logic;
+SIGNAL \iCtlVga|redComb[0]~0_combout\ : std_logic;
+SIGNAL \LessThan6~1_cout\ : std_logic;
+SIGNAL \LessThan6~3_cout\ : std_logic;
+SIGNAL \LessThan6~5_cout\ : std_logic;
+SIGNAL \LessThan6~7_cout\ : std_logic;
+SIGNAL \LessThan6~9_cout\ : std_logic;
+SIGNAL \LessThan6~11_cout\ : std_logic;
+SIGNAL \LessThan6~13_cout\ : std_logic;
+SIGNAL \LessThan6~15_cout\ : std_logic;
+SIGNAL \LessThan6~17_cout\ : std_logic;
+SIGNAL \LessThan6~18_combout\ : std_logic;
+SIGNAL \iCtlVga|redComb[0]~2_combout\ : std_logic;
+SIGNAL \iCtlVga|rOut[0]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|rOut[1]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|rOut[2]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|rOut[3]~feeder_combout\ : std_logic;
+SIGNAL \gin~11_combout\ : std_logic;
+SIGNAL \gin~8_combout\ : std_logic;
 SIGNAL \gin~9_combout\ : std_logic;
-SIGNAL \iCtlVga|greenComb[0]~4_combout\ : std_logic;
-SIGNAL \UUT_accel|Selector14~0clkctrl_outclk\ : std_logic;
-SIGNAL \UUT_accel|Selector12~0clkctrl_outclk\ : std_logic;
-SIGNAL \Add5~1_combout\ : std_logic;
-SIGNAL \Add5~3_combout\ : std_logic;
-SIGNAL \Add5~2_combout\ : std_logic;
-SIGNAL \Add5~0_combout\ : std_logic;
-SIGNAL \Add14~1_cout\ : std_logic;
-SIGNAL \Add14~3\ : std_logic;
-SIGNAL \Add14~5\ : std_logic;
-SIGNAL \Add14~7\ : std_logic;
-SIGNAL \Add14~9\ : std_logic;
-SIGNAL \Add14~11\ : std_logic;
-SIGNAL \Add14~13\ : std_logic;
-SIGNAL \Add14~15\ : std_logic;
-SIGNAL \Add14~16_combout\ : std_logic;
-SIGNAL \Add14~14_combout\ : std_logic;
-SIGNAL \Add14~12_combout\ : std_logic;
-SIGNAL \Add14~10_combout\ : std_logic;
-SIGNAL \Add14~8_combout\ : std_logic;
-SIGNAL \Add14~6_combout\ : std_logic;
-SIGNAL \Add14~4_combout\ : std_logic;
-SIGNAL \Add14~2_combout\ : std_logic;
-SIGNAL \LessThan12~1_cout\ : std_logic;
-SIGNAL \LessThan12~3_cout\ : std_logic;
-SIGNAL \LessThan12~5_cout\ : std_logic;
-SIGNAL \LessThan12~7_cout\ : std_logic;
-SIGNAL \LessThan12~9_cout\ : std_logic;
-SIGNAL \LessThan12~11_cout\ : std_logic;
-SIGNAL \LessThan12~13_cout\ : std_logic;
-SIGNAL \LessThan12~15_cout\ : std_logic;
-SIGNAL \LessThan12~17_cout\ : std_logic;
-SIGNAL \LessThan12~18_combout\ : std_logic;
+SIGNAL \gin~10_combout\ : std_logic;
 SIGNAL \gin~12_combout\ : std_logic;
+SIGNAL \Equal20~0_combout\ : std_logic;
+SIGNAL \gin~7_combout\ : std_logic;
+SIGNAL \Add8~5_combout\ : std_logic;
+SIGNAL \Add8~6_combout\ : std_logic;
+SIGNAL \Add17~1_cout\ : std_logic;
+SIGNAL \Add17~3\ : std_logic;
+SIGNAL \Add17~5\ : std_logic;
+SIGNAL \Add17~7\ : std_logic;
+SIGNAL \Add17~9\ : std_logic;
+SIGNAL \Add17~11\ : std_logic;
+SIGNAL \Add17~13\ : std_logic;
+SIGNAL \Add17~15\ : std_logic;
+SIGNAL \Add17~16_combout\ : std_logic;
+SIGNAL \Add17~14_combout\ : std_logic;
+SIGNAL \Add17~12_combout\ : std_logic;
+SIGNAL \Add17~10_combout\ : std_logic;
+SIGNAL \Add17~8_combout\ : std_logic;
+SIGNAL \Add17~6_combout\ : std_logic;
+SIGNAL \Add17~4_combout\ : std_logic;
+SIGNAL \Add17~2_combout\ : std_logic;
+SIGNAL \LessThan17~1_cout\ : std_logic;
+SIGNAL \LessThan17~3_cout\ : std_logic;
+SIGNAL \LessThan17~5_cout\ : std_logic;
+SIGNAL \LessThan17~7_cout\ : std_logic;
+SIGNAL \LessThan17~9_cout\ : std_logic;
+SIGNAL \LessThan17~11_cout\ : std_logic;
+SIGNAL \LessThan17~13_cout\ : std_logic;
+SIGNAL \LessThan17~15_cout\ : std_logic;
+SIGNAL \LessThan17~17_cout\ : std_logic;
+SIGNAL \LessThan17~18_combout\ : std_logic;
+SIGNAL \Add18~1\ : std_logic;
+SIGNAL \Add18~3\ : std_logic;
+SIGNAL \Add18~5\ : std_logic;
+SIGNAL \Add18~7\ : std_logic;
+SIGNAL \Add18~9\ : std_logic;
+SIGNAL \Add18~11\ : std_logic;
+SIGNAL \Add18~13\ : std_logic;
+SIGNAL \Add18~14_combout\ : std_logic;
+SIGNAL \Add18~12_combout\ : std_logic;
+SIGNAL \Add18~10_combout\ : std_logic;
+SIGNAL \Add18~8_combout\ : std_logic;
+SIGNAL \Add18~6_combout\ : std_logic;
+SIGNAL \Add18~4_combout\ : std_logic;
+SIGNAL \Add18~2_combout\ : std_logic;
+SIGNAL \Add18~0_combout\ : std_logic;
+SIGNAL \LessThan18~1_cout\ : std_logic;
+SIGNAL \LessThan18~3_cout\ : std_logic;
+SIGNAL \LessThan18~5_cout\ : std_logic;
+SIGNAL \LessThan18~7_cout\ : std_logic;
+SIGNAL \LessThan18~9_cout\ : std_logic;
+SIGNAL \LessThan18~11_cout\ : std_logic;
+SIGNAL \LessThan18~13_cout\ : std_logic;
+SIGNAL \LessThan18~15_cout\ : std_logic;
+SIGNAL \LessThan18~17_cout\ : std_logic;
+SIGNAL \LessThan18~18_combout\ : std_logic;
+SIGNAL \gin~13_combout\ : std_logic;
+SIGNAL \iCtlVga|greenComb[0]~0_combout\ : std_logic;
+SIGNAL \gin~14_combout\ : std_logic;
+SIGNAL \gin~15_combout\ : std_logic;
+SIGNAL \iCtlVga|greenComb[0]~1_combout\ : std_logic;
+SIGNAL \gin~1_combout\ : std_logic;
+SIGNAL \gin~3_combout\ : std_logic;
+SIGNAL \gin~2_combout\ : std_logic;
+SIGNAL \gin~4_combout\ : std_logic;
+SIGNAL \gin~0_combout\ : std_logic;
+SIGNAL \gin~5_combout\ : std_logic;
+SIGNAL \Equal19~0_combout\ : std_logic;
+SIGNAL \Add7~0_combout\ : std_logic;
+SIGNAL \Add7~1_combout\ : std_logic;
 SIGNAL \Add15~1\ : std_logic;
 SIGNAL \Add15~3\ : std_logic;
 SIGNAL \Add15~5\ : std_logic;
@@ -804,6 +904,8 @@ SIGNAL \Add15~7\ : std_logic;
 SIGNAL \Add15~9\ : std_logic;
 SIGNAL \Add15~11\ : std_logic;
 SIGNAL \Add15~13\ : std_logic;
+SIGNAL \Add15~15\ : std_logic;
+SIGNAL \Add15~16_combout\ : std_logic;
 SIGNAL \Add15~14_combout\ : std_logic;
 SIGNAL \Add15~12_combout\ : std_logic;
 SIGNAL \Add15~10_combout\ : std_logic;
@@ -812,127 +914,135 @@ SIGNAL \Add15~6_combout\ : std_logic;
 SIGNAL \Add15~4_combout\ : std_logic;
 SIGNAL \Add15~2_combout\ : std_logic;
 SIGNAL \Add15~0_combout\ : std_logic;
-SIGNAL \LessThan13~1_cout\ : std_logic;
-SIGNAL \LessThan13~3_cout\ : std_logic;
-SIGNAL \LessThan13~5_cout\ : std_logic;
-SIGNAL \LessThan13~7_cout\ : std_logic;
-SIGNAL \LessThan13~9_cout\ : std_logic;
-SIGNAL \LessThan13~11_cout\ : std_logic;
-SIGNAL \LessThan13~13_cout\ : std_logic;
-SIGNAL \LessThan13~15_cout\ : std_logic;
-SIGNAL \LessThan13~17_cout\ : std_logic;
-SIGNAL \LessThan13~18_combout\ : std_logic;
-SIGNAL \gin~13_combout\ : std_logic;
-SIGNAL \iCtlVga|greenComb[0]~5_combout\ : std_logic;
-SIGNAL \Equal35~0_combout\ : std_logic;
-SIGNAL \gin~5_combout\ : std_logic;
+SIGNAL \LessThan15~1_cout\ : std_logic;
+SIGNAL \LessThan15~3_cout\ : std_logic;
+SIGNAL \LessThan15~5_cout\ : std_logic;
+SIGNAL \LessThan15~7_cout\ : std_logic;
+SIGNAL \LessThan15~9_cout\ : std_logic;
+SIGNAL \LessThan15~11_cout\ : std_logic;
+SIGNAL \LessThan15~13_cout\ : std_logic;
+SIGNAL \LessThan15~15_cout\ : std_logic;
+SIGNAL \LessThan15~17_cout\ : std_logic;
+SIGNAL \LessThan15~18_combout\ : std_logic;
+SIGNAL \Add16~1\ : std_logic;
+SIGNAL \Add16~3\ : std_logic;
+SIGNAL \Add16~5\ : std_logic;
+SIGNAL \Add16~7\ : std_logic;
+SIGNAL \Add16~9\ : std_logic;
+SIGNAL \Add16~11\ : std_logic;
+SIGNAL \Add16~13\ : std_logic;
+SIGNAL \Add16~15\ : std_logic;
+SIGNAL \Add16~16_combout\ : std_logic;
+SIGNAL \Add16~14_combout\ : std_logic;
+SIGNAL \Add16~12_combout\ : std_logic;
+SIGNAL \Add16~10_combout\ : std_logic;
+SIGNAL \Add16~8_combout\ : std_logic;
+SIGNAL \Add16~6_combout\ : std_logic;
+SIGNAL \Add16~4_combout\ : std_logic;
+SIGNAL \Add16~2_combout\ : std_logic;
+SIGNAL \Add16~0_combout\ : std_logic;
+SIGNAL \LessThan16~1_cout\ : std_logic;
+SIGNAL \LessThan16~3_cout\ : std_logic;
+SIGNAL \LessThan16~5_cout\ : std_logic;
+SIGNAL \LessThan16~7_cout\ : std_logic;
+SIGNAL \LessThan16~9_cout\ : std_logic;
+SIGNAL \LessThan16~11_cout\ : std_logic;
+SIGNAL \LessThan16~13_cout\ : std_logic;
+SIGNAL \LessThan16~15_cout\ : std_logic;
+SIGNAL \LessThan16~17_cout\ : std_logic;
+SIGNAL \LessThan16~18_combout\ : std_logic;
 SIGNAL \gin~6_combout\ : std_logic;
-SIGNAL \gin~4_combout\ : std_logic;
-SIGNAL \Add12~1\ : std_logic;
-SIGNAL \Add12~3\ : std_logic;
-SIGNAL \Add12~5\ : std_logic;
-SIGNAL \Add12~7\ : std_logic;
-SIGNAL \Add12~9\ : std_logic;
-SIGNAL \Add12~11\ : std_logic;
-SIGNAL \Add12~13\ : std_logic;
-SIGNAL \Add12~15\ : std_logic;
-SIGNAL \Add12~16_combout\ : std_logic;
-SIGNAL \Add12~14_combout\ : std_logic;
-SIGNAL \Add12~12_combout\ : std_logic;
-SIGNAL \Add12~10_combout\ : std_logic;
-SIGNAL \Add12~8_combout\ : std_logic;
-SIGNAL \Add12~6_combout\ : std_logic;
-SIGNAL \Add12~4_combout\ : std_logic;
-SIGNAL \Add12~2_combout\ : std_logic;
-SIGNAL \Add12~0_combout\ : std_logic;
-SIGNAL \LessThan10~1_cout\ : std_logic;
-SIGNAL \LessThan10~3_cout\ : std_logic;
-SIGNAL \LessThan10~5_cout\ : std_logic;
-SIGNAL \LessThan10~7_cout\ : std_logic;
-SIGNAL \LessThan10~9_cout\ : std_logic;
-SIGNAL \LessThan10~11_cout\ : std_logic;
-SIGNAL \LessThan10~13_cout\ : std_logic;
-SIGNAL \LessThan10~15_cout\ : std_logic;
-SIGNAL \LessThan10~17_cout\ : std_logic;
-SIGNAL \LessThan10~18_combout\ : std_logic;
-SIGNAL \gin~14_combout\ : std_logic;
-SIGNAL \gin~3_combout\ : std_logic;
-SIGNAL \gin~2_combout\ : std_logic;
-SIGNAL \Add13~1\ : std_logic;
-SIGNAL \Add13~3\ : std_logic;
-SIGNAL \Add13~5\ : std_logic;
-SIGNAL \Add13~7\ : std_logic;
-SIGNAL \Add13~9\ : std_logic;
-SIGNAL \Add13~11\ : std_logic;
-SIGNAL \Add13~13\ : std_logic;
-SIGNAL \Add13~15\ : std_logic;
-SIGNAL \Add13~16_combout\ : std_logic;
-SIGNAL \Add13~14_combout\ : std_logic;
-SIGNAL \Add13~12_combout\ : std_logic;
-SIGNAL \Add13~10_combout\ : std_logic;
-SIGNAL \Add13~8_combout\ : std_logic;
-SIGNAL \Add13~6_combout\ : std_logic;
-SIGNAL \Add13~4_combout\ : std_logic;
-SIGNAL \Add13~2_combout\ : std_logic;
-SIGNAL \Add13~0_combout\ : std_logic;
-SIGNAL \LessThan11~1_cout\ : std_logic;
-SIGNAL \LessThan11~3_cout\ : std_logic;
-SIGNAL \LessThan11~5_cout\ : std_logic;
-SIGNAL \LessThan11~7_cout\ : std_logic;
-SIGNAL \LessThan11~9_cout\ : std_logic;
-SIGNAL \LessThan11~11_cout\ : std_logic;
-SIGNAL \LessThan11~13_cout\ : std_logic;
-SIGNAL \LessThan11~15_cout\ : std_logic;
-SIGNAL \LessThan11~17_cout\ : std_logic;
-SIGNAL \LessThan11~18_combout\ : std_logic;
-SIGNAL \gin~15_combout\ : std_logic;
-SIGNAL \gin~16_combout\ : std_logic;
-SIGNAL \iCtlVga|greenComb[0]~6_combout\ : std_logic;
+SIGNAL \iCtlVga|greenComb[0]~2_combout\ : std_logic;
+SIGNAL \iCtlVga|gOut[0]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|gOut[1]~feeder_combout\ : std_logic;
 SIGNAL \iCtlVga|gOut[2]~feeder_combout\ : std_logic;
 SIGNAL \iCtlVga|gOut[3]~feeder_combout\ : std_logic;
 SIGNAL \iCtlVga|blueComb[0]~0_combout\ : std_logic;
-SIGNAL \iCtlVga|blueComb[0]~1_combout\ : std_logic;
 SIGNAL \iCtlVga|bOut[0]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|bOut[1]~feeder_combout\ : std_logic;
+SIGNAL \iCtlVga|bOut[2]~feeder_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|WideOr1~0_combout\ : std_logic;
 SIGNAL \UUT_accel|WideOr3~combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|Selector37~4_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|Selector37~5_combout\ : std_logic;
+SIGNAL \UUT_accel|WideOr1~combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|Selector37~6_combout\ : std_logic;
+SIGNAL \UUT_accel|WideOr0~combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|Selector37~7_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|Selector37~2_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|Selector37~1_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|address_mux~1_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|Selector37~2_combout\ : std_logic;
 SIGNAL \UUT_accel|WideOr4~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|Selector37~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|Selector37~3_combout\ : std_logic;
-SIGNAL \UUT_accel|WideOr0~combout\ : std_logic;
-SIGNAL \UUT_accel|WideOr1~combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|Selector37~6_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|Selector37~7_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|WideOr1~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|Selector37~8_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|WideOr0~0_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|WideOr0~1_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|WideOr0~2_combout\ : std_logic;
-SIGNAL \UUT_accel|iacc|WideOr0~4_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|WideOr0~3_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|WideOr0~4_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|WideOr0~1_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|WideOr0~0_combout\ : std_logic;
+SIGNAL \UUT_accel|iacc|WideOr0~2_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|WideOr0~combout\ : std_logic;
-SIGNAL \UUT_accel|resY1\ : std_logic_vector(7 DOWNTO 0);
-SIGNAL \UUT_accel|resX1\ : std_logic_vector(7 DOWNTO 0);
-SIGNAL \UUT_accel|iacc|cpt1Mhz_reg\ : std_logic_vector(7 DOWNTO 0);
-SIGNAL \iCtlVga|beamY\ : std_logic_vector(9 DOWNTO 0);
+SIGNAL \score[0]~7_combout\ : std_logic;
+SIGNAL \ch0_reg[0]~0_combout\ : std_logic;
+SIGNAL \score[1]~8_combout\ : std_logic;
+SIGNAL \mux~2_combout\ : std_logic;
+SIGNAL \mux~3_combout\ : std_logic;
+SIGNAL \mux~4_combout\ : std_logic;
+SIGNAL \ch0_reg[1]~3_combout\ : std_logic;
+SIGNAL \score[1]~9\ : std_logic;
+SIGNAL \score[2]~10_combout\ : std_logic;
+SIGNAL \score[2]~11\ : std_logic;
+SIGNAL \score[3]~12_combout\ : std_logic;
+SIGNAL \ch0_reg[3]~1_combout\ : std_logic;
+SIGNAL \ch0_reg[2]~2_combout\ : std_logic;
+SIGNAL \iaff|hex0[0]~0_combout\ : std_logic;
+SIGNAL \iaff|hex0[1]~1_combout\ : std_logic;
+SIGNAL \iaff|hex0[2]~2_combout\ : std_logic;
+SIGNAL \iaff|hex0[3]~3_combout\ : std_logic;
+SIGNAL \iaff|hex0[4]~4_combout\ : std_logic;
+SIGNAL \iaff|hex0[5]~5_combout\ : std_logic;
+SIGNAL \iaff|hex0[6]~6_combout\ : std_logic;
+SIGNAL \score[3]~13\ : std_logic;
+SIGNAL \score[4]~14_combout\ : std_logic;
+SIGNAL \ch1_reg[0]~0_combout\ : std_logic;
+SIGNAL \score[4]~15\ : std_logic;
+SIGNAL \score[5]~16_combout\ : std_logic;
+SIGNAL \score[5]~17\ : std_logic;
+SIGNAL \score[6]~18_combout\ : std_logic;
+SIGNAL \ch1_reg[2]~1_combout\ : std_logic;
+SIGNAL \ch1_reg[1]~2_combout\ : std_logic;
+SIGNAL \score[6]~19\ : std_logic;
+SIGNAL \score[7]~20_combout\ : std_logic;
+SIGNAL \iaff|hex1[0]~0_combout\ : std_logic;
+SIGNAL \iaff|hex1[0]~1_combout\ : std_logic;
+SIGNAL \iaff|hex1[1]~2_combout\ : std_logic;
+SIGNAL \iaff|hex1[2]~3_combout\ : std_logic;
+SIGNAL \iaff|hex1[3]~4_combout\ : std_logic;
+SIGNAL \iaff|hex1[4]~5_combout\ : std_logic;
+SIGNAL \iaff|hex1[5]~6_combout\ : std_logic;
+SIGNAL \iaff|hex1[6]~7_combout\ : std_logic;
+SIGNAL \iCtlVga|cptv\ : std_logic_vector(9 DOWNTO 0);
 SIGNAL \UUT_accel|iacc|address_reg\ : std_logic_vector(7 DOWNTO 0);
-SIGNAL \UUT_accel|resY2\ : std_logic_vector(7 DOWNTO 0);
-SIGNAL \iCtlVga|rOut\ : std_logic_vector(3 DOWNTO 0);
-SIGNAL cpt2 : std_logic_vector(25 DOWNTO 0);
 SIGNAL \iCtlVga|cpth\ : std_logic_vector(9 DOWNTO 0);
+SIGNAL \UUT_accel|resY1\ : std_logic_vector(7 DOWNTO 0);
+SIGNAL timer_sec : std_logic_vector(5 DOWNTO 0);
 SIGNAL \iCtlVga|beamX\ : std_logic_vector(9 DOWNTO 0);
+SIGNAL \UUT_accel|resX1\ : std_logic_vector(7 DOWNTO 0);
+SIGNAL score : std_logic_vector(7 DOWNTO 0);
+SIGNAL \iCtlVga|beamY\ : std_logic_vector(9 DOWNTO 0);
+SIGNAL \UUT_accel|iacc|cpt1Mhz_reg\ : std_logic_vector(7 DOWNTO 0);
 SIGNAL \UUT_accel|resX2\ : std_logic_vector(7 DOWNTO 0);
 SIGNAL \iCtlVga|gOut\ : std_logic_vector(3 DOWNTO 0);
-SIGNAL \iCtlVga|cptv\ : std_logic_vector(9 DOWNTO 0);
-SIGNAL \iCtlVga|bOut\ : std_logic_vector(3 DOWNTO 0);
+SIGNAL timer_cpt : std_logic_vector(31 DOWNTO 0);
+SIGNAL \UUT_accel|resY2\ : std_logic_vector(7 DOWNTO 0);
+SIGNAL \iCtlVga|rOut\ : std_logic_vector(3 DOWNTO 0);
 SIGNAL cptpos : std_logic_vector(3 DOWNTO 0);
+SIGNAL \iCtlVga|bOut\ : std_logic_vector(3 DOWNTO 0);
+SIGNAL \ALT_INV_reset~input_o\ : std_logic;
+SIGNAL \iaff|ALT_INV_hex0[6]~6_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|ALT_INV_WideOr0~combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|ALT_INV_WideOr1~0_combout\ : std_logic;
 SIGNAL \UUT_accel|iacc|ALT_INV_currentState.stIDLE~q\ : std_logic;
-SIGNAL \ALT_INV_reset~input_o\ : std_logic;
 
 COMPONENT hard_block
     PORT (
@@ -983,10 +1093,11 @@ ww_devpor <= devpor;
 \UUT_accel|Selector14~0clkctrl_INCLK_bus\ <= (vcc & vcc & vcc & \UUT_accel|Selector14~0_combout\);
 
 \clk50~inputclkctrl_INCLK_bus\ <= (vcc & vcc & vcc & \clk50~input_o\);
+\ALT_INV_reset~input_o\ <= NOT \reset~input_o\;
+\iaff|ALT_INV_hex0[6]~6_combout\ <= NOT \iaff|hex0[6]~6_combout\;
 \UUT_accel|iacc|ALT_INV_WideOr0~combout\ <= NOT \UUT_accel|iacc|WideOr0~combout\;
 \UUT_accel|iacc|ALT_INV_WideOr1~0_combout\ <= NOT \UUT_accel|iacc|WideOr1~0_combout\;
 \UUT_accel|iacc|ALT_INV_currentState.stIDLE~q\ <= NOT \UUT_accel|iacc|currentState.stIDLE~q\;
-\ALT_INV_reset~input_o\ <= NOT \reset~input_o\;
 auto_generated_inst : hard_block
 PORT MAP (
 	devoe => ww_devoe,
@@ -1218,7 +1329,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|hex0[0]~0_combout\,
 	devoe => ww_devoe,
 	o => \hex0top[0]~output_o\);
 
@@ -1230,7 +1341,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => VCC,
+	i => \iaff|hex0[1]~1_combout\,
 	devoe => ww_devoe,
 	o => \hex0top[1]~output_o\);
 
@@ -1242,7 +1353,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => VCC,
+	i => \iaff|hex0[2]~2_combout\,
 	devoe => ww_devoe,
 	o => \hex0top[2]~output_o\);
 
@@ -1254,7 +1365,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => VCC,
+	i => \iaff|hex0[3]~3_combout\,
 	devoe => ww_devoe,
 	o => \hex0top[3]~output_o\);
 
@@ -1266,7 +1377,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|hex0[4]~4_combout\,
 	devoe => ww_devoe,
 	o => \hex0top[4]~output_o\);
 
@@ -1278,7 +1389,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|hex0[5]~5_combout\,
 	devoe => ww_devoe,
 	o => \hex0top[5]~output_o\);
 
@@ -1290,7 +1401,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|ALT_INV_hex0[6]~6_combout\,
 	devoe => ww_devoe,
 	o => \hex0top[6]~output_o\);
 
@@ -1314,7 +1425,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|hex1[0]~1_combout\,
 	devoe => ww_devoe,
 	o => \hex1top[0]~output_o\);
 
@@ -1326,7 +1437,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => VCC,
+	i => \iaff|hex1[1]~2_combout\,
 	devoe => ww_devoe,
 	o => \hex1top[1]~output_o\);
 
@@ -1338,7 +1449,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => VCC,
+	i => \iaff|hex1[2]~3_combout\,
 	devoe => ww_devoe,
 	o => \hex1top[2]~output_o\);
 
@@ -1350,7 +1461,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => VCC,
+	i => \iaff|hex1[3]~4_combout\,
 	devoe => ww_devoe,
 	o => \hex1top[3]~output_o\);
 
@@ -1362,7 +1473,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|hex1[4]~5_combout\,
 	devoe => ww_devoe,
 	o => \hex1top[4]~output_o\);
 
@@ -1374,7 +1485,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|hex1[5]~6_combout\,
 	devoe => ww_devoe,
 	o => \hex1top[5]~output_o\);
 
@@ -1386,7 +1497,7 @@ GENERIC MAP (
 	open_drain_output => "false")
 -- pragma translate_on
 PORT MAP (
-	i => GND,
+	i => \iaff|hex1[6]~7_combout\,
 	devoe => ww_devoe,
 	o => \hex1top[6]~output_o\);
 
@@ -1811,32 +1922,32 @@ PORT MAP (
 	devpor => ww_devpor,
 	outclk => \clk50~inputclkctrl_outclk\);
 
--- Location: LCCOMB_X45_Y50_N30
+-- Location: LCCOMB_X45_Y51_N4
 \iCtlVga|ckdiv2~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|ckdiv2~0_combout\ = !\iCtlVga|ckdiv2~q\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000011111111",
+	lut_mask => "0000111100001111",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datad => \iCtlVga|ckdiv2~q\,
+	datac => \iCtlVga|ckdiv2~q\,
 	combout => \iCtlVga|ckdiv2~0_combout\);
 
--- Location: LCCOMB_X45_Y50_N22
+-- Location: LCCOMB_X45_Y50_N24
 \iCtlVga|ckdiv2~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|ckdiv2~feeder_combout\ = \iCtlVga|ckdiv2~0_combout\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011110000",
+	lut_mask => "1100110011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \iCtlVga|ckdiv2~0_combout\,
+	datab => \iCtlVga|ckdiv2~0_combout\,
 	combout => \iCtlVga|ckdiv2~feeder_combout\);
 
 -- Location: IOIBUF_X51_Y54_N29
@@ -1851,7 +1962,7 @@ PORT MAP (
 	i => ww_reset,
 	o => \reset~input_o\);
 
--- Location: FF_X45_Y50_N23
+-- Location: FF_X45_Y50_N25
 \iCtlVga|ckdiv2\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -1866,7 +1977,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|ckdiv2~q\);
 
--- Location: CLKCTRL_G10
+-- Location: CLKCTRL_G14
 \iCtlVga|ckdiv2~clkctrl\ : fiftyfivenm_clkctrl
 -- pragma translate_off
 GENERIC MAP (
@@ -1879,7 +1990,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	outclk => \iCtlVga|ckdiv2~clkctrl_outclk\);
 
--- Location: LCCOMB_X47_Y36_N12
+-- Location: LCCOMB_X49_Y36_N6
 \iCtlVga|cpth[0]~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[0]~10_combout\ = \iCtlVga|cpth\(0) $ (VCC)
@@ -1896,42 +2007,7 @@ PORT MAP (
 	combout => \iCtlVga|cpth[0]~10_combout\,
 	cout => \iCtlVga|cpth[0]~11\);
 
--- Location: LCCOMB_X47_Y36_N10
-\iCtlVga|LessThan3~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|LessThan3~0_combout\ = (((!\iCtlVga|cpth\(1) & !\iCtlVga|cpth\(2))) # (!\iCtlVga|cpth\(3))) # (!\iCtlVga|cpth\(4))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101111101111111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cpth\(4),
-	datab => \iCtlVga|cpth\(1),
-	datac => \iCtlVga|cpth\(3),
-	datad => \iCtlVga|cpth\(2),
-	combout => \iCtlVga|LessThan3~0_combout\);
-
--- Location: LCCOMB_X47_Y36_N24
-\iCtlVga|cpth[6]~22\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|cpth[6]~22_combout\ = (\iCtlVga|cpth\(6) & (\iCtlVga|cpth[5]~21\ $ (GND))) # (!\iCtlVga|cpth\(6) & (!\iCtlVga|cpth[5]~21\ & VCC))
--- \iCtlVga|cpth[6]~23\ = CARRY((\iCtlVga|cpth\(6) & !\iCtlVga|cpth[5]~21\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100001100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cpth\(6),
-	datad => VCC,
-	cin => \iCtlVga|cpth[5]~21\,
-	combout => \iCtlVga|cpth[6]~22_combout\,
-	cout => \iCtlVga|cpth[6]~23\);
-
--- Location: LCCOMB_X47_Y36_N26
+-- Location: LCCOMB_X49_Y36_N20
 \iCtlVga|cpth[7]~24\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[7]~24_combout\ = (\iCtlVga|cpth\(7) & (!\iCtlVga|cpth[6]~23\)) # (!\iCtlVga|cpth\(7) & ((\iCtlVga|cpth[6]~23\) # (GND)))
@@ -1949,23 +2025,7 @@ PORT MAP (
 	combout => \iCtlVga|cpth[7]~24_combout\,
 	cout => \iCtlVga|cpth[7]~25\);
 
--- Location: FF_X47_Y36_N27
-\iCtlVga|cpth[7]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|cpth[7]~24_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	sclr => \iCtlVga|LessThan3~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|cpth\(7));
-
--- Location: LCCOMB_X47_Y36_N28
+-- Location: LCCOMB_X49_Y36_N22
 \iCtlVga|cpth[8]~26\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[8]~26_combout\ = (\iCtlVga|cpth\(8) & (\iCtlVga|cpth[7]~25\ $ (GND))) # (!\iCtlVga|cpth\(8) & (!\iCtlVga|cpth[7]~25\ & VCC))
@@ -1973,17 +2033,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100001100001100",
+	lut_mask => "1010010100001010",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \iCtlVga|cpth\(8),
+	dataa => \iCtlVga|cpth\(8),
 	datad => VCC,
 	cin => \iCtlVga|cpth[7]~25\,
 	combout => \iCtlVga|cpth[8]~26_combout\,
 	cout => \iCtlVga|cpth[8]~27\);
 
--- Location: FF_X47_Y36_N29
+-- Location: FF_X49_Y36_N23
 \iCtlVga|cpth[8]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -1999,22 +2059,22 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(8));
 
--- Location: LCCOMB_X47_Y36_N30
+-- Location: LCCOMB_X49_Y36_N24
 \iCtlVga|cpth[9]~28\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|cpth[9]~28_combout\ = \iCtlVga|cpth\(9) $ (\iCtlVga|cpth[8]~27\)
+-- \iCtlVga|cpth[9]~28_combout\ = \iCtlVga|cpth[8]~27\ $ (\iCtlVga|cpth\(9))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101001011010",
+	lut_mask => "0000111111110000",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(9),
+	datad => \iCtlVga|cpth\(9),
 	cin => \iCtlVga|cpth[8]~27\,
 	combout => \iCtlVga|cpth[9]~28_combout\);
 
--- Location: FF_X47_Y36_N31
+-- Location: FF_X49_Y36_N25
 \iCtlVga|cpth[9]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2030,40 +2090,57 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(9));
 
--- Location: LCCOMB_X47_Y36_N0
+-- Location: LCCOMB_X49_Y36_N30
+\iCtlVga|LessThan3~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|LessThan3~0_combout\ = (((!\iCtlVga|cpth\(1) & !\iCtlVga|cpth\(2))) # (!\iCtlVga|cpth\(4))) # (!\iCtlVga|cpth\(3))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011011111111111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cpth\(1),
+	datab => \iCtlVga|cpth\(3),
+	datac => \iCtlVga|cpth\(2),
+	datad => \iCtlVga|cpth\(4),
+	combout => \iCtlVga|LessThan3~0_combout\);
+
+-- Location: LCCOMB_X49_Y36_N4
 \iCtlVga|LessThan3~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|LessThan3~1_combout\ = (!\iCtlVga|cpth\(5) & (!\iCtlVga|cpth\(7) & !\iCtlVga|cpth\(6)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000000000101",
+	lut_mask => "0000000000000011",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(5),
+	datab => \iCtlVga|cpth\(5),
 	datac => \iCtlVga|cpth\(7),
 	datad => \iCtlVga|cpth\(6),
 	combout => \iCtlVga|LessThan3~1_combout\);
 
--- Location: LCCOMB_X47_Y36_N6
+-- Location: LCCOMB_X49_Y36_N26
 \iCtlVga|LessThan3~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|LessThan3~2_combout\ = (\iCtlVga|cpth\(8) & (\iCtlVga|cpth\(9) & ((!\iCtlVga|LessThan3~1_combout\) # (!\iCtlVga|LessThan3~0_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0100000011000000",
+	lut_mask => "0000100010001000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|LessThan3~0_combout\,
-	datab => \iCtlVga|cpth\(8),
-	datac => \iCtlVga|cpth\(9),
+	dataa => \iCtlVga|cpth\(8),
+	datab => \iCtlVga|cpth\(9),
+	datac => \iCtlVga|LessThan3~0_combout\,
 	datad => \iCtlVga|LessThan3~1_combout\,
 	combout => \iCtlVga|LessThan3~2_combout\);
 
--- Location: FF_X47_Y36_N13
+-- Location: FF_X49_Y36_N7
 \iCtlVga|cpth[0]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2079,7 +2156,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(0));
 
--- Location: LCCOMB_X47_Y36_N14
+-- Location: LCCOMB_X49_Y36_N8
 \iCtlVga|cpth[1]~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[1]~12_combout\ = (\iCtlVga|cpth\(1) & (!\iCtlVga|cpth[0]~11\)) # (!\iCtlVga|cpth\(1) & ((\iCtlVga|cpth[0]~11\) # (GND)))
@@ -2097,7 +2174,7 @@ PORT MAP (
 	combout => \iCtlVga|cpth[1]~12_combout\,
 	cout => \iCtlVga|cpth[1]~13\);
 
--- Location: FF_X47_Y36_N15
+-- Location: FF_X49_Y36_N9
 \iCtlVga|cpth[1]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2113,7 +2190,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(1));
 
--- Location: LCCOMB_X47_Y36_N16
+-- Location: LCCOMB_X49_Y36_N10
 \iCtlVga|cpth[2]~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[2]~14_combout\ = (\iCtlVga|cpth\(2) & (\iCtlVga|cpth[1]~13\ $ (GND))) # (!\iCtlVga|cpth\(2) & (!\iCtlVga|cpth[1]~13\ & VCC))
@@ -2121,17 +2198,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010010100001010",
+	lut_mask => "1100001100001100",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(2),
+	datab => \iCtlVga|cpth\(2),
 	datad => VCC,
 	cin => \iCtlVga|cpth[1]~13\,
 	combout => \iCtlVga|cpth[2]~14_combout\,
 	cout => \iCtlVga|cpth[2]~15\);
 
--- Location: FF_X47_Y36_N17
+-- Location: FF_X49_Y36_N11
 \iCtlVga|cpth[2]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2147,7 +2224,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(2));
 
--- Location: LCCOMB_X47_Y36_N18
+-- Location: LCCOMB_X49_Y36_N12
 \iCtlVga|cpth[3]~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[3]~16_combout\ = (\iCtlVga|cpth\(3) & (!\iCtlVga|cpth[2]~15\)) # (!\iCtlVga|cpth\(3) & ((\iCtlVga|cpth[2]~15\) # (GND)))
@@ -2155,17 +2232,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101001011111",
+	lut_mask => "0011110000111111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(3),
+	datab => \iCtlVga|cpth\(3),
 	datad => VCC,
 	cin => \iCtlVga|cpth[2]~15\,
 	combout => \iCtlVga|cpth[3]~16_combout\,
 	cout => \iCtlVga|cpth[3]~17\);
 
--- Location: FF_X47_Y36_N19
+-- Location: FF_X49_Y36_N13
 \iCtlVga|cpth[3]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2181,7 +2258,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(3));
 
--- Location: LCCOMB_X47_Y36_N20
+-- Location: LCCOMB_X49_Y36_N14
 \iCtlVga|cpth[4]~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[4]~18_combout\ = (\iCtlVga|cpth\(4) & (\iCtlVga|cpth[3]~17\ $ (GND))) # (!\iCtlVga|cpth\(4) & (!\iCtlVga|cpth[3]~17\ & VCC))
@@ -2199,7 +2276,7 @@ PORT MAP (
 	combout => \iCtlVga|cpth[4]~18_combout\,
 	cout => \iCtlVga|cpth[4]~19\);
 
--- Location: FF_X47_Y36_N21
+-- Location: FF_X49_Y36_N15
 \iCtlVga|cpth[4]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2215,7 +2292,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(4));
 
--- Location: LCCOMB_X47_Y36_N22
+-- Location: LCCOMB_X49_Y36_N16
 \iCtlVga|cpth[5]~20\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cpth[5]~20_combout\ = (\iCtlVga|cpth\(5) & (!\iCtlVga|cpth[4]~19\)) # (!\iCtlVga|cpth\(5) & ((\iCtlVga|cpth[4]~19\) # (GND)))
@@ -2223,17 +2300,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101001011111",
+	lut_mask => "0011110000111111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(5),
+	datab => \iCtlVga|cpth\(5),
 	datad => VCC,
 	cin => \iCtlVga|cpth[4]~19\,
 	combout => \iCtlVga|cpth[5]~20_combout\,
 	cout => \iCtlVga|cpth[5]~21\);
 
--- Location: FF_X47_Y36_N23
+-- Location: FF_X49_Y36_N17
 \iCtlVga|cpth[5]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2249,7 +2326,25 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(5));
 
--- Location: FF_X47_Y36_N25
+-- Location: LCCOMB_X49_Y36_N18
+\iCtlVga|cpth[6]~22\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|cpth[6]~22_combout\ = (\iCtlVga|cpth\(6) & (\iCtlVga|cpth[5]~21\ $ (GND))) # (!\iCtlVga|cpth\(6) & (!\iCtlVga|cpth[5]~21\ & VCC))
+-- \iCtlVga|cpth[6]~23\ = CARRY((\iCtlVga|cpth\(6) & !\iCtlVga|cpth[5]~21\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|cpth\(6),
+	datad => VCC,
+	cin => \iCtlVga|cpth[5]~21\,
+	combout => \iCtlVga|cpth[6]~22_combout\,
+	cout => \iCtlVga|cpth[6]~23\);
+
+-- Location: FF_X49_Y36_N19
 \iCtlVga|cpth[6]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2265,10 +2360,26 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cpth\(6));
 
--- Location: LCCOMB_X47_Y36_N2
+-- Location: FF_X49_Y36_N21
+\iCtlVga|cpth[7]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
+	d => \iCtlVga|cpth[7]~24_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	sclr => \iCtlVga|LessThan3~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|cpth\(7));
+
+-- Location: LCCOMB_X50_Y36_N30
 \iCtlVga|LessThan0~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|LessThan0~0_combout\ = (((!\iCtlVga|cpth\(1)) # (!\iCtlVga|cpth\(3))) # (!\iCtlVga|cpth\(4))) # (!\iCtlVga|cpth\(0))
+-- \iCtlVga|LessThan0~0_combout\ = (((!\iCtlVga|cpth\(3)) # (!\iCtlVga|cpth\(0))) # (!\iCtlVga|cpth\(1))) # (!\iCtlVga|cpth\(4))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -2276,47 +2387,47 @@ GENERIC MAP (
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(0),
-	datab => \iCtlVga|cpth\(4),
-	datac => \iCtlVga|cpth\(3),
-	datad => \iCtlVga|cpth\(1),
+	dataa => \iCtlVga|cpth\(4),
+	datab => \iCtlVga|cpth\(1),
+	datac => \iCtlVga|cpth\(0),
+	datad => \iCtlVga|cpth\(3),
 	combout => \iCtlVga|LessThan0~0_combout\);
 
--- Location: LCCOMB_X46_Y36_N6
+-- Location: LCCOMB_X50_Y36_N28
 \iCtlVga|LessThan0~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|LessThan0~1_combout\ = ((!\iCtlVga|cpth\(5) & ((\iCtlVga|LessThan0~0_combout\) # (!\iCtlVga|cpth\(2))))) # (!\iCtlVga|cpth\(6))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0111011101010111",
+	lut_mask => "0000101111111111",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(6),
-	datab => \iCtlVga|cpth\(5),
-	datac => \iCtlVga|cpth\(2),
-	datad => \iCtlVga|LessThan0~0_combout\,
+	dataa => \iCtlVga|LessThan0~0_combout\,
+	datab => \iCtlVga|cpth\(2),
+	datac => \iCtlVga|cpth\(5),
+	datad => \iCtlVga|cpth\(6),
 	combout => \iCtlVga|LessThan0~1_combout\);
 
--- Location: LCCOMB_X46_Y36_N4
+-- Location: LCCOMB_X50_Y36_N2
 \iCtlVga|LessThan0~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|LessThan0~2_combout\ = ((\iCtlVga|cpth\(7)) # ((\iCtlVga|cpth\(9)) # (\iCtlVga|cpth\(8)))) # (!\iCtlVga|LessThan0~1_combout\)
+-- \iCtlVga|LessThan0~2_combout\ = (\iCtlVga|cpth\(7)) # ((\iCtlVga|cpth\(8)) # ((\iCtlVga|cpth\(9)) # (!\iCtlVga|LessThan0~1_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111111101",
+	lut_mask => "1111111011111111",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|LessThan0~1_combout\,
-	datab => \iCtlVga|cpth\(7),
+	dataa => \iCtlVga|cpth\(7),
+	datab => \iCtlVga|cpth\(8),
 	datac => \iCtlVga|cpth\(9),
-	datad => \iCtlVga|cpth\(8),
+	datad => \iCtlVga|LessThan0~1_combout\,
 	combout => \iCtlVga|LessThan0~2_combout\);
 
--- Location: FF_X46_Y36_N5
+-- Location: FF_X50_Y36_N3
 \iCtlVga|hsync\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2330,7 +2441,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|hsync~q\);
 
--- Location: LCCOMB_X49_Y38_N0
+-- Location: LCCOMB_X44_Y36_N10
 \iCtlVga|Add1~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~0_combout\ = \iCtlVga|cptv\(0) $ (VCC)
@@ -2347,102 +2458,7 @@ PORT MAP (
 	combout => \iCtlVga|Add1~0_combout\,
 	cout => \iCtlVga|Add1~1\);
 
--- Location: LCCOMB_X47_Y38_N16
-\iCtlVga|cptvmux[0]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|cptvmux[0]~1_combout\ = (\iCtlVga|Add1~0_combout\ & \iCtlVga|LessThan7~2_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \iCtlVga|Add1~0_combout\,
-	datad => \iCtlVga|LessThan7~2_combout\,
-	combout => \iCtlVga|cptvmux[0]~1_combout\);
-
--- Location: LCCOMB_X47_Y38_N14
-\iCtlVga|cptv[4]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|cptv[4]~0_combout\ = (\iCtlVga|LessThan3~2_combout\) # (!\iCtlVga|LessThan7~2_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011111111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \iCtlVga|LessThan3~2_combout\,
-	datad => \iCtlVga|LessThan7~2_combout\,
-	combout => \iCtlVga|cptv[4]~0_combout\);
-
--- Location: FF_X47_Y38_N17
-\iCtlVga|cptv[0]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|cptvmux[0]~1_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \iCtlVga|cptv[4]~0_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|cptv\(0));
-
--- Location: LCCOMB_X49_Y38_N2
-\iCtlVga|Add1~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|Add1~2_combout\ = (\iCtlVga|cptv\(1) & (!\iCtlVga|Add1~1\)) # (!\iCtlVga|cptv\(1) & ((\iCtlVga|Add1~1\) # (GND)))
--- \iCtlVga|Add1~3\ = CARRY((!\iCtlVga|Add1~1\) # (!\iCtlVga|cptv\(1)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cptv\(1),
-	datad => VCC,
-	cin => \iCtlVga|Add1~1\,
-	combout => \iCtlVga|Add1~2_combout\,
-	cout => \iCtlVga|Add1~3\);
-
--- Location: LCCOMB_X49_Y38_N28
-\iCtlVga|cptvmux[1]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|cptvmux[1]~0_combout\ = (\iCtlVga|LessThan7~2_combout\ & \iCtlVga|Add1~2_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100110000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|LessThan7~2_combout\,
-	datad => \iCtlVga|Add1~2_combout\,
-	combout => \iCtlVga|cptvmux[1]~0_combout\);
-
--- Location: FF_X49_Y38_N29
-\iCtlVga|cptv[1]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|cptvmux[1]~0_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \iCtlVga|cptv[4]~0_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|cptv\(1));
-
--- Location: LCCOMB_X49_Y38_N4
+-- Location: LCCOMB_X44_Y36_N14
 \iCtlVga|Add1~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~4_combout\ = (\iCtlVga|cptv\(2) & (\iCtlVga|Add1~3\ $ (GND))) # (!\iCtlVga|cptv\(2) & (!\iCtlVga|Add1~3\ & VCC))
@@ -2450,17 +2466,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100001100001100",
+	lut_mask => "1010010100001010",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \iCtlVga|cptv\(2),
+	dataa => \iCtlVga|cptv\(2),
 	datad => VCC,
 	cin => \iCtlVga|Add1~3\,
 	combout => \iCtlVga|Add1~4_combout\,
 	cout => \iCtlVga|Add1~5\);
 
--- Location: LCCOMB_X49_Y38_N6
+-- Location: LCCOMB_X44_Y36_N16
 \iCtlVga|Add1~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~6_combout\ = (\iCtlVga|cptv\(3) & (!\iCtlVga|Add1~5\)) # (!\iCtlVga|cptv\(3) & ((\iCtlVga|Add1~5\) # (GND)))
@@ -2478,24 +2494,24 @@ PORT MAP (
 	combout => \iCtlVga|Add1~6_combout\,
 	cout => \iCtlVga|Add1~7\);
 
--- Location: LCCOMB_X46_Y38_N28
+-- Location: LCCOMB_X45_Y36_N24
 \iCtlVga|cptv[3]~7\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|cptv[3]~7_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~6_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(3)))))
+-- \iCtlVga|cptv[3]~7_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|Add1~6_combout\)) # (!\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|cptv\(3))))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100100001000000",
+	lut_mask => "1000100011000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|LessThan3~2_combout\,
+	dataa => \iCtlVga|Add1~6_combout\,
 	datab => \iCtlVga|LessThan7~2_combout\,
 	datac => \iCtlVga|cptv\(3),
-	datad => \iCtlVga|Add1~6_combout\,
+	datad => \iCtlVga|LessThan3~2_combout\,
 	combout => \iCtlVga|cptv[3]~7_combout\);
 
--- Location: FF_X46_Y38_N29
+-- Location: FF_X45_Y36_N25
 \iCtlVga|cptv[3]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2510,7 +2526,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(3));
 
--- Location: LCCOMB_X49_Y38_N8
+-- Location: LCCOMB_X44_Y36_N18
 \iCtlVga|Add1~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~8_combout\ = (\iCtlVga|cptv\(4) & (\iCtlVga|Add1~7\ $ (GND))) # (!\iCtlVga|cptv\(4) & (!\iCtlVga|Add1~7\ & VCC))
@@ -2528,24 +2544,24 @@ PORT MAP (
 	combout => \iCtlVga|Add1~8_combout\,
 	cout => \iCtlVga|Add1~9\);
 
--- Location: LCCOMB_X46_Y38_N2
+-- Location: LCCOMB_X45_Y36_N26
 \iCtlVga|cptv[4]~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|cptv[4]~3_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~8_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(4)))))
+-- \iCtlVga|cptv[4]~3_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|Add1~8_combout\)) # (!\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|cptv\(4))))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100100001000000",
+	lut_mask => "1000100011000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|LessThan3~2_combout\,
+	dataa => \iCtlVga|Add1~8_combout\,
 	datab => \iCtlVga|LessThan7~2_combout\,
 	datac => \iCtlVga|cptv\(4),
-	datad => \iCtlVga|Add1~8_combout\,
+	datad => \iCtlVga|LessThan3~2_combout\,
 	combout => \iCtlVga|cptv[4]~3_combout\);
 
--- Location: FF_X46_Y38_N3
+-- Location: FF_X45_Y36_N27
 \iCtlVga|cptv[4]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2560,7 +2576,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(4));
 
--- Location: LCCOMB_X49_Y38_N10
+-- Location: LCCOMB_X44_Y36_N20
 \iCtlVga|Add1~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~10_combout\ = (\iCtlVga|cptv\(5) & (!\iCtlVga|Add1~9\)) # (!\iCtlVga|cptv\(5) & ((\iCtlVga|Add1~9\) # (GND)))
@@ -2568,34 +2584,34 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101001011111",
+	lut_mask => "0011110000111111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cptv\(5),
+	datab => \iCtlVga|cptv\(5),
 	datad => VCC,
 	cin => \iCtlVga|Add1~9\,
 	combout => \iCtlVga|Add1~10_combout\,
 	cout => \iCtlVga|Add1~11\);
 
--- Location: LCCOMB_X46_Y38_N24
+-- Location: LCCOMB_X45_Y36_N0
 \iCtlVga|cptv[5]~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|cptv[5]~2_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~10_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(5)))))
+-- \iCtlVga|cptv[5]~2_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|Add1~10_combout\)) # (!\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|cptv\(5))))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100100001000000",
+	lut_mask => "1000100011000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|LessThan3~2_combout\,
+	dataa => \iCtlVga|Add1~10_combout\,
 	datab => \iCtlVga|LessThan7~2_combout\,
 	datac => \iCtlVga|cptv\(5),
-	datad => \iCtlVga|Add1~10_combout\,
+	datad => \iCtlVga|LessThan3~2_combout\,
 	combout => \iCtlVga|cptv[5]~2_combout\);
 
--- Location: FF_X46_Y38_N25
+-- Location: FF_X45_Y36_N1
 \iCtlVga|cptv[5]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2610,7 +2626,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(5));
 
--- Location: LCCOMB_X49_Y38_N12
+-- Location: LCCOMB_X44_Y36_N22
 \iCtlVga|Add1~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~12_combout\ = (\iCtlVga|cptv\(6) & (\iCtlVga|Add1~11\ $ (GND))) # (!\iCtlVga|cptv\(6) & (!\iCtlVga|Add1~11\ & VCC))
@@ -2628,7 +2644,7 @@ PORT MAP (
 	combout => \iCtlVga|Add1~12_combout\,
 	cout => \iCtlVga|Add1~13\);
 
--- Location: LCCOMB_X47_Y38_N26
+-- Location: LCCOMB_X46_Y36_N0
 \iCtlVga|cptv[6]~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cptv[6]~6_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~12_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(6)))))
@@ -2645,7 +2661,7 @@ PORT MAP (
 	datad => \iCtlVga|Add1~12_combout\,
 	combout => \iCtlVga|cptv[6]~6_combout\);
 
--- Location: FF_X47_Y38_N27
+-- Location: FF_X46_Y36_N1
 \iCtlVga|cptv[6]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2660,7 +2676,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(6));
 
--- Location: LCCOMB_X49_Y38_N14
+-- Location: LCCOMB_X44_Y36_N24
 \iCtlVga|Add1~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~14_combout\ = (\iCtlVga|cptv\(7) & (!\iCtlVga|Add1~13\)) # (!\iCtlVga|cptv\(7) & ((\iCtlVga|Add1~13\) # (GND)))
@@ -2678,7 +2694,7 @@ PORT MAP (
 	combout => \iCtlVga|Add1~14_combout\,
 	cout => \iCtlVga|Add1~15\);
 
--- Location: LCCOMB_X47_Y38_N8
+-- Location: LCCOMB_X46_Y36_N30
 \iCtlVga|cptv[7]~5\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cptv[7]~5_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~14_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(7)))))
@@ -2695,7 +2711,7 @@ PORT MAP (
 	datad => \iCtlVga|Add1~14_combout\,
 	combout => \iCtlVga|cptv[7]~5_combout\);
 
--- Location: FF_X47_Y38_N9
+-- Location: FF_X46_Y36_N31
 \iCtlVga|cptv[7]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2710,7 +2726,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(7));
 
--- Location: LCCOMB_X49_Y38_N16
+-- Location: LCCOMB_X44_Y36_N26
 \iCtlVga|Add1~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|Add1~16_combout\ = (\iCtlVga|cptv\(8) & (\iCtlVga|Add1~15\ $ (GND))) # (!\iCtlVga|cptv\(8) & (!\iCtlVga|Add1~15\ & VCC))
@@ -2728,7 +2744,7 @@ PORT MAP (
 	combout => \iCtlVga|Add1~16_combout\,
 	cout => \iCtlVga|Add1~17\);
 
--- Location: LCCOMB_X47_Y38_N22
+-- Location: LCCOMB_X46_Y36_N28
 \iCtlVga|cptv[8]~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|cptv[8]~4_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~16_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(8)))))
@@ -2745,7 +2761,7 @@ PORT MAP (
 	datad => \iCtlVga|Add1~16_combout\,
 	combout => \iCtlVga|cptv[8]~4_combout\);
 
--- Location: FF_X47_Y38_N23
+-- Location: FF_X46_Y36_N29
 \iCtlVga|cptv[8]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2760,39 +2776,39 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(8));
 
--- Location: LCCOMB_X49_Y38_N18
+-- Location: LCCOMB_X44_Y36_N28
 \iCtlVga|Add1~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|Add1~18_combout\ = \iCtlVga|cptv\(9) $ (\iCtlVga|Add1~17\)
+-- \iCtlVga|Add1~18_combout\ = \iCtlVga|Add1~17\ $ (\iCtlVga|cptv\(9))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011110000111100",
+	lut_mask => "0000111111110000",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \iCtlVga|cptv\(9),
+	datad => \iCtlVga|cptv\(9),
 	cin => \iCtlVga|Add1~17\,
 	combout => \iCtlVga|Add1~18_combout\);
 
--- Location: LCCOMB_X47_Y38_N10
+-- Location: LCCOMB_X45_Y36_N22
 \iCtlVga|cptv[9]~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|cptv[9]~1_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~18_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(9)))))
+-- \iCtlVga|cptv[9]~1_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|Add1~18_combout\)) # (!\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|cptv\(9))))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100100001000000",
+	lut_mask => "1000100011000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|LessThan3~2_combout\,
+	dataa => \iCtlVga|Add1~18_combout\,
 	datab => \iCtlVga|LessThan7~2_combout\,
 	datac => \iCtlVga|cptv\(9),
-	datad => \iCtlVga|Add1~18_combout\,
+	datad => \iCtlVga|LessThan3~2_combout\,
 	combout => \iCtlVga|cptv[9]~1_combout\);
 
--- Location: FF_X47_Y38_N11
+-- Location: FF_X45_Y36_N23
 \iCtlVga|cptv[9]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2807,27 +2823,10 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(9));
 
--- Location: LCCOMB_X47_Y38_N30
-\iCtlVga|LessThan7~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|LessThan7~1_combout\ = (((!\iCtlVga|cptv\(0) & !\iCtlVga|cptv\(1))) # (!\iCtlVga|cptv\(2))) # (!\iCtlVga|cptv\(3))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011111101111111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cptv\(0),
-	datab => \iCtlVga|cptv\(3),
-	datac => \iCtlVga|cptv\(2),
-	datad => \iCtlVga|cptv\(1),
-	combout => \iCtlVga|LessThan7~1_combout\);
-
--- Location: LCCOMB_X47_Y38_N20
+-- Location: LCCOMB_X46_Y36_N14
 \iCtlVga|LessThan7~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|LessThan7~0_combout\ = (!\iCtlVga|cptv\(6) & (!\iCtlVga|cptv\(7) & (!\iCtlVga|cptv\(8) & !\iCtlVga|cptv\(4))))
+-- \iCtlVga|LessThan7~0_combout\ = (!\iCtlVga|cptv\(4) & (!\iCtlVga|cptv\(6) & (!\iCtlVga|cptv\(7) & !\iCtlVga|cptv\(8))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -2835,16 +2834,33 @@ GENERIC MAP (
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cptv\(6),
-	datab => \iCtlVga|cptv\(7),
-	datac => \iCtlVga|cptv\(8),
-	datad => \iCtlVga|cptv\(4),
+	dataa => \iCtlVga|cptv\(4),
+	datab => \iCtlVga|cptv\(6),
+	datac => \iCtlVga|cptv\(7),
+	datad => \iCtlVga|cptv\(8),
 	combout => \iCtlVga|LessThan7~0_combout\);
 
--- Location: LCCOMB_X47_Y38_N28
+-- Location: LCCOMB_X45_Y36_N30
+\iCtlVga|LessThan7~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|LessThan7~1_combout\ = (((!\iCtlVga|cptv\(1) & !\iCtlVga|cptv\(0))) # (!\iCtlVga|cptv\(2))) # (!\iCtlVga|cptv\(3))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0111011101111111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(3),
+	datab => \iCtlVga|cptv\(2),
+	datac => \iCtlVga|cptv\(1),
+	datad => \iCtlVga|cptv\(0),
+	combout => \iCtlVga|LessThan7~1_combout\);
+
+-- Location: LCCOMB_X46_Y36_N24
 \iCtlVga|LessThan7~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|LessThan7~2_combout\ = ((!\iCtlVga|cptv\(5) & (\iCtlVga|LessThan7~1_combout\ & \iCtlVga|LessThan7~0_combout\))) # (!\iCtlVga|cptv\(9))
+-- \iCtlVga|LessThan7~2_combout\ = ((!\iCtlVga|cptv\(5) & (\iCtlVga|LessThan7~0_combout\ & \iCtlVga|LessThan7~1_combout\))) # (!\iCtlVga|cptv\(9))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -2854,28 +2870,123 @@ GENERIC MAP (
 PORT MAP (
 	dataa => \iCtlVga|cptv\(5),
 	datab => \iCtlVga|cptv\(9),
-	datac => \iCtlVga|LessThan7~1_combout\,
-	datad => \iCtlVga|LessThan7~0_combout\,
+	datac => \iCtlVga|LessThan7~0_combout\,
+	datad => \iCtlVga|LessThan7~1_combout\,
 	combout => \iCtlVga|LessThan7~2_combout\);
 
--- Location: LCCOMB_X46_Y38_N22
-\iCtlVga|cptv[2]~8\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X44_Y36_N30
+\iCtlVga|cptvmux[0]~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|cptv[2]~8_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|Add1~4_combout\))) # (!\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|cptv\(2)))))
+-- \iCtlVga|cptvmux[0]~1_combout\ = (\iCtlVga|Add1~0_combout\ & \iCtlVga|LessThan7~2_combout\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100100001000000",
+	lut_mask => "1010000010100000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|LessThan3~2_combout\,
+	dataa => \iCtlVga|Add1~0_combout\,
+	datac => \iCtlVga|LessThan7~2_combout\,
+	combout => \iCtlVga|cptvmux[0]~1_combout\);
+
+-- Location: LCCOMB_X44_Y36_N0
+\iCtlVga|cptv[0]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|cptv[0]~0_combout\ = (\iCtlVga|LessThan3~2_combout\) # (!\iCtlVga|LessThan7~2_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100001111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \iCtlVga|LessThan7~2_combout\,
+	datad => \iCtlVga|LessThan3~2_combout\,
+	combout => \iCtlVga|cptv[0]~0_combout\);
+
+-- Location: FF_X44_Y36_N31
+\iCtlVga|cptv[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
+	d => \iCtlVga|cptvmux[0]~1_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \iCtlVga|cptv[0]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|cptv\(0));
+
+-- Location: LCCOMB_X44_Y36_N12
+\iCtlVga|Add1~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|Add1~2_combout\ = (\iCtlVga|cptv\(1) & (!\iCtlVga|Add1~1\)) # (!\iCtlVga|cptv\(1) & ((\iCtlVga|Add1~1\) # (GND)))
+-- \iCtlVga|Add1~3\ = CARRY((!\iCtlVga|Add1~1\) # (!\iCtlVga|cptv\(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(1),
+	datad => VCC,
+	cin => \iCtlVga|Add1~1\,
+	combout => \iCtlVga|Add1~2_combout\,
+	cout => \iCtlVga|Add1~3\);
+
+-- Location: LCCOMB_X44_Y36_N6
+\iCtlVga|cptvmux[1]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|cptvmux[1]~0_combout\ = (\iCtlVga|Add1~2_combout\ & \iCtlVga|LessThan7~2_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010000010100000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|Add1~2_combout\,
+	datac => \iCtlVga|LessThan7~2_combout\,
+	combout => \iCtlVga|cptvmux[1]~0_combout\);
+
+-- Location: FF_X44_Y36_N7
+\iCtlVga|cptv[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
+	d => \iCtlVga|cptvmux[1]~0_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \iCtlVga|cptv[0]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|cptv\(1));
+
+-- Location: LCCOMB_X45_Y36_N2
+\iCtlVga|cptv[2]~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|cptv[2]~8_combout\ = (\iCtlVga|LessThan7~2_combout\ & ((\iCtlVga|LessThan3~2_combout\ & (\iCtlVga|Add1~4_combout\)) # (!\iCtlVga|LessThan3~2_combout\ & ((\iCtlVga|cptv\(2))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000100011000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|Add1~4_combout\,
 	datab => \iCtlVga|LessThan7~2_combout\,
 	datac => \iCtlVga|cptv\(2),
-	datad => \iCtlVga|Add1~4_combout\,
+	datad => \iCtlVga|LessThan3~2_combout\,
 	combout => \iCtlVga|cptv[2]~8_combout\);
 
--- Location: FF_X46_Y38_N23
+-- Location: FF_X45_Y36_N3
 \iCtlVga|cptv[2]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2890,40 +3001,40 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|cptv\(2));
 
--- Location: LCCOMB_X47_Y38_N24
+-- Location: LCCOMB_X44_Y36_N4
 \iCtlVga|LessThan4~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|LessThan4~2_combout\ = (\iCtlVga|cptv\(5)) # ((\iCtlVga|cptv\(9)) # (\iCtlVga|cptv\(1)))
+-- \iCtlVga|LessThan4~2_combout\ = (\iCtlVga|cptv\(1)) # ((\iCtlVga|cptv\(9)) # (\iCtlVga|cptv\(5)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111111010",
+	lut_mask => "1111111011111110",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cptv\(5),
-	datac => \iCtlVga|cptv\(9),
-	datad => \iCtlVga|cptv\(1),
+	dataa => \iCtlVga|cptv\(1),
+	datab => \iCtlVga|cptv\(9),
+	datac => \iCtlVga|cptv\(5),
 	combout => \iCtlVga|LessThan4~2_combout\);
 
--- Location: LCCOMB_X47_Y38_N4
+-- Location: LCCOMB_X44_Y36_N8
 \iCtlVga|LessThan4~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|LessThan4~3_combout\ = (\iCtlVga|cptv\(2)) # (((\iCtlVga|cptv\(3)) # (\iCtlVga|LessThan4~2_combout\)) # (!\iCtlVga|LessThan7~0_combout\))
+-- \iCtlVga|LessThan4~3_combout\ = (\iCtlVga|cptv\(2)) # ((\iCtlVga|LessThan4~2_combout\) # ((\iCtlVga|cptv\(3)) # (!\iCtlVga|LessThan7~0_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111111011",
+	lut_mask => "1111111111101111",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|cptv\(2),
-	datab => \iCtlVga|LessThan7~0_combout\,
-	datac => \iCtlVga|cptv\(3),
-	datad => \iCtlVga|LessThan4~2_combout\,
+	datab => \iCtlVga|LessThan4~2_combout\,
+	datac => \iCtlVga|LessThan7~0_combout\,
+	datad => \iCtlVga|cptv\(3),
 	combout => \iCtlVga|LessThan4~3_combout\);
 
--- Location: FF_X47_Y38_N5
+-- Location: FF_X44_Y36_N9
 \iCtlVga|vsync\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -2937,2123 +3048,22 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|vsync~q\);
 
--- Location: LCCOMB_X46_Y38_N6
-\iCtlVga|beamY[3]~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[3]~8_cout\ = CARRY(\iCtlVga|cptv\(2))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cptv\(2),
-	datad => VCC,
-	cout => \iCtlVga|beamY[3]~8_cout\);
-
--- Location: LCCOMB_X46_Y38_N8
-\iCtlVga|beamY[3]~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[3]~9_combout\ = (\iCtlVga|cptv\(3) & (\iCtlVga|beamY[3]~8_cout\ & VCC)) # (!\iCtlVga|cptv\(3) & (!\iCtlVga|beamY[3]~8_cout\))
--- \iCtlVga|beamY[3]~10\ = CARRY((!\iCtlVga|cptv\(3) & !\iCtlVga|beamY[3]~8_cout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100000101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cptv\(3),
-	datad => VCC,
-	cin => \iCtlVga|beamY[3]~8_cout\,
-	combout => \iCtlVga|beamY[3]~9_combout\,
-	cout => \iCtlVga|beamY[3]~10\);
-
--- Location: LCCOMB_X46_Y38_N10
-\iCtlVga|beamY[4]~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[4]~11_combout\ = (\iCtlVga|cptv\(4) & ((GND) # (!\iCtlVga|beamY[3]~10\))) # (!\iCtlVga|cptv\(4) & (\iCtlVga|beamY[3]~10\ $ (GND)))
--- \iCtlVga|beamY[4]~12\ = CARRY((\iCtlVga|cptv\(4)) # (!\iCtlVga|beamY[3]~10\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110011001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cptv\(4),
-	datad => VCC,
-	cin => \iCtlVga|beamY[3]~10\,
-	combout => \iCtlVga|beamY[4]~11_combout\,
-	cout => \iCtlVga|beamY[4]~12\);
-
--- Location: LCCOMB_X46_Y38_N12
-\iCtlVga|beamY[5]~13\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[5]~13_combout\ = (\iCtlVga|cptv\(5) & (!\iCtlVga|beamY[4]~12\)) # (!\iCtlVga|cptv\(5) & ((\iCtlVga|beamY[4]~12\) # (GND)))
--- \iCtlVga|beamY[5]~14\ = CARRY((!\iCtlVga|beamY[4]~12\) # (!\iCtlVga|cptv\(5)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cptv\(5),
-	datad => VCC,
-	cin => \iCtlVga|beamY[4]~12\,
-	combout => \iCtlVga|beamY[5]~13_combout\,
-	cout => \iCtlVga|beamY[5]~14\);
-
--- Location: LCCOMB_X46_Y38_N14
-\iCtlVga|beamY[6]~15\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[6]~15_combout\ = (\iCtlVga|cptv\(6) & ((GND) # (!\iCtlVga|beamY[5]~14\))) # (!\iCtlVga|cptv\(6) & (\iCtlVga|beamY[5]~14\ $ (GND)))
--- \iCtlVga|beamY[6]~16\ = CARRY((\iCtlVga|cptv\(6)) # (!\iCtlVga|beamY[5]~14\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110011001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cptv\(6),
-	datad => VCC,
-	cin => \iCtlVga|beamY[5]~14\,
-	combout => \iCtlVga|beamY[6]~15_combout\,
-	cout => \iCtlVga|beamY[6]~16\);
-
--- Location: LCCOMB_X46_Y38_N16
-\iCtlVga|beamY[7]~17\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[7]~17_combout\ = (\iCtlVga|cptv\(7) & (\iCtlVga|beamY[6]~16\ & VCC)) # (!\iCtlVga|cptv\(7) & (!\iCtlVga|beamY[6]~16\))
--- \iCtlVga|beamY[7]~18\ = CARRY((!\iCtlVga|cptv\(7) & !\iCtlVga|beamY[6]~16\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100000011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cptv\(7),
-	datad => VCC,
-	cin => \iCtlVga|beamY[6]~16\,
-	combout => \iCtlVga|beamY[7]~17_combout\,
-	cout => \iCtlVga|beamY[7]~18\);
-
--- Location: LCCOMB_X46_Y38_N18
-\iCtlVga|beamY[8]~19\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[8]~19_combout\ = (\iCtlVga|cptv\(8) & ((GND) # (!\iCtlVga|beamY[7]~18\))) # (!\iCtlVga|cptv\(8) & (\iCtlVga|beamY[7]~18\ $ (GND)))
--- \iCtlVga|beamY[8]~20\ = CARRY((\iCtlVga|cptv\(8)) # (!\iCtlVga|beamY[7]~18\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110011001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cptv\(8),
-	datad => VCC,
-	cin => \iCtlVga|beamY[7]~18\,
-	combout => \iCtlVga|beamY[8]~19_combout\,
-	cout => \iCtlVga|beamY[8]~20\);
-
--- Location: LCCOMB_X46_Y38_N20
-\iCtlVga|beamY[9]~21\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[9]~21_combout\ = \iCtlVga|cptv\(9) $ (!\iCtlVga|beamY[8]~20\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001111000011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cptv\(9),
-	cin => \iCtlVga|beamY[8]~20\,
-	combout => \iCtlVga|beamY[9]~21_combout\);
-
--- Location: FF_X46_Y38_N21
-\iCtlVga|beamY[9]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamY[9]~21_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(9));
-
--- Location: LCCOMB_X55_Y39_N6
-\add2[0]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[0]~0_combout\ = cpt2(0) $ (VCC)
--- \add2[0]~1\ = CARRY(cpt2(0))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001111001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(0),
-	datad => VCC,
-	combout => \add2[0]~0_combout\,
-	cout => \add2[0]~1\);
-
--- Location: LCCOMB_X55_Y39_N4
-\mux2[0]~12\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[0]~12_combout\ = (!\Equal0~8_combout\ & \add2[0]~0_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \Equal0~8_combout\,
-	datad => \add2[0]~0_combout\,
-	combout => \mux2[0]~12_combout\);
-
--- Location: FF_X55_Y39_N5
-\cpt2[0]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[0]~12_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(0));
-
--- Location: LCCOMB_X55_Y39_N8
-\add2[1]~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[1]~2_combout\ = (cpt2(1) & (!\add2[0]~1\)) # (!cpt2(1) & ((\add2[0]~1\) # (GND)))
--- \add2[1]~3\ = CARRY((!\add2[0]~1\) # (!cpt2(1)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(1),
-	datad => VCC,
-	cin => \add2[0]~1\,
-	combout => \add2[1]~2_combout\,
-	cout => \add2[1]~3\);
-
--- Location: FF_X55_Y39_N9
-\cpt2[1]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[1]~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(1));
-
--- Location: LCCOMB_X54_Y39_N10
-\Equal0~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~7_combout\ = (!cpt2(1) & !cpt2(0))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000001111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => cpt2(1),
-	datad => cpt2(0),
-	combout => \Equal0~7_combout\);
-
--- Location: LCCOMB_X55_Y39_N10
-\add2[2]~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[2]~4_combout\ = (cpt2(2) & (\add2[1]~3\ $ (GND))) # (!cpt2(2) & (!\add2[1]~3\ & VCC))
--- \add2[2]~5\ = CARRY((cpt2(2) & !\add2[1]~3\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(2),
-	datad => VCC,
-	cin => \add2[1]~3\,
-	combout => \add2[2]~4_combout\,
-	cout => \add2[2]~5\);
-
--- Location: FF_X55_Y39_N11
-\cpt2[2]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[2]~4_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(2));
-
--- Location: LCCOMB_X55_Y39_N12
-\add2[3]~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[3]~6_combout\ = (cpt2(3) & (!\add2[2]~5\)) # (!cpt2(3) & ((\add2[2]~5\) # (GND)))
--- \add2[3]~7\ = CARRY((!\add2[2]~5\) # (!cpt2(3)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101101001011111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(3),
-	datad => VCC,
-	cin => \add2[2]~5\,
-	combout => \add2[3]~6_combout\,
-	cout => \add2[3]~7\);
-
--- Location: FF_X55_Y39_N13
-\cpt2[3]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[3]~6_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(3));
-
--- Location: LCCOMB_X55_Y39_N14
-\add2[4]~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[4]~8_combout\ = (cpt2(4) & (\add2[3]~7\ $ (GND))) # (!cpt2(4) & (!\add2[3]~7\ & VCC))
--- \add2[4]~9\ = CARRY((cpt2(4) & !\add2[3]~7\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100001100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(4),
-	datad => VCC,
-	cin => \add2[3]~7\,
-	combout => \add2[4]~8_combout\,
-	cout => \add2[4]~9\);
-
--- Location: FF_X55_Y39_N15
-\cpt2[4]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[4]~8_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(4));
-
--- Location: LCCOMB_X55_Y39_N16
-\add2[5]~10\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[5]~10_combout\ = (cpt2(5) & (!\add2[4]~9\)) # (!cpt2(5) & ((\add2[4]~9\) # (GND)))
--- \add2[5]~11\ = CARRY((!\add2[4]~9\) # (!cpt2(5)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(5),
-	datad => VCC,
-	cin => \add2[4]~9\,
-	combout => \add2[5]~10_combout\,
-	cout => \add2[5]~11\);
-
--- Location: FF_X55_Y39_N17
-\cpt2[5]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[5]~10_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(5));
-
--- Location: LCCOMB_X55_Y39_N18
-\add2[6]~12\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[6]~12_combout\ = (cpt2(6) & (\add2[5]~11\ $ (GND))) # (!cpt2(6) & (!\add2[5]~11\ & VCC))
--- \add2[6]~13\ = CARRY((cpt2(6) & !\add2[5]~11\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100001100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(6),
-	datad => VCC,
-	cin => \add2[5]~11\,
-	combout => \add2[6]~12_combout\,
-	cout => \add2[6]~13\);
-
--- Location: FF_X55_Y39_N19
-\cpt2[6]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[6]~12_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(6));
-
--- Location: LCCOMB_X55_Y39_N20
-\add2[7]~14\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[7]~14_combout\ = (cpt2(7) & (!\add2[6]~13\)) # (!cpt2(7) & ((\add2[6]~13\) # (GND)))
--- \add2[7]~15\ = CARRY((!\add2[6]~13\) # (!cpt2(7)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(7),
-	datad => VCC,
-	cin => \add2[6]~13\,
-	combout => \add2[7]~14_combout\,
-	cout => \add2[7]~15\);
-
--- Location: LCCOMB_X55_Y39_N0
-\mux2[7]~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[7]~11_combout\ = (!\Equal0~8_combout\ & \add2[7]~14_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \Equal0~8_combout\,
-	datad => \add2[7]~14_combout\,
-	combout => \mux2[7]~11_combout\);
-
--- Location: FF_X55_Y39_N1
-\cpt2[7]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[7]~11_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(7));
-
--- Location: LCCOMB_X55_Y39_N22
-\add2[8]~16\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[8]~16_combout\ = (cpt2(8) & (\add2[7]~15\ $ (GND))) # (!cpt2(8) & (!\add2[7]~15\ & VCC))
--- \add2[8]~17\ = CARRY((cpt2(8) & !\add2[7]~15\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(8),
-	datad => VCC,
-	cin => \add2[7]~15\,
-	combout => \add2[8]~16_combout\,
-	cout => \add2[8]~17\);
-
--- Location: FF_X55_Y39_N23
-\cpt2[8]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[8]~16_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(8));
-
--- Location: LCCOMB_X55_Y39_N24
-\add2[9]~18\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[9]~18_combout\ = (cpt2(9) & (!\add2[8]~17\)) # (!cpt2(9) & ((\add2[8]~17\) # (GND)))
--- \add2[9]~19\ = CARRY((!\add2[8]~17\) # (!cpt2(9)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(9),
-	datad => VCC,
-	cin => \add2[8]~17\,
-	combout => \add2[9]~18_combout\,
-	cout => \add2[9]~19\);
-
--- Location: FF_X55_Y39_N25
-\cpt2[9]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[9]~18_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(9));
-
--- Location: LCCOMB_X55_Y39_N2
-\Equal0~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~5_combout\ = (!cpt2(8) & (!cpt2(6) & (cpt2(7) & !cpt2(9))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000010000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(8),
-	datab => cpt2(6),
-	datac => cpt2(7),
-	datad => cpt2(9),
-	combout => \Equal0~5_combout\);
-
--- Location: LCCOMB_X54_Y39_N4
-\Equal0~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~6_combout\ = (!cpt2(2) & (!cpt2(3) & (!cpt2(4) & !cpt2(5))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000000001",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(2),
-	datab => cpt2(3),
-	datac => cpt2(4),
-	datad => cpt2(5),
-	combout => \Equal0~6_combout\);
-
--- Location: LCCOMB_X55_Y39_N26
-\add2[10]~20\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[10]~20_combout\ = (cpt2(10) & (\add2[9]~19\ $ (GND))) # (!cpt2(10) & (!\add2[9]~19\ & VCC))
--- \add2[10]~21\ = CARRY((cpt2(10) & !\add2[9]~19\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(10),
-	datad => VCC,
-	cin => \add2[9]~19\,
-	combout => \add2[10]~20_combout\,
-	cout => \add2[10]~21\);
-
--- Location: FF_X55_Y39_N27
-\cpt2[10]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[10]~20_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(10));
-
--- Location: LCCOMB_X55_Y39_N28
-\add2[11]~22\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[11]~22_combout\ = (cpt2(11) & (!\add2[10]~21\)) # (!cpt2(11) & ((\add2[10]~21\) # (GND)))
--- \add2[11]~23\ = CARRY((!\add2[10]~21\) # (!cpt2(11)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(11),
-	datad => VCC,
-	cin => \add2[10]~21\,
-	combout => \add2[11]~22_combout\,
-	cout => \add2[11]~23\);
-
--- Location: FF_X55_Y39_N29
-\cpt2[11]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[11]~22_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(11));
-
--- Location: LCCOMB_X55_Y39_N30
-\add2[12]~24\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[12]~24_combout\ = (cpt2(12) & (\add2[11]~23\ $ (GND))) # (!cpt2(12) & (!\add2[11]~23\ & VCC))
--- \add2[12]~25\ = CARRY((cpt2(12) & !\add2[11]~23\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(12),
-	datad => VCC,
-	cin => \add2[11]~23\,
-	combout => \add2[12]~24_combout\,
-	cout => \add2[12]~25\);
-
--- Location: LCCOMB_X54_Y38_N20
-\mux2[12]~10\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[12]~10_combout\ = (!\Equal0~8_combout\ & \add2[12]~24_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \Equal0~8_combout\,
-	datad => \add2[12]~24_combout\,
-	combout => \mux2[12]~10_combout\);
-
--- Location: FF_X54_Y38_N21
-\cpt2[12]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[12]~10_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(12));
-
--- Location: LCCOMB_X55_Y38_N0
-\add2[13]~26\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[13]~26_combout\ = (cpt2(13) & (!\add2[12]~25\)) # (!cpt2(13) & ((\add2[12]~25\) # (GND)))
--- \add2[13]~27\ = CARRY((!\add2[12]~25\) # (!cpt2(13)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101101001011111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(13),
-	datad => VCC,
-	cin => \add2[12]~25\,
-	combout => \add2[13]~26_combout\,
-	cout => \add2[13]~27\);
-
--- Location: LCCOMB_X54_Y38_N26
-\mux2[13]~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[13]~9_combout\ = (!\Equal0~8_combout\ & \add2[13]~26_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101000001010000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Equal0~8_combout\,
-	datac => \add2[13]~26_combout\,
-	combout => \mux2[13]~9_combout\);
-
--- Location: FF_X54_Y38_N27
-\cpt2[13]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[13]~9_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(13));
-
--- Location: LCCOMB_X55_Y38_N2
-\add2[14]~28\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[14]~28_combout\ = (cpt2(14) & (\add2[13]~27\ $ (GND))) # (!cpt2(14) & (!\add2[13]~27\ & VCC))
--- \add2[14]~29\ = CARRY((cpt2(14) & !\add2[13]~27\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100001100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(14),
-	datad => VCC,
-	cin => \add2[13]~27\,
-	combout => \add2[14]~28_combout\,
-	cout => \add2[14]~29\);
-
--- Location: LCCOMB_X54_Y38_N18
-\mux2[14]~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[14]~8_combout\ = (!\Equal0~8_combout\ & \add2[14]~28_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101000001010000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Equal0~8_combout\,
-	datac => \add2[14]~28_combout\,
-	combout => \mux2[14]~8_combout\);
-
--- Location: FF_X54_Y38_N19
-\cpt2[14]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[14]~8_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(14));
-
--- Location: LCCOMB_X55_Y38_N4
-\add2[15]~30\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[15]~30_combout\ = (cpt2(15) & (!\add2[14]~29\)) # (!cpt2(15) & ((\add2[14]~29\) # (GND)))
--- \add2[15]~31\ = CARRY((!\add2[14]~29\) # (!cpt2(15)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101101001011111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(15),
-	datad => VCC,
-	cin => \add2[14]~29\,
-	combout => \add2[15]~30_combout\,
-	cout => \add2[15]~31\);
-
--- Location: LCCOMB_X55_Y38_N30
-\mux2[15]~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[15]~7_combout\ = (\add2[15]~30_combout\ & !\Equal0~8_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \add2[15]~30_combout\,
-	datad => \Equal0~8_combout\,
-	combout => \mux2[15]~7_combout\);
-
--- Location: FF_X55_Y38_N31
-\cpt2[15]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[15]~7_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(15));
-
--- Location: LCCOMB_X55_Y38_N6
-\add2[16]~32\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[16]~32_combout\ = (cpt2(16) & (\add2[15]~31\ $ (GND))) # (!cpt2(16) & (!\add2[15]~31\ & VCC))
--- \add2[16]~33\ = CARRY((cpt2(16) & !\add2[15]~31\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(16),
-	datad => VCC,
-	cin => \add2[15]~31\,
-	combout => \add2[16]~32_combout\,
-	cout => \add2[16]~33\);
-
--- Location: FF_X55_Y38_N7
-\cpt2[16]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[16]~32_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(16));
-
--- Location: LCCOMB_X55_Y38_N8
-\add2[17]~34\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[17]~34_combout\ = (cpt2(17) & (!\add2[16]~33\)) # (!cpt2(17) & ((\add2[16]~33\) # (GND)))
--- \add2[17]~35\ = CARRY((!\add2[16]~33\) # (!cpt2(17)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101101001011111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(17),
-	datad => VCC,
-	cin => \add2[16]~33\,
-	combout => \add2[17]~34_combout\,
-	cout => \add2[17]~35\);
-
--- Location: LCCOMB_X54_Y38_N12
-\mux2[17]~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[17]~6_combout\ = (!\Equal0~8_combout\ & \add2[17]~34_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101000001010000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Equal0~8_combout\,
-	datac => \add2[17]~34_combout\,
-	combout => \mux2[17]~6_combout\);
-
--- Location: FF_X54_Y38_N13
-\cpt2[17]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[17]~6_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(17));
-
--- Location: LCCOMB_X55_Y38_N10
-\add2[18]~36\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[18]~36_combout\ = (cpt2(18) & (\add2[17]~35\ $ (GND))) # (!cpt2(18) & (!\add2[17]~35\ & VCC))
--- \add2[18]~37\ = CARRY((cpt2(18) & !\add2[17]~35\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(18),
-	datad => VCC,
-	cin => \add2[17]~35\,
-	combout => \add2[18]~36_combout\,
-	cout => \add2[18]~37\);
-
--- Location: FF_X55_Y38_N11
-\cpt2[18]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[18]~36_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(18));
-
--- Location: LCCOMB_X55_Y38_N12
-\add2[19]~38\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[19]~38_combout\ = (cpt2(19) & (!\add2[18]~37\)) # (!cpt2(19) & ((\add2[18]~37\) # (GND)))
--- \add2[19]~39\ = CARRY((!\add2[18]~37\) # (!cpt2(19)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(19),
-	datad => VCC,
-	cin => \add2[18]~37\,
-	combout => \add2[19]~38_combout\,
-	cout => \add2[19]~39\);
-
--- Location: LCCOMB_X55_Y38_N28
-\mux2[19]~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[19]~5_combout\ = (!\Equal0~8_combout\ & \add2[19]~38_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \Equal0~8_combout\,
-	datad => \add2[19]~38_combout\,
-	combout => \mux2[19]~5_combout\);
-
--- Location: FF_X55_Y38_N29
-\cpt2[19]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[19]~5_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(19));
-
--- Location: LCCOMB_X55_Y38_N14
-\add2[20]~40\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[20]~40_combout\ = (cpt2(20) & (\add2[19]~39\ $ (GND))) # (!cpt2(20) & (!\add2[19]~39\ & VCC))
--- \add2[20]~41\ = CARRY((cpt2(20) & !\add2[19]~39\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(20),
-	datad => VCC,
-	cin => \add2[19]~39\,
-	combout => \add2[20]~40_combout\,
-	cout => \add2[20]~41\);
-
--- Location: LCCOMB_X54_Y38_N16
-\mux2[20]~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[20]~4_combout\ = (!\Equal0~8_combout\ & \add2[20]~40_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101000001010000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Equal0~8_combout\,
-	datac => \add2[20]~40_combout\,
-	combout => \mux2[20]~4_combout\);
-
--- Location: FF_X54_Y38_N17
-\cpt2[20]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[20]~4_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(20));
-
--- Location: LCCOMB_X55_Y38_N16
-\add2[21]~42\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[21]~42_combout\ = (cpt2(21) & (!\add2[20]~41\)) # (!cpt2(21) & ((\add2[20]~41\) # (GND)))
--- \add2[21]~43\ = CARRY((!\add2[20]~41\) # (!cpt2(21)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101101001011111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(21),
-	datad => VCC,
-	cin => \add2[20]~41\,
-	combout => \add2[21]~42_combout\,
-	cout => \add2[21]~43\);
-
--- Location: LCCOMB_X55_Y38_N26
-\mux2[21]~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[21]~3_combout\ = (!\Equal0~8_combout\ & \add2[21]~42_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \Equal0~8_combout\,
-	datad => \add2[21]~42_combout\,
-	combout => \mux2[21]~3_combout\);
-
--- Location: FF_X55_Y38_N27
-\cpt2[21]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[21]~3_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(21));
-
--- Location: LCCOMB_X55_Y38_N18
-\add2[22]~44\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[22]~44_combout\ = (cpt2(22) & (\add2[21]~43\ $ (GND))) # (!cpt2(22) & (!\add2[21]~43\ & VCC))
--- \add2[22]~45\ = CARRY((cpt2(22) & !\add2[21]~43\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(22),
-	datad => VCC,
-	cin => \add2[21]~43\,
-	combout => \add2[22]~44_combout\,
-	cout => \add2[22]~45\);
-
--- Location: LCCOMB_X54_Y38_N8
-\mux2[22]~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[22]~2_combout\ = (!\Equal0~8_combout\ & \add2[22]~44_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \Equal0~8_combout\,
-	datad => \add2[22]~44_combout\,
-	combout => \mux2[22]~2_combout\);
-
--- Location: FF_X54_Y38_N9
-\cpt2[22]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[22]~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(22));
-
--- Location: LCCOMB_X55_Y38_N20
-\add2[23]~46\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[23]~46_combout\ = (cpt2(23) & (!\add2[22]~45\)) # (!cpt2(23) & ((\add2[22]~45\) # (GND)))
--- \add2[23]~47\ = CARRY((!\add2[22]~45\) # (!cpt2(23)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(23),
-	datad => VCC,
-	cin => \add2[22]~45\,
-	combout => \add2[23]~46_combout\,
-	cout => \add2[23]~47\);
-
--- Location: LCCOMB_X54_Y38_N6
-\mux2[23]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[23]~1_combout\ = (!\Equal0~8_combout\ & \add2[23]~46_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101000001010000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Equal0~8_combout\,
-	datac => \add2[23]~46_combout\,
-	combout => \mux2[23]~1_combout\);
-
--- Location: FF_X54_Y38_N7
-\cpt2[23]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[23]~1_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(23));
-
--- Location: LCCOMB_X55_Y38_N22
-\add2[24]~48\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[24]~48_combout\ = (cpt2(24) & (\add2[23]~47\ $ (GND))) # (!cpt2(24) & (!\add2[23]~47\ & VCC))
--- \add2[24]~49\ = CARRY((cpt2(24) & !\add2[23]~47\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(24),
-	datad => VCC,
-	cin => \add2[23]~47\,
-	combout => \add2[24]~48_combout\,
-	cout => \add2[24]~49\);
-
--- Location: FF_X55_Y38_N23
-\cpt2[24]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \add2[24]~48_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(24));
-
--- Location: LCCOMB_X55_Y38_N24
-\add2[25]~50\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \add2[25]~50_combout\ = cpt2(25) $ (\add2[24]~49\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => cpt2(25),
-	cin => \add2[24]~49\,
-	combout => \add2[25]~50_combout\);
-
--- Location: LCCOMB_X54_Y38_N4
-\mux2[25]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \mux2[25]~0_combout\ = (!\Equal0~8_combout\ & \add2[25]~50_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \Equal0~8_combout\,
-	datad => \add2[25]~50_combout\,
-	combout => \mux2[25]~0_combout\);
-
--- Location: FF_X54_Y38_N5
-\cpt2[25]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \mux2[25]~0_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cpt2(25));
-
--- Location: LCCOMB_X54_Y38_N22
-\Equal0~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~0_combout\ = (cpt2(23) & (cpt2(25) & (cpt2(22) & !cpt2(24))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000010000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(23),
-	datab => cpt2(25),
-	datac => cpt2(22),
-	datad => cpt2(24),
-	combout => \Equal0~0_combout\);
-
--- Location: LCCOMB_X54_Y38_N28
-\Equal0~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~2_combout\ = (cpt2(17) & (cpt2(14) & (cpt2(15) & !cpt2(16))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000010000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(17),
-	datab => cpt2(14),
-	datac => cpt2(15),
-	datad => cpt2(16),
-	combout => \Equal0~2_combout\);
-
--- Location: LCCOMB_X54_Y38_N14
-\Equal0~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~1_combout\ = (cpt2(20) & (!cpt2(18) & (cpt2(19) & cpt2(21))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0010000000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(20),
-	datab => cpt2(18),
-	datac => cpt2(19),
-	datad => cpt2(21),
-	combout => \Equal0~1_combout\);
-
--- Location: LCCOMB_X54_Y38_N10
-\Equal0~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~3_combout\ = (!cpt2(11) & (cpt2(12) & (cpt2(13) & !cpt2(10))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cpt2(11),
-	datab => cpt2(12),
-	datac => cpt2(13),
-	datad => cpt2(10),
-	combout => \Equal0~3_combout\);
-
--- Location: LCCOMB_X54_Y38_N0
-\Equal0~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~4_combout\ = (\Equal0~0_combout\ & (\Equal0~2_combout\ & (\Equal0~1_combout\ & \Equal0~3_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1000000000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Equal0~0_combout\,
-	datab => \Equal0~2_combout\,
-	datac => \Equal0~1_combout\,
-	datad => \Equal0~3_combout\,
-	combout => \Equal0~4_combout\);
-
--- Location: LCCOMB_X54_Y38_N30
-\Equal0~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal0~8_combout\ = (\Equal0~7_combout\ & (\Equal0~5_combout\ & (\Equal0~6_combout\ & \Equal0~4_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1000000000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Equal0~7_combout\,
-	datab => \Equal0~5_combout\,
-	datac => \Equal0~6_combout\,
-	datad => \Equal0~4_combout\,
-	combout => \Equal0~8_combout\);
-
--- Location: LCCOMB_X50_Y37_N4
-\cptpos[0]~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \cptpos[0]~2_combout\ = cptpos(0) $ (\Equal0~8_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111111110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => cptpos(0),
-	datad => \Equal0~8_combout\,
-	combout => \cptpos[0]~2_combout\);
-
--- Location: FF_X50_Y37_N5
-\cptpos[0]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \cptpos[0]~2_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cptpos(0));
-
--- Location: LCCOMB_X51_Y37_N30
-\cptpos[1]~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \cptpos[1]~4_combout\ = cptpos(1) $ (((cptpos(0) & \Equal0~8_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => cptpos(0),
-	datac => cptpos(1),
-	datad => \Equal0~8_combout\,
-	combout => \cptpos[1]~4_combout\);
-
--- Location: FF_X51_Y37_N31
-\cptpos[1]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \cptpos[1]~4_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cptpos(1));
-
--- Location: LCCOMB_X46_Y37_N28
-\cptpos[2]~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \cptpos[2]~3_combout\ = (cptpos(1) & cptpos(0))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => cptpos(1),
-	datad => cptpos(0),
-	combout => \cptpos[2]~3_combout\);
-
--- Location: LCCOMB_X51_Y37_N0
-\cptpos[2]~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \cptpos[2]~6_combout\ = cptpos(2) $ (((cptpos(1) & (cptpos(0) & \Equal0~8_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0111100011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(0),
-	datac => cptpos(2),
-	datad => \Equal0~8_combout\,
-	combout => \cptpos[2]~6_combout\);
-
--- Location: FF_X51_Y37_N1
-\cptpos[2]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \cptpos[2]~6_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cptpos(2));
-
--- Location: LCCOMB_X52_Y37_N24
-\cptpos[3]~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \cptpos[3]~5_combout\ = cptpos(3) $ (((\cptpos[2]~3_combout\ & (cptpos(2) & \Equal0~8_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0111100011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \cptpos[2]~3_combout\,
-	datab => cptpos(2),
-	datac => cptpos(3),
-	datad => \Equal0~8_combout\,
-	combout => \cptpos[3]~5_combout\);
-
--- Location: FF_X52_Y37_N25
-\cptpos[3]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \cptpos[3]~5_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => cptpos(3));
-
--- Location: LCCOMB_X50_Y37_N10
-\muxposY[8]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[8]~0_combout\ = (cptpos(0) & ((cptpos(3) & ((cptpos(2)))) # (!cptpos(3) & (cptpos(1))))) # (!cptpos(0) & ((cptpos(1) & (cptpos(3))) # (!cptpos(1) & (!cptpos(3) & !cptpos(2)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1110100000101001",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(0),
-	datac => cptpos(3),
-	datad => cptpos(2),
-	combout => \muxposY[8]~0_combout\);
-
--- Location: LCCOMB_X51_Y37_N24
-\muxposY[7]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[7]~1_combout\ = (cptpos(1) & ((cptpos(3)) # ((cptpos(2) & !cptpos(0))))) # (!cptpos(1) & (cptpos(2) & (!cptpos(0))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010111000001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(2),
-	datac => cptpos(0),
-	datad => cptpos(3),
-	combout => \muxposY[7]~1_combout\);
-
--- Location: LCCOMB_X50_Y37_N0
-\muxposY[6]~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[6]~2_combout\ = (cptpos(0) & ((cptpos(3) $ (cptpos(2))))) # (!cptpos(0) & ((cptpos(3) & (!cptpos(1) & cptpos(2))) # (!cptpos(3) & ((!cptpos(2))))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0001110011000011",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(0),
-	datac => cptpos(3),
-	datad => cptpos(2),
-	combout => \muxposY[6]~2_combout\);
-
--- Location: LCCOMB_X50_Y37_N2
-\muxposY[5]~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[5]~3_combout\ = (cptpos(1) & ((cptpos(2) & (cptpos(0))) # (!cptpos(2) & ((cptpos(3)))))) # (!cptpos(1) & ((cptpos(3)) # (cptpos(0) $ (cptpos(2)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1101100111110100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(0),
-	datac => cptpos(3),
-	datad => cptpos(2),
-	combout => \muxposY[5]~3_combout\);
-
--- Location: LCCOMB_X50_Y37_N8
-\muxposY[4]~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[4]~4_combout\ = (cptpos(1) & (cptpos(3) $ (((!cptpos(2)) # (!cptpos(0)))))) # (!cptpos(1) & ((cptpos(3) & (cptpos(0))) # (!cptpos(3) & ((cptpos(2))))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100011101001010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(0),
-	datac => cptpos(3),
-	datad => cptpos(2),
-	combout => \muxposY[4]~4_combout\);
-
--- Location: LCCOMB_X51_Y37_N4
-\muxposY[3]~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[3]~5_combout\ = (cptpos(2) & ((cptpos(1) $ (!cptpos(0))) # (!cptpos(3)))) # (!cptpos(2) & (((cptpos(0) & !cptpos(3))) # (!cptpos(1))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1001010111111101",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(2),
-	datac => cptpos(0),
-	datad => cptpos(3),
-	combout => \muxposY[3]~5_combout\);
-
--- Location: LCCOMB_X50_Y37_N30
-\muxposY[2]~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[2]~6_combout\ = (cptpos(0) & (!cptpos(3) & ((cptpos(1)) # (!cptpos(2))))) # (!cptpos(0) & ((cptpos(1) & ((!cptpos(2)))) # (!cptpos(1) & (cptpos(3) & cptpos(2)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0001100000101110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(0),
-	datac => cptpos(3),
-	datad => cptpos(2),
-	combout => \muxposY[2]~6_combout\);
-
--- Location: LCCOMB_X50_Y37_N6
-\muxposY[1]~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[1]~7_combout\ = (cptpos(1) & ((cptpos(0) & ((cptpos(2)))) # (!cptpos(0) & ((!cptpos(2)) # (!cptpos(3)))))) # (!cptpos(1) & ((cptpos(0) & (cptpos(3))) # (!cptpos(0) & ((cptpos(2))))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1101101101100010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(0),
-	datac => cptpos(3),
-	datad => cptpos(2),
-	combout => \muxposY[1]~7_combout\);
-
--- Location: LCCOMB_X50_Y37_N12
-\Add7~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~1_cout\ = CARRY(\muxposY[1]~7_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposY[1]~7_combout\,
-	datad => VCC,
-	cout => \Add7~1_cout\);
-
--- Location: LCCOMB_X50_Y37_N14
-\Add7~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~2_combout\ = (\muxposY[2]~6_combout\ & (\Add7~1_cout\ & VCC)) # (!\muxposY[2]~6_combout\ & (!\Add7~1_cout\))
--- \Add7~3\ = CARRY((!\muxposY[2]~6_combout\ & !\Add7~1_cout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100000101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposY[2]~6_combout\,
-	datad => VCC,
-	cin => \Add7~1_cout\,
-	combout => \Add7~2_combout\,
-	cout => \Add7~3\);
-
--- Location: LCCOMB_X50_Y37_N16
-\Add7~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~4_combout\ = (\muxposY[3]~5_combout\ & ((GND) # (!\Add7~3\))) # (!\muxposY[3]~5_combout\ & (\Add7~3\ $ (GND)))
--- \Add7~5\ = CARRY((\muxposY[3]~5_combout\) # (!\Add7~3\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101101010101111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposY[3]~5_combout\,
-	datad => VCC,
-	cin => \Add7~3\,
-	combout => \Add7~4_combout\,
-	cout => \Add7~5\);
-
--- Location: LCCOMB_X50_Y37_N18
-\Add7~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~6_combout\ = (\muxposY[4]~4_combout\ & (\Add7~5\ & VCC)) # (!\muxposY[4]~4_combout\ & (!\Add7~5\))
--- \Add7~7\ = CARRY((!\muxposY[4]~4_combout\ & !\Add7~5\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100000011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposY[4]~4_combout\,
-	datad => VCC,
-	cin => \Add7~5\,
-	combout => \Add7~6_combout\,
-	cout => \Add7~7\);
-
--- Location: LCCOMB_X50_Y37_N20
-\Add7~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~8_combout\ = (\muxposY[5]~3_combout\ & (\Add7~7\ $ (GND))) # (!\muxposY[5]~3_combout\ & (!\Add7~7\ & VCC))
--- \Add7~9\ = CARRY((\muxposY[5]~3_combout\ & !\Add7~7\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100001100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposY[5]~3_combout\,
-	datad => VCC,
-	cin => \Add7~7\,
-	combout => \Add7~8_combout\,
-	cout => \Add7~9\);
-
--- Location: LCCOMB_X50_Y37_N22
-\Add7~10\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~10_combout\ = (\muxposY[6]~2_combout\ & (!\Add7~9\)) # (!\muxposY[6]~2_combout\ & ((\Add7~9\) # (GND)))
--- \Add7~11\ = CARRY((!\Add7~9\) # (!\muxposY[6]~2_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposY[6]~2_combout\,
-	datad => VCC,
-	cin => \Add7~9\,
-	combout => \Add7~10_combout\,
-	cout => \Add7~11\);
-
--- Location: LCCOMB_X50_Y37_N24
-\Add7~12\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~12_combout\ = (\muxposY[7]~1_combout\ & (\Add7~11\ $ (GND))) # (!\muxposY[7]~1_combout\ & (!\Add7~11\ & VCC))
--- \Add7~13\ = CARRY((\muxposY[7]~1_combout\ & !\Add7~11\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100001100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposY[7]~1_combout\,
-	datad => VCC,
-	cin => \Add7~11\,
-	combout => \Add7~12_combout\,
-	cout => \Add7~13\);
-
--- Location: LCCOMB_X50_Y37_N26
-\Add7~14\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~14_combout\ = (\muxposY[8]~0_combout\ & (!\Add7~13\)) # (!\muxposY[8]~0_combout\ & ((\Add7~13\) # (GND)))
--- \Add7~15\ = CARRY((!\Add7~13\) # (!\muxposY[8]~0_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101101001011111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposY[8]~0_combout\,
-	datad => VCC,
-	cin => \Add7~13\,
-	combout => \Add7~14_combout\,
-	cout => \Add7~15\);
-
--- Location: LCCOMB_X50_Y37_N28
-\Add7~16\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add7~16_combout\ = !\Add7~15\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	cin => \Add7~15\,
-	combout => \Add7~16_combout\);
-
--- Location: FF_X46_Y38_N19
-\iCtlVga|beamY[8]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamY[8]~19_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(8));
-
--- Location: FF_X46_Y38_N17
-\iCtlVga|beamY[7]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamY[7]~17_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(7));
-
--- Location: FF_X46_Y38_N15
-\iCtlVga|beamY[6]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamY[6]~15_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(6));
-
--- Location: FF_X45_Y38_N1
-\iCtlVga|beamY[5]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \iCtlVga|beamY[5]~13_combout\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(5));
-
--- Location: FF_X45_Y38_N31
-\iCtlVga|beamY[4]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \iCtlVga|beamY[4]~11_combout\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(4));
-
--- Location: FF_X45_Y38_N9
-\iCtlVga|beamY[3]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \iCtlVga|beamY[3]~9_combout\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(3));
-
--- Location: LCCOMB_X45_Y38_N0
-\iCtlVga|beamY[2]~23\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[2]~23_combout\ = !\iCtlVga|cptv\(2)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000011111111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \iCtlVga|cptv\(2),
-	combout => \iCtlVga|beamY[2]~23_combout\);
-
--- Location: LCCOMB_X44_Y38_N20
-\iCtlVga|beamY[2]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamY[2]~feeder_combout\ = \iCtlVga|beamY[2]~23_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \iCtlVga|beamY[2]~23_combout\,
-	combout => \iCtlVga|beamY[2]~feeder_combout\);
-
--- Location: FF_X44_Y38_N21
-\iCtlVga|beamY[2]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamY[2]~feeder_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(2));
-
--- Location: FF_X45_Y38_N3
-\iCtlVga|beamY[1]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \iCtlVga|cptv\(1),
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(1));
-
--- Location: FF_X45_Y38_N5
-\iCtlVga|beamY[0]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \iCtlVga|cptv\(0),
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamY\(0));
-
--- Location: LCCOMB_X46_Y37_N4
-\muxposY[0]~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposY[0]~8_combout\ = (cptpos(0) & (cptpos(3) $ (((cptpos(2)) # (cptpos(1)))))) # (!cptpos(0) & (((!cptpos(1)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011011000001111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(2),
-	datab => cptpos(3),
-	datac => cptpos(1),
-	datad => cptpos(0),
-	combout => \muxposY[0]~8_combout\);
-
--- Location: LCCOMB_X49_Y37_N4
-\LessThan3~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~1_cout\ = CARRY((\iCtlVga|beamY\(0) & !\muxposY[0]~8_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000100010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(0),
-	datab => \muxposY[0]~8_combout\,
-	datad => VCC,
-	cout => \LessThan3~1_cout\);
-
--- Location: LCCOMB_X49_Y37_N6
-\LessThan3~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~3_cout\ = CARRY((\muxposY[1]~7_combout\ & (!\iCtlVga|beamY\(1) & !\LessThan3~1_cout\)) # (!\muxposY[1]~7_combout\ & ((!\LessThan3~1_cout\) # (!\iCtlVga|beamY\(1)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000010111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposY[1]~7_combout\,
-	datab => \iCtlVga|beamY\(1),
-	datad => VCC,
-	cin => \LessThan3~1_cout\,
-	cout => \LessThan3~3_cout\);
-
--- Location: LCCOMB_X49_Y37_N8
-\LessThan3~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~5_cout\ = CARRY((\iCtlVga|beamY\(2) & ((!\LessThan3~3_cout\) # (!\Add7~2_combout\))) # (!\iCtlVga|beamY\(2) & (!\Add7~2_combout\ & !\LessThan3~3_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(2),
-	datab => \Add7~2_combout\,
-	datad => VCC,
-	cin => \LessThan3~3_cout\,
-	cout => \LessThan3~5_cout\);
-
--- Location: LCCOMB_X49_Y37_N10
-\LessThan3~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~7_cout\ = CARRY((\iCtlVga|beamY\(3) & (\Add7~4_combout\ & !\LessThan3~5_cout\)) # (!\iCtlVga|beamY\(3) & ((\Add7~4_combout\) # (!\LessThan3~5_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(3),
-	datab => \Add7~4_combout\,
-	datad => VCC,
-	cin => \LessThan3~5_cout\,
-	cout => \LessThan3~7_cout\);
-
--- Location: LCCOMB_X49_Y37_N12
-\LessThan3~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~9_cout\ = CARRY((\iCtlVga|beamY\(4) & ((!\LessThan3~7_cout\) # (!\Add7~6_combout\))) # (!\iCtlVga|beamY\(4) & (!\Add7~6_combout\ & !\LessThan3~7_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(4),
-	datab => \Add7~6_combout\,
-	datad => VCC,
-	cin => \LessThan3~7_cout\,
-	cout => \LessThan3~9_cout\);
-
--- Location: LCCOMB_X49_Y37_N14
-\LessThan3~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~11_cout\ = CARRY((\Add7~8_combout\ & ((!\LessThan3~9_cout\) # (!\iCtlVga|beamY\(5)))) # (!\Add7~8_combout\ & (!\iCtlVga|beamY\(5) & !\LessThan3~9_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add7~8_combout\,
-	datab => \iCtlVga|beamY\(5),
-	datad => VCC,
-	cin => \LessThan3~9_cout\,
-	cout => \LessThan3~11_cout\);
-
--- Location: LCCOMB_X49_Y37_N16
-\LessThan3~13\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~13_cout\ = CARRY((\iCtlVga|beamY\(6) & ((!\LessThan3~11_cout\) # (!\Add7~10_combout\))) # (!\iCtlVga|beamY\(6) & (!\Add7~10_combout\ & !\LessThan3~11_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(6),
-	datab => \Add7~10_combout\,
-	datad => VCC,
-	cin => \LessThan3~11_cout\,
-	cout => \LessThan3~13_cout\);
-
--- Location: LCCOMB_X49_Y37_N18
-\LessThan3~15\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~15_cout\ = CARRY((\iCtlVga|beamY\(7) & (\Add7~12_combout\ & !\LessThan3~13_cout\)) # (!\iCtlVga|beamY\(7) & ((\Add7~12_combout\) # (!\LessThan3~13_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(7),
-	datab => \Add7~12_combout\,
-	datad => VCC,
-	cin => \LessThan3~13_cout\,
-	cout => \LessThan3~15_cout\);
-
--- Location: LCCOMB_X49_Y37_N20
-\LessThan3~17\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~17_cout\ = CARRY((\Add7~14_combout\ & (\iCtlVga|beamY\(8) & !\LessThan3~15_cout\)) # (!\Add7~14_combout\ & ((\iCtlVga|beamY\(8)) # (!\LessThan3~15_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add7~14_combout\,
-	datab => \iCtlVga|beamY\(8),
-	datad => VCC,
-	cin => \LessThan3~15_cout\,
-	cout => \LessThan3~17_cout\);
-
--- Location: LCCOMB_X49_Y37_N22
-\LessThan3~18\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan3~18_combout\ = (\iCtlVga|beamY\(9) & ((\LessThan3~17_cout\) # (!\Add7~16_combout\))) # (!\iCtlVga|beamY\(9) & (\LessThan3~17_cout\ & !\Add7~16_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010000011111010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(9),
-	datad => \Add7~16_combout\,
-	cin => \LessThan3~17_cout\,
-	combout => \LessThan3~18_combout\);
-
--- Location: LCCOMB_X46_Y36_N10
+-- Location: LCCOMB_X50_Y36_N8
 \iCtlVga|beamX[2]~9\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[2]~9_cout\ = CARRY(\iCtlVga|cpth\(1))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000010101010",
+	lut_mask => "0000000011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(1),
+	datab => \iCtlVga|cpth\(1),
 	datad => VCC,
 	cout => \iCtlVga|beamX[2]~9_cout\);
 
--- Location: LCCOMB_X46_Y36_N12
+-- Location: LCCOMB_X50_Y36_N10
 \iCtlVga|beamX[2]~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[2]~10_combout\ = (\iCtlVga|cpth\(2) & (\iCtlVga|beamX[2]~9_cout\ & VCC)) # (!\iCtlVga|cpth\(2) & (!\iCtlVga|beamX[2]~9_cout\))
@@ -5061,17 +3071,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010010100000101",
+	lut_mask => "1100001100000011",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(2),
+	datab => \iCtlVga|cpth\(2),
 	datad => VCC,
 	cin => \iCtlVga|beamX[2]~9_cout\,
 	combout => \iCtlVga|beamX[2]~10_combout\,
 	cout => \iCtlVga|beamX[2]~11\);
 
--- Location: LCCOMB_X46_Y36_N14
+-- Location: LCCOMB_X50_Y36_N12
 \iCtlVga|beamX[3]~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[3]~12_combout\ = (\iCtlVga|cpth\(3) & (\iCtlVga|beamX[2]~11\ $ (GND))) # (!\iCtlVga|cpth\(3) & (!\iCtlVga|beamX[2]~11\ & VCC))
@@ -5079,17 +3089,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100001100001100",
+	lut_mask => "1010010100001010",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \iCtlVga|cpth\(3),
+	dataa => \iCtlVga|cpth\(3),
 	datad => VCC,
 	cin => \iCtlVga|beamX[2]~11\,
 	combout => \iCtlVga|beamX[3]~12_combout\,
 	cout => \iCtlVga|beamX[3]~13\);
 
--- Location: LCCOMB_X46_Y36_N16
+-- Location: LCCOMB_X50_Y36_N14
 \iCtlVga|beamX[4]~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[4]~14_combout\ = (\iCtlVga|cpth\(4) & (\iCtlVga|beamX[3]~13\ & VCC)) # (!\iCtlVga|cpth\(4) & (!\iCtlVga|beamX[3]~13\))
@@ -5097,17 +3107,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010010100000101",
+	lut_mask => "1100001100000011",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(4),
+	datab => \iCtlVga|cpth\(4),
 	datad => VCC,
 	cin => \iCtlVga|beamX[3]~13\,
 	combout => \iCtlVga|beamX[4]~14_combout\,
 	cout => \iCtlVga|beamX[4]~15\);
 
--- Location: LCCOMB_X46_Y36_N18
+-- Location: LCCOMB_X50_Y36_N16
 \iCtlVga|beamX[5]~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[5]~16_combout\ = (\iCtlVga|cpth\(5) & ((GND) # (!\iCtlVga|beamX[4]~15\))) # (!\iCtlVga|cpth\(5) & (\iCtlVga|beamX[4]~15\ $ (GND)))
@@ -5115,17 +3125,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011110011001111",
+	lut_mask => "0101101010101111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \iCtlVga|cpth\(5),
+	dataa => \iCtlVga|cpth\(5),
 	datad => VCC,
 	cin => \iCtlVga|beamX[4]~15\,
 	combout => \iCtlVga|beamX[5]~16_combout\,
 	cout => \iCtlVga|beamX[5]~17\);
 
--- Location: LCCOMB_X46_Y36_N20
+-- Location: LCCOMB_X50_Y36_N18
 \iCtlVga|beamX[6]~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[6]~18_combout\ = (\iCtlVga|cpth\(6) & (\iCtlVga|beamX[5]~17\ & VCC)) # (!\iCtlVga|cpth\(6) & (!\iCtlVga|beamX[5]~17\))
@@ -5143,7 +3153,7 @@ PORT MAP (
 	combout => \iCtlVga|beamX[6]~18_combout\,
 	cout => \iCtlVga|beamX[6]~19\);
 
--- Location: LCCOMB_X46_Y36_N22
+-- Location: LCCOMB_X50_Y36_N20
 \iCtlVga|beamX[7]~20\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[7]~20_combout\ = (\iCtlVga|cpth\(7) & (\iCtlVga|beamX[6]~19\ $ (GND))) # (!\iCtlVga|cpth\(7) & (!\iCtlVga|beamX[6]~19\ & VCC))
@@ -5161,7 +3171,7 @@ PORT MAP (
 	combout => \iCtlVga|beamX[7]~20_combout\,
 	cout => \iCtlVga|beamX[7]~21\);
 
--- Location: LCCOMB_X46_Y36_N24
+-- Location: LCCOMB_X50_Y36_N22
 \iCtlVga|beamX[8]~22\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[8]~22_combout\ = (\iCtlVga|cpth\(8) & (\iCtlVga|beamX[7]~21\ & VCC)) # (!\iCtlVga|cpth\(8) & (!\iCtlVga|beamX[7]~21\))
@@ -5179,22 +3189,22 @@ PORT MAP (
 	combout => \iCtlVga|beamX[8]~22_combout\,
 	cout => \iCtlVga|beamX[8]~23\);
 
--- Location: LCCOMB_X46_Y36_N26
+-- Location: LCCOMB_X50_Y36_N24
 \iCtlVga|beamX[9]~24\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \iCtlVga|beamX[9]~24_combout\ = \iCtlVga|cpth\(9) $ (\iCtlVga|beamX[8]~23\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101001011010",
+	lut_mask => "0011110000111100",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cpth\(9),
+	datab => \iCtlVga|cpth\(9),
 	cin => \iCtlVga|beamX[8]~23\,
 	combout => \iCtlVga|beamX[9]~24_combout\);
 
--- Location: FF_X46_Y36_N27
+-- Location: FF_X50_Y36_N25
 \iCtlVga|beamX[9]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -5208,7 +3218,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|beamX\(9));
 
--- Location: FF_X46_Y36_N25
+-- Location: FF_X50_Y36_N23
 \iCtlVga|beamX[8]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -5222,975 +3232,10 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|beamX\(8));
 
--- Location: LCCOMB_X52_Y37_N2
-\muxposX[8]~0\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y38_N22
+\mux[0]~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \muxposX[8]~0_combout\ = (cptpos(0) & ((cptpos(2)) # (cptpos(1) $ (cptpos(3))))) # (!cptpos(0) & (cptpos(1) & (cptpos(2) & cptpos(3))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1110001010101000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(0),
-	datab => cptpos(1),
-	datac => cptpos(2),
-	datad => cptpos(3),
-	combout => \muxposX[8]~0_combout\);
-
--- Location: LCCOMB_X51_Y37_N26
-\muxposX[7]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[7]~1_combout\ = (cptpos(1) & (cptpos(0) & ((cptpos(2)) # (cptpos(3))))) # (!cptpos(1) & (cptpos(0) $ (((cptpos(2) & cptpos(3))))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1011010011010000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(2),
-	datac => cptpos(0),
-	datad => cptpos(3),
-	combout => \muxposX[7]~1_combout\);
-
--- Location: FF_X46_Y36_N23
-\iCtlVga|beamX[7]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamX[7]~20_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(7));
-
--- Location: FF_X46_Y36_N21
-\iCtlVga|beamX[6]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamX[6]~18_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(6));
-
--- Location: LCCOMB_X52_Y37_N22
-\muxposX[6]~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[6]~2_combout\ = (cptpos(0) & (cptpos(3) $ ((!cptpos(1))))) # (!cptpos(0) & (cptpos(3) & ((cptpos(2)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1001100110100000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(3),
-	datab => cptpos(1),
-	datac => cptpos(2),
-	datad => cptpos(0),
-	combout => \muxposX[6]~2_combout\);
-
--- Location: FF_X46_Y36_N19
-\iCtlVga|beamX[5]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamX[5]~16_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(5));
-
--- Location: LCCOMB_X52_Y37_N0
-\muxposX[5]~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[5]~3_combout\ = (cptpos(0) & (cptpos(1) $ (((cptpos(3)) # (!cptpos(2)))))) # (!cptpos(0) & (((cptpos(3)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011100111110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(2),
-	datab => cptpos(1),
-	datac => cptpos(3),
-	datad => cptpos(0),
-	combout => \muxposX[5]~3_combout\);
-
--- Location: LCCOMB_X46_Y36_N0
-\iCtlVga|beamX[4]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamX[4]~feeder_combout\ = \iCtlVga|beamX[4]~14_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \iCtlVga|beamX[4]~14_combout\,
-	combout => \iCtlVga|beamX[4]~feeder_combout\);
-
--- Location: FF_X46_Y36_N1
-\iCtlVga|beamX[4]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamX[4]~feeder_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(4));
-
--- Location: LCCOMB_X52_Y37_N26
-\muxposX[4]~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[4]~4_combout\ = (cptpos(1) & (cptpos(3) $ (((!cptpos(2) & !cptpos(0)))))) # (!cptpos(1) & (((!cptpos(2) & !cptpos(3))) # (!cptpos(0))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100000110110111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(2),
-	datab => cptpos(1),
-	datac => cptpos(3),
-	datad => cptpos(0),
-	combout => \muxposX[4]~4_combout\);
-
--- Location: LCCOMB_X51_Y37_N28
-\muxposX[3]~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[3]~5_combout\ = (cptpos(1) & (!cptpos(0) & ((cptpos(2)) # (!cptpos(3))))) # (!cptpos(1) & ((cptpos(2)) # ((cptpos(0) & cptpos(3)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101110001001110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(1),
-	datab => cptpos(2),
-	datac => cptpos(0),
-	datad => cptpos(3),
-	combout => \muxposX[3]~5_combout\);
-
--- Location: LCCOMB_X46_Y36_N30
-\iCtlVga|beamX[3]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamX[3]~feeder_combout\ = \iCtlVga|beamX[3]~12_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \iCtlVga|beamX[3]~12_combout\,
-	combout => \iCtlVga|beamX[3]~feeder_combout\);
-
--- Location: FF_X46_Y36_N31
-\iCtlVga|beamX[3]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamX[3]~feeder_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(3));
-
--- Location: LCCOMB_X47_Y34_N24
-\iCtlVga|beamX[2]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamX[2]~feeder_combout\ = \iCtlVga|beamX[2]~10_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \iCtlVga|beamX[2]~10_combout\,
-	combout => \iCtlVga|beamX[2]~feeder_combout\);
-
--- Location: FF_X47_Y34_N25
-\iCtlVga|beamX[2]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \iCtlVga|beamX[2]~feeder_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(2));
-
--- Location: LCCOMB_X52_Y37_N28
-\muxposX[2]~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[2]~6_combout\ = (cptpos(1) & (cptpos(2) $ (((cptpos(0)) # (!cptpos(3)))))) # (!cptpos(1) & ((cptpos(3) & (cptpos(2) & cptpos(0))) # (!cptpos(3) & ((!cptpos(0))))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0010110010010101",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(3),
-	datab => cptpos(1),
-	datac => cptpos(2),
-	datad => cptpos(0),
-	combout => \muxposX[2]~6_combout\);
-
--- Location: LCCOMB_X52_Y37_N30
-\muxposX[1]~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[1]~7_combout\ = (cptpos(3) & (((!cptpos(1) & !cptpos(0))) # (!cptpos(2)))) # (!cptpos(3) & ((cptpos(2) & (cptpos(1) & cptpos(0))) # (!cptpos(2) & ((!cptpos(0))))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0100101000101111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(3),
-	datab => cptpos(1),
-	datac => cptpos(2),
-	datad => cptpos(0),
-	combout => \muxposX[1]~7_combout\);
-
--- Location: LCCOMB_X46_Y34_N26
-\iCtlVga|beamX[1]~26\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|beamX[1]~26_combout\ = !\iCtlVga|cpth\(1)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100001111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \iCtlVga|cpth\(1),
-	combout => \iCtlVga|beamX[1]~26_combout\);
-
--- Location: FF_X46_Y34_N31
-\iCtlVga|beamX[1]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \iCtlVga|beamX[1]~26_combout\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(1));
-
--- Location: FF_X47_Y34_N27
-\iCtlVga|beamX[0]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \iCtlVga|cpth\(0),
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|beamX\(0));
-
--- Location: LCCOMB_X51_Y37_N2
-\muxposX[0]~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \muxposX[0]~8_combout\ = (cptpos(3) & (((cptpos(1) & cptpos(0))) # (!cptpos(2)))) # (!cptpos(3) & (cptpos(1) $ (((cptpos(2)) # (cptpos(0))))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1101010100110110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => cptpos(2),
-	datab => cptpos(1),
-	datac => cptpos(0),
-	datad => cptpos(3),
-	combout => \muxposX[0]~8_combout\);
-
--- Location: LCCOMB_X51_Y37_N6
-\LessThan0~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~1_cout\ = CARRY((!\iCtlVga|beamX\(0) & \muxposX[0]~8_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001000100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(0),
-	datab => \muxposX[0]~8_combout\,
-	datad => VCC,
-	cout => \LessThan0~1_cout\);
-
--- Location: LCCOMB_X51_Y37_N8
-\LessThan0~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~3_cout\ = CARRY((\muxposX[1]~7_combout\ & (\iCtlVga|beamX\(1) & !\LessThan0~1_cout\)) # (!\muxposX[1]~7_combout\ & ((\iCtlVga|beamX\(1)) # (!\LessThan0~1_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposX[1]~7_combout\,
-	datab => \iCtlVga|beamX\(1),
-	datad => VCC,
-	cin => \LessThan0~1_cout\,
-	cout => \LessThan0~3_cout\);
-
--- Location: LCCOMB_X51_Y37_N10
-\LessThan0~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~5_cout\ = CARRY((\iCtlVga|beamX\(2) & (\muxposX[2]~6_combout\ & !\LessThan0~3_cout\)) # (!\iCtlVga|beamX\(2) & ((\muxposX[2]~6_combout\) # (!\LessThan0~3_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(2),
-	datab => \muxposX[2]~6_combout\,
-	datad => VCC,
-	cin => \LessThan0~3_cout\,
-	cout => \LessThan0~5_cout\);
-
--- Location: LCCOMB_X51_Y37_N12
-\LessThan0~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~7_cout\ = CARRY((\muxposX[3]~5_combout\ & (\iCtlVga|beamX\(3) & !\LessThan0~5_cout\)) # (!\muxposX[3]~5_combout\ & ((\iCtlVga|beamX\(3)) # (!\LessThan0~5_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposX[3]~5_combout\,
-	datab => \iCtlVga|beamX\(3),
-	datad => VCC,
-	cin => \LessThan0~5_cout\,
-	cout => \LessThan0~7_cout\);
-
--- Location: LCCOMB_X51_Y37_N14
-\LessThan0~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~9_cout\ = CARRY((\iCtlVga|beamX\(4) & (\muxposX[4]~4_combout\ & !\LessThan0~7_cout\)) # (!\iCtlVga|beamX\(4) & ((\muxposX[4]~4_combout\) # (!\LessThan0~7_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(4),
-	datab => \muxposX[4]~4_combout\,
-	datad => VCC,
-	cin => \LessThan0~7_cout\,
-	cout => \LessThan0~9_cout\);
-
--- Location: LCCOMB_X51_Y37_N16
-\LessThan0~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~11_cout\ = CARRY((\iCtlVga|beamX\(5) & ((!\LessThan0~9_cout\) # (!\muxposX[5]~3_combout\))) # (!\iCtlVga|beamX\(5) & (!\muxposX[5]~3_combout\ & !\LessThan0~9_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(5),
-	datab => \muxposX[5]~3_combout\,
-	datad => VCC,
-	cin => \LessThan0~9_cout\,
-	cout => \LessThan0~11_cout\);
-
--- Location: LCCOMB_X51_Y37_N18
-\LessThan0~13\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~13_cout\ = CARRY((\iCtlVga|beamX\(6) & (!\muxposX[6]~2_combout\ & !\LessThan0~11_cout\)) # (!\iCtlVga|beamX\(6) & ((!\LessThan0~11_cout\) # (!\muxposX[6]~2_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000010111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(6),
-	datab => \muxposX[6]~2_combout\,
-	datad => VCC,
-	cin => \LessThan0~11_cout\,
-	cout => \LessThan0~13_cout\);
-
--- Location: LCCOMB_X51_Y37_N20
-\LessThan0~15\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~15_cout\ = CARRY((\muxposX[7]~1_combout\ & (\iCtlVga|beamX\(7) & !\LessThan0~13_cout\)) # (!\muxposX[7]~1_combout\ & ((\iCtlVga|beamX\(7)) # (!\LessThan0~13_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposX[7]~1_combout\,
-	datab => \iCtlVga|beamX\(7),
-	datad => VCC,
-	cin => \LessThan0~13_cout\,
-	cout => \LessThan0~15_cout\);
-
--- Location: LCCOMB_X51_Y37_N22
-\LessThan0~16\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan0~16_combout\ = (\iCtlVga|beamX\(8) & (!\LessThan0~15_cout\ & \muxposX[8]~0_combout\)) # (!\iCtlVga|beamX\(8) & ((\muxposX[8]~0_combout\) # (!\LessThan0~15_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101111100000101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(8),
-	datad => \muxposX[8]~0_combout\,
-	cin => \LessThan0~15_cout\,
-	combout => \LessThan0~16_combout\);
-
--- Location: LCCOMB_X46_Y37_N8
-\LessThan2~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~1_cout\ = CARRY((!\iCtlVga|beamY\(0) & \muxposY[0]~8_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001000100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(0),
-	datab => \muxposY[0]~8_combout\,
-	datad => VCC,
-	cout => \LessThan2~1_cout\);
-
--- Location: LCCOMB_X46_Y37_N10
-\LessThan2~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~3_cout\ = CARRY((\muxposY[1]~7_combout\ & (\iCtlVga|beamY\(1) & !\LessThan2~1_cout\)) # (!\muxposY[1]~7_combout\ & ((\iCtlVga|beamY\(1)) # (!\LessThan2~1_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposY[1]~7_combout\,
-	datab => \iCtlVga|beamY\(1),
-	datad => VCC,
-	cin => \LessThan2~1_cout\,
-	cout => \LessThan2~3_cout\);
-
--- Location: LCCOMB_X46_Y37_N12
-\LessThan2~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~5_cout\ = CARRY((\iCtlVga|beamY\(2) & (\muxposY[2]~6_combout\ & !\LessThan2~3_cout\)) # (!\iCtlVga|beamY\(2) & ((\muxposY[2]~6_combout\) # (!\LessThan2~3_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(2),
-	datab => \muxposY[2]~6_combout\,
-	datad => VCC,
-	cin => \LessThan2~3_cout\,
-	cout => \LessThan2~5_cout\);
-
--- Location: LCCOMB_X46_Y37_N14
-\LessThan2~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~7_cout\ = CARRY((\iCtlVga|beamY\(3) & ((!\LessThan2~5_cout\) # (!\muxposY[3]~5_combout\))) # (!\iCtlVga|beamY\(3) & (!\muxposY[3]~5_combout\ & !\LessThan2~5_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(3),
-	datab => \muxposY[3]~5_combout\,
-	datad => VCC,
-	cin => \LessThan2~5_cout\,
-	cout => \LessThan2~7_cout\);
-
--- Location: LCCOMB_X46_Y37_N16
-\LessThan2~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~9_cout\ = CARRY((\iCtlVga|beamY\(4) & (\muxposY[4]~4_combout\ & !\LessThan2~7_cout\)) # (!\iCtlVga|beamY\(4) & ((\muxposY[4]~4_combout\) # (!\LessThan2~7_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(4),
-	datab => \muxposY[4]~4_combout\,
-	datad => VCC,
-	cin => \LessThan2~7_cout\,
-	cout => \LessThan2~9_cout\);
-
--- Location: LCCOMB_X46_Y37_N18
-\LessThan2~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~11_cout\ = CARRY((\iCtlVga|beamY\(5) & ((!\LessThan2~9_cout\) # (!\muxposY[5]~3_combout\))) # (!\iCtlVga|beamY\(5) & (!\muxposY[5]~3_combout\ & !\LessThan2~9_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(5),
-	datab => \muxposY[5]~3_combout\,
-	datad => VCC,
-	cin => \LessThan2~9_cout\,
-	cout => \LessThan2~11_cout\);
-
--- Location: LCCOMB_X46_Y37_N20
-\LessThan2~13\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~13_cout\ = CARRY((\iCtlVga|beamY\(6) & (\muxposY[6]~2_combout\ & !\LessThan2~11_cout\)) # (!\iCtlVga|beamY\(6) & ((\muxposY[6]~2_combout\) # (!\LessThan2~11_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(6),
-	datab => \muxposY[6]~2_combout\,
-	datad => VCC,
-	cin => \LessThan2~11_cout\,
-	cout => \LessThan2~13_cout\);
-
--- Location: LCCOMB_X46_Y37_N22
-\LessThan2~15\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~15_cout\ = CARRY((\iCtlVga|beamY\(7) & ((!\LessThan2~13_cout\) # (!\muxposY[7]~1_combout\))) # (!\iCtlVga|beamY\(7) & (!\muxposY[7]~1_combout\ & !\LessThan2~13_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(7),
-	datab => \muxposY[7]~1_combout\,
-	datad => VCC,
-	cin => \LessThan2~13_cout\,
-	cout => \LessThan2~15_cout\);
-
--- Location: LCCOMB_X46_Y37_N24
-\LessThan2~16\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan2~16_combout\ = (\muxposY[8]~0_combout\ & ((!\iCtlVga|beamY\(8)) # (!\LessThan2~15_cout\))) # (!\muxposY[8]~0_combout\ & (!\LessThan2~15_cout\ & !\iCtlVga|beamY\(8)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000110011001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposY[8]~0_combout\,
-	datad => \iCtlVga|beamY\(8),
-	cin => \LessThan2~15_cout\,
-	combout => \LessThan2~16_combout\);
-
--- Location: LCCOMB_X47_Y37_N0
-\iCtlVga|redComb[0]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|redComb[0]~0_combout\ = (\iCtlVga|beamX\(9) & ((\iCtlVga|beamY\(9)) # ((!\LessThan2~16_combout\)))) # (!\iCtlVga|beamX\(9) & (!\LessThan0~16_combout\ & ((\iCtlVga|beamY\(9)) # (!\LessThan2~16_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1000110010101111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(9),
-	datab => \iCtlVga|beamY\(9),
-	datac => \LessThan0~16_combout\,
-	datad => \LessThan2~16_combout\,
-	combout => \iCtlVga|redComb[0]~0_combout\);
-
--- Location: LCCOMB_X52_Y37_N4
-\Add6~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~1_cout\ = CARRY(\muxposX[1]~7_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposX[1]~7_combout\,
-	datad => VCC,
-	cout => \Add6~1_cout\);
-
--- Location: LCCOMB_X52_Y37_N6
-\Add6~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~2_combout\ = (\muxposX[2]~6_combout\ & (\Add6~1_cout\ & VCC)) # (!\muxposX[2]~6_combout\ & (!\Add6~1_cout\))
--- \Add6~3\ = CARRY((!\muxposX[2]~6_combout\ & !\Add6~1_cout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100000011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposX[2]~6_combout\,
-	datad => VCC,
-	cin => \Add6~1_cout\,
-	combout => \Add6~2_combout\,
-	cout => \Add6~3\);
-
--- Location: LCCOMB_X52_Y37_N8
-\Add6~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~4_combout\ = (\muxposX[3]~5_combout\ & ((GND) # (!\Add6~3\))) # (!\muxposX[3]~5_combout\ & (\Add6~3\ $ (GND)))
--- \Add6~5\ = CARRY((\muxposX[3]~5_combout\) # (!\Add6~3\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110011001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposX[3]~5_combout\,
-	datad => VCC,
-	cin => \Add6~3\,
-	combout => \Add6~4_combout\,
-	cout => \Add6~5\);
-
--- Location: LCCOMB_X52_Y37_N10
-\Add6~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~6_combout\ = (\muxposX[4]~4_combout\ & (\Add6~5\ & VCC)) # (!\muxposX[4]~4_combout\ & (!\Add6~5\))
--- \Add6~7\ = CARRY((!\muxposX[4]~4_combout\ & !\Add6~5\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100000101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposX[4]~4_combout\,
-	datad => VCC,
-	cin => \Add6~5\,
-	combout => \Add6~6_combout\,
-	cout => \Add6~7\);
-
--- Location: LCCOMB_X52_Y37_N12
-\Add6~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~8_combout\ = (\muxposX[5]~3_combout\ & (\Add6~7\ $ (GND))) # (!\muxposX[5]~3_combout\ & (!\Add6~7\ & VCC))
--- \Add6~9\ = CARRY((\muxposX[5]~3_combout\ & !\Add6~7\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001100001100",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposX[5]~3_combout\,
-	datad => VCC,
-	cin => \Add6~7\,
-	combout => \Add6~8_combout\,
-	cout => \Add6~9\);
-
--- Location: LCCOMB_X52_Y37_N14
-\Add6~10\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~10_combout\ = (\muxposX[6]~2_combout\ & ((\Add6~9\) # (GND))) # (!\muxposX[6]~2_combout\ & (!\Add6~9\))
--- \Add6~11\ = CARRY((\muxposX[6]~2_combout\) # (!\Add6~9\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010110101111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposX[6]~2_combout\,
-	datad => VCC,
-	cin => \Add6~9\,
-	combout => \Add6~10_combout\,
-	cout => \Add6~11\);
-
--- Location: LCCOMB_X52_Y37_N16
-\Add6~12\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~12_combout\ = (\muxposX[7]~1_combout\ & (\Add6~11\ $ (GND))) # (!\muxposX[7]~1_combout\ & (!\Add6~11\ & VCC))
--- \Add6~13\ = CARRY((\muxposX[7]~1_combout\ & !\Add6~11\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010100001010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \muxposX[7]~1_combout\,
-	datad => VCC,
-	cin => \Add6~11\,
-	combout => \Add6~12_combout\,
-	cout => \Add6~13\);
-
--- Location: LCCOMB_X52_Y37_N18
-\Add6~14\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~14_combout\ = (\muxposX[8]~0_combout\ & (!\Add6~13\)) # (!\muxposX[8]~0_combout\ & ((\Add6~13\) # (GND)))
--- \Add6~15\ = CARRY((!\Add6~13\) # (!\muxposX[8]~0_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000111111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \muxposX[8]~0_combout\,
-	datad => VCC,
-	cin => \Add6~13\,
-	combout => \Add6~14_combout\,
-	cout => \Add6~15\);
-
--- Location: LCCOMB_X52_Y37_N20
-\Add6~16\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add6~16_combout\ = !\Add6~15\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000111100001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	cin => \Add6~15\,
-	combout => \Add6~16_combout\);
-
--- Location: LCCOMB_X47_Y37_N8
-\LessThan1~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~1_cout\ = CARRY((\iCtlVga|beamX\(0) & !\muxposX[0]~8_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000100010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(0),
-	datab => \muxposX[0]~8_combout\,
-	datad => VCC,
-	cout => \LessThan1~1_cout\);
-
--- Location: LCCOMB_X47_Y37_N10
-\LessThan1~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~3_cout\ = CARRY((\iCtlVga|beamX\(1) & (!\muxposX[1]~7_combout\ & !\LessThan1~1_cout\)) # (!\iCtlVga|beamX\(1) & ((!\LessThan1~1_cout\) # (!\muxposX[1]~7_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000010111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(1),
-	datab => \muxposX[1]~7_combout\,
-	datad => VCC,
-	cin => \LessThan1~1_cout\,
-	cout => \LessThan1~3_cout\);
-
--- Location: LCCOMB_X47_Y37_N12
-\LessThan1~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~5_cout\ = CARRY((\Add6~2_combout\ & (\iCtlVga|beamX\(2) & !\LessThan1~3_cout\)) # (!\Add6~2_combout\ & ((\iCtlVga|beamX\(2)) # (!\LessThan1~3_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add6~2_combout\,
-	datab => \iCtlVga|beamX\(2),
-	datad => VCC,
-	cin => \LessThan1~3_cout\,
-	cout => \LessThan1~5_cout\);
-
--- Location: LCCOMB_X47_Y37_N14
-\LessThan1~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~7_cout\ = CARRY((\iCtlVga|beamX\(3) & (\Add6~4_combout\ & !\LessThan1~5_cout\)) # (!\iCtlVga|beamX\(3) & ((\Add6~4_combout\) # (!\LessThan1~5_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(3),
-	datab => \Add6~4_combout\,
-	datad => VCC,
-	cin => \LessThan1~5_cout\,
-	cout => \LessThan1~7_cout\);
-
--- Location: LCCOMB_X47_Y37_N16
-\LessThan1~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~9_cout\ = CARRY((\Add6~6_combout\ & (\iCtlVga|beamX\(4) & !\LessThan1~7_cout\)) # (!\Add6~6_combout\ & ((\iCtlVga|beamX\(4)) # (!\LessThan1~7_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add6~6_combout\,
-	datab => \iCtlVga|beamX\(4),
-	datad => VCC,
-	cin => \LessThan1~7_cout\,
-	cout => \LessThan1~9_cout\);
-
--- Location: LCCOMB_X47_Y37_N18
-\LessThan1~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~11_cout\ = CARRY((\Add6~8_combout\ & ((!\LessThan1~9_cout\) # (!\iCtlVga|beamX\(5)))) # (!\Add6~8_combout\ & (!\iCtlVga|beamX\(5) & !\LessThan1~9_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add6~8_combout\,
-	datab => \iCtlVga|beamX\(5),
-	datad => VCC,
-	cin => \LessThan1~9_cout\,
-	cout => \LessThan1~11_cout\);
-
--- Location: LCCOMB_X47_Y37_N20
-\LessThan1~13\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~13_cout\ = CARRY((\iCtlVga|beamX\(6) & ((!\LessThan1~11_cout\) # (!\Add6~10_combout\))) # (!\iCtlVga|beamX\(6) & (!\Add6~10_combout\ & !\LessThan1~11_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(6),
-	datab => \Add6~10_combout\,
-	datad => VCC,
-	cin => \LessThan1~11_cout\,
-	cout => \LessThan1~13_cout\);
-
--- Location: LCCOMB_X47_Y37_N22
-\LessThan1~15\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~15_cout\ = CARRY((\iCtlVga|beamX\(7) & (\Add6~12_combout\ & !\LessThan1~13_cout\)) # (!\iCtlVga|beamX\(7) & ((\Add6~12_combout\) # (!\LessThan1~13_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(7),
-	datab => \Add6~12_combout\,
-	datad => VCC,
-	cin => \LessThan1~13_cout\,
-	cout => \LessThan1~15_cout\);
-
--- Location: LCCOMB_X47_Y37_N24
-\LessThan1~17\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~17_cout\ = CARRY((\Add6~14_combout\ & (\iCtlVga|beamX\(8) & !\LessThan1~15_cout\)) # (!\Add6~14_combout\ & ((\iCtlVga|beamX\(8)) # (!\LessThan1~15_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add6~14_combout\,
-	datab => \iCtlVga|beamX\(8),
-	datad => VCC,
-	cin => \LessThan1~15_cout\,
-	cout => \LessThan1~17_cout\);
-
--- Location: LCCOMB_X47_Y37_N26
-\LessThan1~18\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan1~18_combout\ = (\iCtlVga|beamX\(9) & ((\LessThan1~17_cout\) # (!\Add6~16_combout\))) # (!\iCtlVga|beamX\(9) & (\LessThan1~17_cout\ & !\Add6~16_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010000011111010",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(9),
-	datad => \Add6~16_combout\,
-	cin => \LessThan1~17_cout\,
-	combout => \LessThan1~18_combout\);
-
--- Location: LCCOMB_X46_Y38_N0
-\iCtlVga|blank~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|blank~2_combout\ = (!\iCtlVga|cptv\(2) & !\iCtlVga|cptv\(3))
+-- \mux[0]~6_combout\ = (!\reset~input_o\ & !cptpos(0))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -6198,269 +3243,40 @@ GENERIC MAP (
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \iCtlVga|cptv\(2),
-	datad => \iCtlVga|cptv\(3),
-	combout => \iCtlVga|blank~2_combout\);
+	datac => \reset~input_o\,
+	datad => cptpos(0),
+	combout => \mux[0]~6_combout\);
 
--- Location: LCCOMB_X46_Y38_N30
-\iCtlVga|blank~5\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y50_N4
+\UUT_accel|currentState.ST08~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|blank~5_combout\ = (\iCtlVga|cptv\(5) & (((\iCtlVga|blank~2_combout\ & !\iCtlVga|cptv\(4))))) # (!\iCtlVga|cptv\(5) & (!\iCtlVga|cptv\(9)))
+-- \UUT_accel|currentState.ST08~feeder_combout\ = \UUT_accel|Selector14~0_combout\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0001000111010001",
+	lut_mask => "1111000011110000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|cptv\(9),
-	datab => \iCtlVga|cptv\(5),
-	datac => \iCtlVga|blank~2_combout\,
-	datad => \iCtlVga|cptv\(4),
-	combout => \iCtlVga|blank~5_combout\);
+	datac => \UUT_accel|Selector14~0_combout\,
+	combout => \UUT_accel|currentState.ST08~feeder_combout\);
 
--- Location: LCCOMB_X47_Y38_N18
-\iCtlVga|blank~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|blank~4_combout\ = (!\iCtlVga|cptv\(6) & (!\iCtlVga|cptv\(7) & !\iCtlVga|cptv\(8)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000100000001",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cptv\(6),
-	datab => \iCtlVga|cptv\(7),
-	datac => \iCtlVga|cptv\(8),
-	combout => \iCtlVga|blank~4_combout\);
-
--- Location: LCCOMB_X47_Y38_N12
-\iCtlVga|blank~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|blank~7_combout\ = (\iCtlVga|cptv\(9) & ((\iCtlVga|cptv\(3)) # ((\iCtlVga|cptv\(2)) # (!\iCtlVga|LessThan7~0_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010100010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cptv\(9),
-	datab => \iCtlVga|cptv\(3),
-	datac => \iCtlVga|cptv\(2),
-	datad => \iCtlVga|LessThan7~0_combout\,
-	combout => \iCtlVga|blank~7_combout\);
-
--- Location: LCCOMB_X47_Y36_N4
-\iCtlVga|LessThan1~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|LessThan1~0_combout\ = (!\iCtlVga|cpth\(4) & (((!\iCtlVga|cpth\(2) & !\iCtlVga|cpth\(1))) # (!\iCtlVga|cpth\(3))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001010111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cpth\(3),
-	datab => \iCtlVga|cpth\(2),
-	datac => \iCtlVga|cpth\(1),
-	datad => \iCtlVga|cpth\(4),
-	combout => \iCtlVga|LessThan1~0_combout\);
-
--- Location: LCCOMB_X46_Y36_N28
-\iCtlVga|LessThan1~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|LessThan1~1_combout\ = (!\iCtlVga|cpth\(5) & (!\iCtlVga|cpth\(6) & \iCtlVga|LessThan1~0_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000001100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \iCtlVga|cpth\(5),
-	datac => \iCtlVga|cpth\(6),
-	datad => \iCtlVga|LessThan1~0_combout\,
-	combout => \iCtlVga|LessThan1~1_combout\);
-
--- Location: LCCOMB_X46_Y36_N8
-\iCtlVga|blank~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|blank~3_combout\ = (\iCtlVga|cpth\(8) & (\iCtlVga|cpth\(9) & ((\iCtlVga|cpth\(7)) # (!\iCtlVga|LessThan1~1_combout\)))) # (!\iCtlVga|cpth\(8) & (!\iCtlVga|cpth\(9) & ((\iCtlVga|LessThan1~1_combout\) # (!\iCtlVga|cpth\(7)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1000010110100001",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|cpth\(8),
-	datab => \iCtlVga|cpth\(7),
-	datac => \iCtlVga|cpth\(9),
-	datad => \iCtlVga|LessThan1~1_combout\,
-	combout => \iCtlVga|blank~3_combout\);
-
--- Location: LCCOMB_X46_Y35_N24
-\iCtlVga|blank~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|blank~6_combout\ = (\iCtlVga|blank~7_combout\) # ((\iCtlVga|blank~3_combout\) # ((\iCtlVga|blank~5_combout\ & \iCtlVga|blank~4_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111111000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|blank~5_combout\,
-	datab => \iCtlVga|blank~4_combout\,
-	datac => \iCtlVga|blank~7_combout\,
-	datad => \iCtlVga|blank~3_combout\,
-	combout => \iCtlVga|blank~6_combout\);
-
--- Location: LCCOMB_X47_Y37_N2
-\iCtlVga|redComb[0]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|redComb[0]~1_combout\ = (!\LessThan3~18_combout\ & (\iCtlVga|redComb[0]~0_combout\ & (!\LessThan1~18_combout\ & !\iCtlVga|blank~6_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000000100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \LessThan3~18_combout\,
-	datab => \iCtlVga|redComb[0]~0_combout\,
-	datac => \LessThan1~18_combout\,
-	datad => \iCtlVga|blank~6_combout\,
-	combout => \iCtlVga|redComb[0]~1_combout\);
-
--- Location: LCCOMB_X47_Y37_N28
-\iCtlVga|rOut[0]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|rOut[0]~feeder_combout\ = \iCtlVga|redComb[0]~1_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \iCtlVga|redComb[0]~1_combout\,
-	combout => \iCtlVga|rOut[0]~feeder_combout\);
-
--- Location: FF_X47_Y37_N29
-\iCtlVga|rOut[0]\ : dffeas
+-- Location: FF_X45_Y50_N5
+\UUT_accel|currentState.ST08\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
 	is_wysiwyg => "true",
 	power_up => "low")
 -- pragma translate_on
 PORT MAP (
-	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|rOut[0]~feeder_combout\,
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|currentState.ST08~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
-	q => \iCtlVga|rOut\(0));
+	q => \UUT_accel|currentState.ST08~q\);
 
--- Location: LCCOMB_X47_Y37_N30
-\iCtlVga|rOut[1]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|rOut[1]~feeder_combout\ = \iCtlVga|redComb[0]~1_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \iCtlVga|redComb[0]~1_combout\,
-	combout => \iCtlVga|rOut[1]~feeder_combout\);
-
--- Location: FF_X47_Y37_N31
-\iCtlVga|rOut[1]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|rOut[1]~feeder_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|rOut\(1));
-
--- Location: LCCOMB_X47_Y37_N4
-\iCtlVga|rOut[2]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|rOut[2]~feeder_combout\ = \iCtlVga|redComb[0]~1_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \iCtlVga|redComb[0]~1_combout\,
-	combout => \iCtlVga|rOut[2]~feeder_combout\);
-
--- Location: FF_X47_Y37_N5
-\iCtlVga|rOut[2]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|rOut[2]~feeder_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|rOut\(2));
-
--- Location: LCCOMB_X47_Y37_N6
-\iCtlVga|rOut[3]~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|rOut[3]~feeder_combout\ = \iCtlVga|redComb[0]~1_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \iCtlVga|redComb[0]~1_combout\,
-	combout => \iCtlVga|rOut[3]~feeder_combout\);
-
--- Location: FF_X47_Y37_N7
-\iCtlVga|rOut[3]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|rOut[3]~feeder_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \iCtlVga|rOut\(3));
-
--- Location: IOIBUF_X38_Y0_N22
-\SPI_DI~input\ : fiftyfivenm_io_ibuf
--- pragma translate_off
-GENERIC MAP (
-	bus_hold => "false",
-	listen_to_nsleep_signal => "false",
-	simulate_z_as => "z")
--- pragma translate_on
-PORT MAP (
-	i => ww_SPI_DI,
-	o => \SPI_DI~input_o\);
-
--- Location: LCCOMB_X44_Y42_N4
+-- Location: LCCOMB_X46_Y50_N2
 \UUT_accel|currentState.ST01~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|currentState.ST01~feeder_combout\ = VCC
@@ -6473,7 +3289,7 @@ GENERIC MAP (
 PORT MAP (
 	combout => \UUT_accel|currentState.ST01~feeder_combout\);
 
--- Location: FF_X44_Y42_N5
+-- Location: FF_X46_Y50_N3
 \UUT_accel|currentState.ST01\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6488,23 +3304,23 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.ST01~q\);
 
--- Location: LCCOMB_X44_Y42_N0
+-- Location: LCCOMB_X46_Y50_N30
 \UUT_accel|Selector1~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|Selector1~0_combout\ = ((\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST01~q\)) # (!\UUT_accel|currentState.ST01~q\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1101110101010101",
+	lut_mask => "1011101100110011",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST01~q\,
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
+	dataa => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datab => \UUT_accel|currentState.ST01~q\,
 	datad => \UUT_accel|currentState.WST01~q\,
 	combout => \UUT_accel|Selector1~0_combout\);
 
--- Location: FF_X44_Y42_N29
+-- Location: FF_X45_Y50_N27
 \UUT_accel|currentState.WST01\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6520,36 +3336,22 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.WST01~q\);
 
--- Location: LCCOMB_X44_Y42_N28
+-- Location: LCCOMB_X45_Y50_N26
 \UUT_accel|Selector2~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|Selector2~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST01~q\)
+-- \UUT_accel|Selector2~0_combout\ = (\UUT_accel|currentState.WST01~q\ & !\UUT_accel|iacc|currentState.stIDLE~q\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011000000110000",
+	lut_mask => "0000000011110000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
 	datac => \UUT_accel|currentState.WST01~q\,
+	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
 	combout => \UUT_accel|Selector2~0_combout\);
 
--- Location: LCCOMB_X44_Y42_N14
-\UUT_accel|currentState.ST02~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|currentState.ST02~feeder_combout\ = \UUT_accel|Selector2~0_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \UUT_accel|Selector2~0_combout\,
-	combout => \UUT_accel|currentState.ST02~feeder_combout\);
-
--- Location: FF_X44_Y42_N15
+-- Location: FF_X45_Y50_N19
 \UUT_accel|currentState.ST02\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6558,229 +3360,17 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|currentState.ST02~feeder_combout\,
+	asdata => \UUT_accel|Selector2~0_combout\,
 	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.ST02~q\);
 
--- Location: LCCOMB_X45_Y42_N8
-\UUT_accel|Selector9~0\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y50_N18
+\UUT_accel|Selector3~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|Selector9~0_combout\ = (\UUT_accel|currentState.ST05~q\) # ((\UUT_accel|currentState.WST05~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111101011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|currentState.WST05~q\,
-	datac => \UUT_accel|currentState.ST05~q\,
-	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
-	combout => \UUT_accel|Selector9~0_combout\);
-
--- Location: FF_X45_Y42_N7
-\UUT_accel|currentState.WST05\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \UUT_accel|Selector9~0_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|currentState.WST05~q\);
-
--- Location: LCCOMB_X45_Y42_N24
-\UUT_accel|Selector10~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|Selector10~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST05~q\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datad => \UUT_accel|currentState.WST05~q\,
-	combout => \UUT_accel|Selector10~0_combout\);
-
--- Location: FF_X44_Y42_N1
-\UUT_accel|currentState.ST06\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \UUT_accel|Selector10~0_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|currentState.ST06~q\);
-
--- Location: LCCOMB_X45_Y42_N18
-\UUT_accel|Selector11~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|Selector11~0_combout\ = (\UUT_accel|currentState.ST06~q\) # ((\UUT_accel|currentState.WST06~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111110011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|currentState.ST06~q\,
-	datac => \UUT_accel|currentState.WST06~q\,
-	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
-	combout => \UUT_accel|Selector11~0_combout\);
-
--- Location: FF_X45_Y42_N19
-\UUT_accel|currentState.WST06\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~input_o\,
-	d => \UUT_accel|Selector11~0_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|currentState.WST06~q\);
-
--- Location: LCCOMB_X45_Y42_N28
-\UUT_accel|Selector12~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|Selector12~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST06~q\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datad => \UUT_accel|currentState.WST06~q\,
-	combout => \UUT_accel|Selector12~0_combout\);
-
--- Location: LCCOMB_X44_Y42_N12
-\UUT_accel|currentState.ST07~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|currentState.ST07~feeder_combout\ = \UUT_accel|Selector12~0_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100110011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|Selector12~0_combout\,
-	combout => \UUT_accel|currentState.ST07~feeder_combout\);
-
--- Location: FF_X44_Y42_N13
-\UUT_accel|currentState.ST07\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|currentState.ST07~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|currentState.ST07~q\);
-
--- Location: LCCOMB_X45_Y42_N22
-\UUT_accel|Selector13~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|Selector13~0_combout\ = (\UUT_accel|currentState.ST07~q\) # ((\UUT_accel|currentState.WST07~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111101010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|currentState.ST07~q\,
-	datac => \UUT_accel|currentState.WST07~q\,
-	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
-	combout => \UUT_accel|Selector13~0_combout\);
-
--- Location: FF_X45_Y42_N23
-\UUT_accel|currentState.WST07\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~input_o\,
-	d => \UUT_accel|Selector13~0_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|currentState.WST07~q\);
-
--- Location: LCCOMB_X45_Y42_N2
-\UUT_accel|Selector14~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|Selector14~0_combout\ = (\UUT_accel|currentState.WST07~q\ & !\UUT_accel|iacc|currentState.stIDLE~q\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \UUT_accel|currentState.WST07~q\,
-	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
-	combout => \UUT_accel|Selector14~0_combout\);
-
--- Location: LCCOMB_X45_Y42_N10
-\UUT_accel|currentState.ST08~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|currentState.ST08~feeder_combout\ = \UUT_accel|Selector14~0_combout\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010101010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|Selector14~0_combout\,
-	combout => \UUT_accel|currentState.ST08~feeder_combout\);
-
--- Location: FF_X45_Y42_N11
-\UUT_accel|currentState.ST08\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|currentState.ST08~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|currentState.ST08~q\);
-
--- Location: LCCOMB_X45_Y42_N16
-\UUT_accel|Selector15~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|Selector15~0_combout\ = (\UUT_accel|currentState.ST08~q\) # ((\UUT_accel|currentState.WST08~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
+-- \UUT_accel|Selector3~0_combout\ = (\UUT_accel|currentState.ST02~q\) # ((\UUT_accel|currentState.WST02~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -6788,44 +3378,12 @@ GENERIC MAP (
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.WST08~q\,
+	dataa => \UUT_accel|currentState.WST02~q\,
 	datac => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datad => \UUT_accel|currentState.ST08~q\,
-	combout => \UUT_accel|Selector15~0_combout\);
-
--- Location: FF_X45_Y42_N27
-\UUT_accel|currentState.WST08\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \UUT_accel|Selector15~0_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|currentState.WST08~q\);
-
--- Location: LCCOMB_X44_Y42_N30
-\UUT_accel|Selector3~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|Selector3~0_combout\ = (\UUT_accel|currentState.ST02~q\) # ((\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST02~q\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111110011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datac => \UUT_accel|currentState.ST02~q\,
-	datad => \UUT_accel|currentState.WST02~q\,
+	datad => \UUT_accel|currentState.ST02~q\,
 	combout => \UUT_accel|Selector3~0_combout\);
 
--- Location: FF_X45_Y42_N25
+-- Location: FF_X46_Y50_N31
 \UUT_accel|currentState.WST02\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6841,39 +3399,71 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.WST02~q\);
 
--- Location: LCCOMB_X45_Y42_N26
-\UUT_accel|Selector4~0\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y50_N22
+\UUT_accel|Selector15~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|Selector4~0_combout\ = (\UUT_accel|currentState.ST03~q\ & (((\UUT_accel|currentState.WST08~q\) # (\UUT_accel|currentState.WST02~q\)))) # (!\UUT_accel|currentState.ST03~q\ & (!\UUT_accel|iacc|currentState.stIDLE~q\ & 
--- ((\UUT_accel|currentState.WST08~q\) # (\UUT_accel|currentState.WST02~q\))))
+-- \UUT_accel|Selector15~0_combout\ = (\UUT_accel|currentState.ST08~q\) # ((\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST08~q\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1011101110110000",
+	lut_mask => "1110111011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST03~q\,
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
+	dataa => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datab => \UUT_accel|currentState.ST08~q\,
+	datad => \UUT_accel|currentState.WST08~q\,
+	combout => \UUT_accel|Selector15~0_combout\);
+
+-- Location: FF_X46_Y50_N9
+\UUT_accel|currentState.WST08\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \UUT_accel|Selector15~0_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|currentState.WST08~q\);
+
+-- Location: LCCOMB_X46_Y50_N8
+\UUT_accel|Selector4~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|Selector4~0_combout\ = (\UUT_accel|currentState.WST02~q\ & ((\UUT_accel|currentState.ST03~q\) # ((!\UUT_accel|iacc|currentState.stIDLE~q\)))) # (!\UUT_accel|currentState.WST02~q\ & (\UUT_accel|currentState.WST08~q\ & 
+-- ((\UUT_accel|currentState.ST03~q\) # (!\UUT_accel|iacc|currentState.stIDLE~q\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100100011111010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|currentState.WST02~q\,
+	datab => \UUT_accel|currentState.ST03~q\,
 	datac => \UUT_accel|currentState.WST08~q\,
-	datad => \UUT_accel|currentState.WST02~q\,
+	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
 	combout => \UUT_accel|Selector4~0_combout\);
 
--- Location: LCCOMB_X44_Y42_N6
+-- Location: LCCOMB_X46_Y50_N24
 \UUT_accel|currentState.ST03~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|currentState.ST03~feeder_combout\ = \UUT_accel|Selector4~0_combout\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111100000000",
+	lut_mask => "1010101010101010",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datad => \UUT_accel|Selector4~0_combout\,
+	dataa => \UUT_accel|Selector4~0_combout\,
 	combout => \UUT_accel|currentState.ST03~feeder_combout\);
 
--- Location: FF_X44_Y42_N7
+-- Location: FF_X46_Y50_N25
 \UUT_accel|currentState.ST03\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6888,23 +3478,23 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.ST03~q\);
 
--- Location: LCCOMB_X45_Y42_N14
+-- Location: LCCOMB_X45_Y50_N28
 \UUT_accel|Selector5~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|Selector5~0_combout\ = (\UUT_accel|currentState.ST03~q\) # ((\UUT_accel|currentState.WST03~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111101010101010",
+	lut_mask => "1111110011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST03~q\,
+	datab => \UUT_accel|currentState.ST03~q\,
 	datac => \UUT_accel|currentState.WST03~q\,
 	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
 	combout => \UUT_accel|Selector5~0_combout\);
 
--- Location: FF_X45_Y42_N15
+-- Location: FF_X45_Y50_N29
 \UUT_accel|currentState.WST03\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6919,36 +3509,36 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.WST03~q\);
 
--- Location: LCCOMB_X45_Y42_N12
+-- Location: LCCOMB_X45_Y50_N2
 \UUT_accel|Selector6~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|Selector6~0_combout\ = (\UUT_accel|currentState.WST03~q\ & !\UUT_accel|iacc|currentState.stIDLE~q\)
+-- \UUT_accel|Selector6~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST03~q\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000011110000",
+	lut_mask => "0000111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|currentState.WST03~q\,
-	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datac => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datad => \UUT_accel|currentState.WST03~q\,
 	combout => \UUT_accel|Selector6~0_combout\);
 
--- Location: LCCOMB_X44_Y42_N22
+-- Location: LCCOMB_X46_Y50_N6
 \UUT_accel|currentState.ST04~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|currentState.ST04~feeder_combout\ = \UUT_accel|Selector6~0_combout\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011110000",
+	lut_mask => "1111111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|Selector6~0_combout\,
+	datad => \UUT_accel|Selector6~0_combout\,
 	combout => \UUT_accel|currentState.ST04~feeder_combout\);
 
--- Location: FF_X44_Y42_N23
+-- Location: FF_X46_Y50_N7
 \UUT_accel|currentState.ST04\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6963,23 +3553,23 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.ST04~q\);
 
--- Location: LCCOMB_X45_Y42_N4
+-- Location: LCCOMB_X45_Y50_N6
 \UUT_accel|Selector7~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|Selector7~0_combout\ = (\UUT_accel|currentState.ST04~q\) # ((\UUT_accel|currentState.WST04~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111110011001100",
+	lut_mask => "1111101010101010",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|currentState.ST04~q\,
+	dataa => \UUT_accel|currentState.ST04~q\,
 	datac => \UUT_accel|currentState.WST04~q\,
 	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
 	combout => \UUT_accel|Selector7~0_combout\);
 
--- Location: FF_X45_Y42_N5
+-- Location: FF_X45_Y50_N7
 \UUT_accel|currentState.WST04\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -6994,22 +3584,22 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.WST04~q\);
 
--- Location: LCCOMB_X45_Y42_N30
+-- Location: LCCOMB_X45_Y50_N0
 \UUT_accel|Selector8~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|Selector8~0_combout\ = (\UUT_accel|currentState.WST04~q\ & !\UUT_accel|iacc|currentState.stIDLE~q\)
+-- \UUT_accel|Selector8~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST04~q\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000011110000",
+	lut_mask => "0000111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|currentState.WST04~q\,
-	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datac => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datad => \UUT_accel|currentState.WST04~q\,
 	combout => \UUT_accel|Selector8~0_combout\);
 
--- Location: FF_X45_Y42_N9
+-- Location: FF_X45_Y50_N9
 \UUT_accel|currentState.ST05\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7025,85 +3615,209 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|currentState.ST05~q\);
 
--- Location: LCCOMB_X45_Y42_N6
+-- Location: LCCOMB_X45_Y50_N10
 \UUT_accel|WideOr0~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|WideOr0~0_combout\ = (!\UUT_accel|currentState.ST05~q\ & !\UUT_accel|currentState.ST08~q\)
+-- \UUT_accel|WideOr0~0_combout\ = (!\UUT_accel|currentState.ST08~q\ & !\UUT_accel|currentState.ST05~q\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000000110011",
+	lut_mask => "0001000100010001",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
+	dataa => \UUT_accel|currentState.ST08~q\,
 	datab => \UUT_accel|currentState.ST05~q\,
-	datad => \UUT_accel|currentState.ST08~q\,
 	combout => \UUT_accel|WideOr0~0_combout\);
 
--- Location: LCCOMB_X44_Y42_N18
+-- Location: LCCOMB_X45_Y50_N8
+\UUT_accel|Selector9~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|Selector9~0_combout\ = (\UUT_accel|currentState.ST05~q\) # ((\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST05~q\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datac => \UUT_accel|currentState.ST05~q\,
+	datad => \UUT_accel|currentState.WST05~q\,
+	combout => \UUT_accel|Selector9~0_combout\);
+
+-- Location: FF_X45_Y50_N11
+\UUT_accel|currentState.WST05\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \UUT_accel|Selector9~0_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|currentState.WST05~q\);
+
+-- Location: LCCOMB_X45_Y50_N18
+\UUT_accel|Selector10~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|Selector10~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST05~q\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011001100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datad => \UUT_accel|currentState.WST05~q\,
+	combout => \UUT_accel|Selector10~0_combout\);
+
+-- Location: FF_X46_Y50_N23
+\UUT_accel|currentState.ST06\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \UUT_accel|Selector10~0_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|currentState.ST06~q\);
+
+-- Location: LCCOMB_X45_Y50_N12
+\UUT_accel|Selector11~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|Selector11~0_combout\ = (\UUT_accel|currentState.ST06~q\) # ((\UUT_accel|currentState.WST06~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111110011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|currentState.ST06~q\,
+	datac => \UUT_accel|currentState.WST06~q\,
+	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
+	combout => \UUT_accel|Selector11~0_combout\);
+
+-- Location: FF_X45_Y50_N13
+\UUT_accel|currentState.WST06\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~input_o\,
+	d => \UUT_accel|Selector11~0_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|currentState.WST06~q\);
+
+-- Location: LCCOMB_X45_Y50_N16
+\UUT_accel|Selector12~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|Selector12~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST06~q\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datad => \UUT_accel|currentState.WST06~q\,
+	combout => \UUT_accel|Selector12~0_combout\);
+
+-- Location: LCCOMB_X46_Y50_N4
+\UUT_accel|currentState.ST07~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|currentState.ST07~feeder_combout\ = \UUT_accel|Selector12~0_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \UUT_accel|Selector12~0_combout\,
+	combout => \UUT_accel|currentState.ST07~feeder_combout\);
+
+-- Location: FF_X46_Y50_N5
+\UUT_accel|currentState.ST07\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|currentState.ST07~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|currentState.ST07~q\);
+
+-- Location: LCCOMB_X46_Y50_N14
 \UUT_accel|address[1]~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|address[1]~0_combout\ = (\UUT_accel|currentState.ST04~q\) # (\UUT_accel|currentState.ST03~q\)
+-- \UUT_accel|address[1]~0_combout\ = (\UUT_accel|currentState.ST03~q\) # (\UUT_accel|currentState.ST04~q\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111110000",
+	lut_mask => "1111111111001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|currentState.ST04~q\,
-	datad => \UUT_accel|currentState.ST03~q\,
+	datab => \UUT_accel|currentState.ST03~q\,
+	datad => \UUT_accel|currentState.ST04~q\,
 	combout => \UUT_accel|address[1]~0_combout\);
 
--- Location: LCCOMB_X44_Y42_N10
+-- Location: LCCOMB_X46_Y50_N10
 \UUT_accel|iacc|address_mux~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|address_mux~0_combout\ = (\UUT_accel|currentState.ST07~q\) # ((\UUT_accel|currentState.ST06~q\) # ((\UUT_accel|address[1]~0_combout\) # (!\UUT_accel|currentState.ST01~q\)))
+-- \UUT_accel|iacc|address_mux~0_combout\ = (\UUT_accel|currentState.ST06~q\) # ((\UUT_accel|currentState.ST07~q\) # ((\UUT_accel|address[1]~0_combout\) # (!\UUT_accel|currentState.ST01~q\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111101111",
+	lut_mask => "1111111011111111",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST07~q\,
-	datab => \UUT_accel|currentState.ST06~q\,
-	datac => \UUT_accel|currentState.ST01~q\,
-	datad => \UUT_accel|address[1]~0_combout\,
+	dataa => \UUT_accel|currentState.ST06~q\,
+	datab => \UUT_accel|currentState.ST07~q\,
+	datac => \UUT_accel|address[1]~0_combout\,
+	datad => \UUT_accel|currentState.ST01~q\,
 	combout => \UUT_accel|iacc|address_mux~0_combout\);
 
--- Location: LCCOMB_X45_Y42_N0
-\UUT_accel|iacc|Selector0~0\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y50_N28
+\UUT_accel|iacc|address_reg[7]~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|Selector0~0_combout\ = (!\UUT_accel|currentState.ST02~q\ & (!\UUT_accel|iacc|currentState.stIDLE~q\ & (\UUT_accel|WideOr0~0_combout\ & !\UUT_accel|iacc|address_mux~0_combout\)))
+-- \UUT_accel|iacc|address_reg[7]~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & (((\UUT_accel|currentState.ST02~q\) # (\UUT_accel|iacc|address_mux~0_combout\)) # (!\UUT_accel|WideOr0~0_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000000010000",
+	lut_mask => "0000111100001101",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST02~q\,
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datac => \UUT_accel|WideOr0~0_combout\,
+	dataa => \UUT_accel|WideOr0~0_combout\,
+	datab => \UUT_accel|currentState.ST02~q\,
+	datac => \UUT_accel|iacc|currentState.stIDLE~q\,
 	datad => \UUT_accel|iacc|address_mux~0_combout\,
-	combout => \UUT_accel|iacc|Selector0~0_combout\);
+	combout => \UUT_accel|iacc|address_reg[7]~0_combout\);
 
--- Location: LCCOMB_X49_Y42_N10
-\UUT_accel|iacc|currentState.st24~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st24~feeder_combout\ = \UUT_accel|iacc|currentState.st23~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st23~q\,
-	combout => \UUT_accel|iacc|currentState.st24~feeder_combout\);
-
--- Location: LCCOMB_X47_Y42_N0
+-- Location: LCCOMB_X46_Y42_N12
 \UUT_accel|iacc|cpt1Mhz_reg[0]~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[0]~8_combout\ = \UUT_accel|iacc|cpt1Mhz_reg\(0) $ (VCC)
@@ -7111,16 +3825,16 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101010110101010",
+	lut_mask => "0011001111001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(0),
+	datab => \UUT_accel|iacc|cpt1Mhz_reg\(0),
 	datad => VCC,
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[0]~8_combout\,
 	cout => \UUT_accel|iacc|cpt1Mhz_reg[0]~9\);
 
--- Location: FF_X47_Y42_N1
+-- Location: FF_X46_Y42_N13
 \UUT_accel|iacc|cpt1Mhz_reg[0]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7136,7 +3850,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(0));
 
--- Location: LCCOMB_X47_Y42_N2
+-- Location: LCCOMB_X46_Y42_N14
 \UUT_accel|iacc|cpt1Mhz_reg[1]~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[1]~10_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(1) & (!\UUT_accel|iacc|cpt1Mhz_reg[0]~9\)) # (!\UUT_accel|iacc|cpt1Mhz_reg\(1) & ((\UUT_accel|iacc|cpt1Mhz_reg[0]~9\) # (GND)))
@@ -7144,17 +3858,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011110000111111",
+	lut_mask => "0101101001011111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|iacc|cpt1Mhz_reg\(1),
+	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(1),
 	datad => VCC,
 	cin => \UUT_accel|iacc|cpt1Mhz_reg[0]~9\,
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[1]~10_combout\,
 	cout => \UUT_accel|iacc|cpt1Mhz_reg[1]~11\);
 
--- Location: FF_X47_Y42_N3
+-- Location: FF_X46_Y42_N15
 \UUT_accel|iacc|cpt1Mhz_reg[1]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7170,7 +3884,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(1));
 
--- Location: LCCOMB_X47_Y42_N4
+-- Location: LCCOMB_X46_Y42_N16
 \UUT_accel|iacc|cpt1Mhz_reg[2]~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[2]~12_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(2) & (\UUT_accel|iacc|cpt1Mhz_reg[1]~11\ $ (GND))) # (!\UUT_accel|iacc|cpt1Mhz_reg\(2) & (!\UUT_accel|iacc|cpt1Mhz_reg[1]~11\ & VCC))
@@ -7188,7 +3902,7 @@ PORT MAP (
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[2]~12_combout\,
 	cout => \UUT_accel|iacc|cpt1Mhz_reg[2]~13\);
 
--- Location: FF_X47_Y42_N5
+-- Location: FF_X46_Y42_N17
 \UUT_accel|iacc|cpt1Mhz_reg[2]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7204,7 +3918,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(2));
 
--- Location: LCCOMB_X47_Y42_N6
+-- Location: LCCOMB_X46_Y42_N18
 \UUT_accel|iacc|cpt1Mhz_reg[3]~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[3]~14_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(3) & (!\UUT_accel|iacc|cpt1Mhz_reg[2]~13\)) # (!\UUT_accel|iacc|cpt1Mhz_reg\(3) & ((\UUT_accel|iacc|cpt1Mhz_reg[2]~13\) # (GND)))
@@ -7212,17 +3926,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011110000111111",
+	lut_mask => "0101101001011111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|iacc|cpt1Mhz_reg\(3),
+	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(3),
 	datad => VCC,
 	cin => \UUT_accel|iacc|cpt1Mhz_reg[2]~13\,
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[3]~14_combout\,
 	cout => \UUT_accel|iacc|cpt1Mhz_reg[3]~15\);
 
--- Location: FF_X47_Y42_N7
+-- Location: FF_X46_Y42_N19
 \UUT_accel|iacc|cpt1Mhz_reg[3]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7238,7 +3952,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(3));
 
--- Location: LCCOMB_X47_Y42_N8
+-- Location: LCCOMB_X46_Y42_N20
 \UUT_accel|iacc|cpt1Mhz_reg[4]~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[4]~16_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(4) & (\UUT_accel|iacc|cpt1Mhz_reg[3]~15\ $ (GND))) # (!\UUT_accel|iacc|cpt1Mhz_reg\(4) & (!\UUT_accel|iacc|cpt1Mhz_reg[3]~15\ & VCC))
@@ -7256,7 +3970,7 @@ PORT MAP (
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[4]~16_combout\,
 	cout => \UUT_accel|iacc|cpt1Mhz_reg[4]~17\);
 
--- Location: FF_X47_Y42_N9
+-- Location: FF_X46_Y42_N21
 \UUT_accel|iacc|cpt1Mhz_reg[4]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7272,7 +3986,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(4));
 
--- Location: LCCOMB_X47_Y42_N10
+-- Location: LCCOMB_X46_Y42_N22
 \UUT_accel|iacc|cpt1Mhz_reg[5]~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[5]~18_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(5) & (!\UUT_accel|iacc|cpt1Mhz_reg[4]~17\)) # (!\UUT_accel|iacc|cpt1Mhz_reg\(5) & ((\UUT_accel|iacc|cpt1Mhz_reg[4]~17\) # (GND)))
@@ -7290,7 +4004,7 @@ PORT MAP (
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[5]~18_combout\,
 	cout => \UUT_accel|iacc|cpt1Mhz_reg[5]~19\);
 
--- Location: FF_X47_Y42_N11
+-- Location: FF_X46_Y42_N23
 \UUT_accel|iacc|cpt1Mhz_reg[5]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7306,7 +4020,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(5));
 
--- Location: LCCOMB_X47_Y42_N12
+-- Location: LCCOMB_X46_Y42_N24
 \UUT_accel|iacc|cpt1Mhz_reg[6]~20\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[6]~20_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(6) & (\UUT_accel|iacc|cpt1Mhz_reg[5]~19\ $ (GND))) # (!\UUT_accel|iacc|cpt1Mhz_reg\(6) & (!\UUT_accel|iacc|cpt1Mhz_reg[5]~19\ & VCC))
@@ -7314,17 +4028,17 @@ PORT MAP (
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010010100001010",
+	lut_mask => "1100001100001100",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(6),
+	datab => \UUT_accel|iacc|cpt1Mhz_reg\(6),
 	datad => VCC,
 	cin => \UUT_accel|iacc|cpt1Mhz_reg[5]~19\,
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[6]~20_combout\,
 	cout => \UUT_accel|iacc|cpt1Mhz_reg[6]~21\);
 
--- Location: FF_X47_Y42_N13
+-- Location: FF_X46_Y42_N25
 \UUT_accel|iacc|cpt1Mhz_reg[6]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7340,22 +4054,22 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(6));
 
--- Location: LCCOMB_X47_Y42_N14
+-- Location: LCCOMB_X46_Y42_N26
 \UUT_accel|iacc|cpt1Mhz_reg[7]~22\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|cpt1Mhz_reg[7]~22_combout\ = \UUT_accel|iacc|cpt1Mhz_reg\(7) $ (\UUT_accel|iacc|cpt1Mhz_reg[6]~21\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011110000111100",
+	lut_mask => "0101101001011010",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|iacc|cpt1Mhz_reg\(7),
+	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(7),
 	cin => \UUT_accel|iacc|cpt1Mhz_reg[6]~21\,
 	combout => \UUT_accel|iacc|cpt1Mhz_reg[7]~22_combout\);
 
--- Location: FF_X47_Y42_N15
+-- Location: FF_X46_Y42_N27
 \UUT_accel|iacc|cpt1Mhz_reg[7]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7371,10 +4085,10 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|cpt1Mhz_reg\(7));
 
--- Location: LCCOMB_X47_Y42_N30
+-- Location: LCCOMB_X46_Y42_N30
 \UUT_accel|iacc|LessThan0~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|LessThan0~1_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(4) & \UUT_accel|iacc|cpt1Mhz_reg\(5))
+-- \UUT_accel|iacc|LessThan0~1_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(5) & \UUT_accel|iacc|cpt1Mhz_reg\(4))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -7382,31 +4096,31 @@ GENERIC MAP (
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|iacc|cpt1Mhz_reg\(4),
-	datad => \UUT_accel|iacc|cpt1Mhz_reg\(5),
+	datac => \UUT_accel|iacc|cpt1Mhz_reg\(5),
+	datad => \UUT_accel|iacc|cpt1Mhz_reg\(4),
 	combout => \UUT_accel|iacc|LessThan0~1_combout\);
 
--- Location: LCCOMB_X47_Y42_N24
+-- Location: LCCOMB_X46_Y42_N28
 \UUT_accel|iacc|LessThan0~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|LessThan0~0_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(3)) # ((\UUT_accel|iacc|cpt1Mhz_reg\(2)) # ((\UUT_accel|iacc|cpt1Mhz_reg\(1) & \UUT_accel|iacc|cpt1Mhz_reg\(0))))
+-- \UUT_accel|iacc|LessThan0~0_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(3)) # ((\UUT_accel|iacc|cpt1Mhz_reg\(2)) # ((\UUT_accel|iacc|cpt1Mhz_reg\(0) & \UUT_accel|iacc|cpt1Mhz_reg\(1))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111011111010",
+	lut_mask => "1111111111101100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(3),
-	datab => \UUT_accel|iacc|cpt1Mhz_reg\(1),
-	datac => \UUT_accel|iacc|cpt1Mhz_reg\(2),
-	datad => \UUT_accel|iacc|cpt1Mhz_reg\(0),
+	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(0),
+	datab => \UUT_accel|iacc|cpt1Mhz_reg\(3),
+	datac => \UUT_accel|iacc|cpt1Mhz_reg\(1),
+	datad => \UUT_accel|iacc|cpt1Mhz_reg\(2),
 	combout => \UUT_accel|iacc|LessThan0~0_combout\);
 
--- Location: LCCOMB_X47_Y42_N16
+-- Location: LCCOMB_X46_Y42_N4
 \UUT_accel|iacc|LessThan0~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|LessThan0~2_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(6)) # ((\UUT_accel|iacc|cpt1Mhz_reg\(7)) # ((\UUT_accel|iacc|LessThan0~1_combout\ & \UUT_accel|iacc|LessThan0~0_combout\)))
+-- \UUT_accel|iacc|LessThan0~2_combout\ = (\UUT_accel|iacc|cpt1Mhz_reg\(7)) # ((\UUT_accel|iacc|cpt1Mhz_reg\(6)) # ((\UUT_accel|iacc|LessThan0~1_combout\ & \UUT_accel|iacc|LessThan0~0_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -7414,411 +4128,30 @@ GENERIC MAP (
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(6),
-	datab => \UUT_accel|iacc|cpt1Mhz_reg\(7),
+	dataa => \UUT_accel|iacc|cpt1Mhz_reg\(7),
+	datab => \UUT_accel|iacc|cpt1Mhz_reg\(6),
 	datac => \UUT_accel|iacc|LessThan0~1_combout\,
 	datad => \UUT_accel|iacc|LessThan0~0_combout\,
 	combout => \UUT_accel|iacc|LessThan0~2_combout\);
 
--- Location: FF_X49_Y42_N11
-\UUT_accel|iacc|currentState.st24\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st24~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st24~q\);
-
--- Location: LCCOMB_X49_Y42_N8
-\UUT_accel|iacc|currentState.st25~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st25~feeder_combout\ = \UUT_accel|iacc|currentState.st24~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st24~q\,
-	combout => \UUT_accel|iacc|currentState.st25~feeder_combout\);
-
--- Location: FF_X49_Y42_N9
-\UUT_accel|iacc|currentState.st25\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st25~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st25~q\);
-
--- Location: LCCOMB_X46_Y42_N14
-\UUT_accel|iacc|currentState.st26~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st26~feeder_combout\ = \UUT_accel|iacc|currentState.st25~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \UUT_accel|iacc|currentState.st25~q\,
-	combout => \UUT_accel|iacc|currentState.st26~feeder_combout\);
-
--- Location: FF_X46_Y42_N15
-\UUT_accel|iacc|currentState.st26\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st26~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st26~q\);
-
--- Location: LCCOMB_X47_Y42_N28
-\UUT_accel|iacc|currentState.st27~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st27~feeder_combout\ = \UUT_accel|iacc|currentState.st26~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st26~q\,
-	combout => \UUT_accel|iacc|currentState.st27~feeder_combout\);
-
--- Location: FF_X47_Y42_N29
-\UUT_accel|iacc|currentState.st27\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st27~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st27~q\);
-
--- Location: FF_X46_Y39_N9
-\UUT_accel|iacc|currentState.st28\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \UUT_accel|iacc|currentState.st27~q\,
-	clrn => \ALT_INV_reset~input_o\,
-	sload => VCC,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st28~q\);
-
--- Location: LCCOMB_X46_Y42_N10
-\UUT_accel|iacc|currentState.st29~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st29~feeder_combout\ = \UUT_accel|iacc|currentState.st28~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st28~q\,
-	combout => \UUT_accel|iacc|currentState.st29~feeder_combout\);
-
--- Location: FF_X46_Y42_N11
-\UUT_accel|iacc|currentState.st29\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st29~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st29~q\);
-
--- Location: LCCOMB_X49_Y42_N16
-\UUT_accel|iacc|currentState.st30~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st30~feeder_combout\ = \UUT_accel|iacc|currentState.st29~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st29~q\,
-	combout => \UUT_accel|iacc|currentState.st30~feeder_combout\);
-
--- Location: FF_X49_Y42_N17
-\UUT_accel|iacc|currentState.st30\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st30~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st30~q\);
-
--- Location: LCCOMB_X47_Y39_N20
-\UUT_accel|iacc|currentState.st31~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st31~feeder_combout\ = \UUT_accel|iacc|currentState.st30~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st30~q\,
-	combout => \UUT_accel|iacc|currentState.st31~feeder_combout\);
-
--- Location: FF_X47_Y39_N21
-\UUT_accel|iacc|currentState.st31\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st31~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st31~q\);
-
--- Location: LCCOMB_X47_Y42_N26
-\UUT_accel|iacc|currentState.st32~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st32~feeder_combout\ = \UUT_accel|iacc|currentState.st31~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st31~q\,
-	combout => \UUT_accel|iacc|currentState.st32~feeder_combout\);
-
--- Location: FF_X47_Y42_N27
-\UUT_accel|iacc|currentState.st32\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st32~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st32~q\);
-
--- Location: LCCOMB_X47_Y39_N8
-\UUT_accel|iacc|currentState.st33~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st33~feeder_combout\ = \UUT_accel|iacc|currentState.st32~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st32~q\,
-	combout => \UUT_accel|iacc|currentState.st33~feeder_combout\);
-
--- Location: FF_X47_Y39_N9
-\UUT_accel|iacc|currentState.st33\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st33~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st33~q\);
-
--- Location: LCCOMB_X46_Y42_N12
-\UUT_accel|iacc|currentState.st34~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st34~feeder_combout\ = \UUT_accel|iacc|currentState.st33~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \UUT_accel|iacc|currentState.st33~q\,
-	combout => \UUT_accel|iacc|currentState.st34~feeder_combout\);
-
--- Location: FF_X46_Y42_N13
-\UUT_accel|iacc|currentState.st34\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st34~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st34~q\);
-
--- Location: LCCOMB_X46_Y42_N22
-\UUT_accel|iacc|currentState.st35~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st35~feeder_combout\ = \UUT_accel|iacc|currentState.st34~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st34~q\,
-	combout => \UUT_accel|iacc|currentState.st35~feeder_combout\);
-
--- Location: FF_X46_Y42_N23
-\UUT_accel|iacc|currentState.st35\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st35~feeder_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|LessThan0~2_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.st35~q\);
-
--- Location: LCCOMB_X45_Y42_N20
-\UUT_accel|iacc|Selector0~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|Selector0~1_combout\ = (!\UUT_accel|iacc|Selector0~0_combout\ & ((!\UUT_accel|iacc|LessThan0~2_combout\) # (!\UUT_accel|iacc|currentState.st35~q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000001100110011",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|iacc|Selector0~0_combout\,
-	datac => \UUT_accel|iacc|currentState.st35~q\,
-	datad => \UUT_accel|iacc|LessThan0~2_combout\,
-	combout => \UUT_accel|iacc|Selector0~1_combout\);
-
--- Location: FF_X45_Y42_N21
-\UUT_accel|iacc|currentState.stIDLE\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|Selector0~1_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|currentState.stIDLE~q\);
-
--- Location: LCCOMB_X44_Y42_N2
-\UUT_accel|iacc|address_reg[7]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|address_reg[7]~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & (((\UUT_accel|currentState.ST02~q\) # (\UUT_accel|iacc|address_mux~0_combout\)) # (!\UUT_accel|WideOr0~0_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001100110001",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|WideOr0~0_combout\,
-	datab => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datac => \UUT_accel|currentState.ST02~q\,
-	datad => \UUT_accel|iacc|address_mux~0_combout\,
-	combout => \UUT_accel|iacc|address_reg[7]~0_combout\);
-
--- Location: LCCOMB_X44_Y42_N8
+-- Location: LCCOMB_X46_Y50_N16
 \UUT_accel|iacc|Selector1~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|Selector1~0_combout\ = (\UUT_accel|iacc|address_reg[7]~0_combout\) # ((\UUT_accel|iacc|currentState.stIDLE~q\ & (!\UUT_accel|iacc|LessThan0~2_combout\ & \UUT_accel|iacc|currentState.st00~q\)))
+-- \UUT_accel|iacc|Selector1~0_combout\ = (\UUT_accel|iacc|address_reg[7]~0_combout\) # ((\UUT_accel|iacc|currentState.stIDLE~q\ & (\UUT_accel|iacc|currentState.st00~q\ & !\UUT_accel|iacc|LessThan0~2_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111100100000",
+	lut_mask => "1100110011101100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	dataa => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datab => \UUT_accel|iacc|LessThan0~2_combout\,
+	datab => \UUT_accel|iacc|address_reg[7]~0_combout\,
 	datac => \UUT_accel|iacc|currentState.st00~q\,
-	datad => \UUT_accel|iacc|address_reg[7]~0_combout\,
+	datad => \UUT_accel|iacc|LessThan0~2_combout\,
 	combout => \UUT_accel|iacc|Selector1~0_combout\);
 
--- Location: FF_X44_Y42_N9
+-- Location: FF_X46_Y50_N17
 \UUT_accel|iacc|currentState.st00\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7833,7 +4166,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st00~q\);
 
--- Location: LCCOMB_X49_Y42_N24
+-- Location: LCCOMB_X46_Y46_N20
 \UUT_accel|iacc|currentState.st01~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st01~feeder_combout\ = \UUT_accel|iacc|currentState.st00~q\
@@ -7847,7 +4180,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st00~q\,
 	combout => \UUT_accel|iacc|currentState.st01~feeder_combout\);
 
--- Location: FF_X49_Y42_N25
+-- Location: FF_X46_Y46_N21
 \UUT_accel|iacc|currentState.st01\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7863,7 +4196,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st01~q\);
 
--- Location: LCCOMB_X49_Y42_N18
+-- Location: LCCOMB_X47_Y42_N14
 \UUT_accel|iacc|currentState.st02~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st02~feeder_combout\ = \UUT_accel|iacc|currentState.st01~q\
@@ -7877,7 +4210,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st01~q\,
 	combout => \UUT_accel|iacc|currentState.st02~feeder_combout\);
 
--- Location: FF_X49_Y42_N19
+-- Location: FF_X47_Y42_N15
 \UUT_accel|iacc|currentState.st02\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7893,7 +4226,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st02~q\);
 
--- Location: LCCOMB_X47_Y42_N22
+-- Location: LCCOMB_X45_Y42_N6
 \UUT_accel|iacc|currentState.st03~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st03~feeder_combout\ = \UUT_accel|iacc|currentState.st02~q\
@@ -7907,7 +4240,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st02~q\,
 	combout => \UUT_accel|iacc|currentState.st03~feeder_combout\);
 
--- Location: FF_X47_Y42_N23
+-- Location: FF_X45_Y42_N7
 \UUT_accel|iacc|currentState.st03\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7923,21 +4256,21 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st03~q\);
 
--- Location: LCCOMB_X47_Y42_N20
+-- Location: LCCOMB_X45_Y42_N4
 \UUT_accel|iacc|currentState.st04~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st04~feeder_combout\ = \UUT_accel|iacc|currentState.st03~q\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011110000",
+	lut_mask => "1111111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|iacc|currentState.st03~q\,
+	datad => \UUT_accel|iacc|currentState.st03~q\,
 	combout => \UUT_accel|iacc|currentState.st04~feeder_combout\);
 
--- Location: FF_X47_Y42_N21
+-- Location: FF_X45_Y42_N5
 \UUT_accel|iacc|currentState.st04\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7953,7 +4286,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st04~q\);
 
--- Location: FF_X46_Y42_N25
+-- Location: FF_X45_Y42_N13
 \UUT_accel|iacc|currentState.st05\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -7970,7 +4303,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st05~q\);
 
--- Location: LCCOMB_X46_Y42_N16
+-- Location: LCCOMB_X46_Y42_N2
 \UUT_accel|iacc|currentState.st06~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st06~feeder_combout\ = \UUT_accel|iacc|currentState.st05~q\
@@ -7984,7 +4317,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st05~q\,
 	combout => \UUT_accel|iacc|currentState.st06~feeder_combout\);
 
--- Location: FF_X46_Y42_N17
+-- Location: FF_X46_Y42_N3
 \UUT_accel|iacc|currentState.st06\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8000,7 +4333,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st06~q\);
 
--- Location: LCCOMB_X46_Y42_N26
+-- Location: LCCOMB_X45_Y42_N22
 \UUT_accel|iacc|currentState.st07~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st07~feeder_combout\ = \UUT_accel|iacc|currentState.st06~q\
@@ -8014,7 +4347,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st06~q\,
 	combout => \UUT_accel|iacc|currentState.st07~feeder_combout\);
 
--- Location: FF_X46_Y42_N27
+-- Location: FF_X45_Y42_N23
 \UUT_accel|iacc|currentState.st07\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8030,7 +4363,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st07~q\);
 
--- Location: FF_X46_Y42_N3
+-- Location: FF_X45_Y42_N17
 \UUT_accel|iacc|currentState.st08\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8047,7 +4380,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st08~q\);
 
--- Location: LCCOMB_X46_Y42_N4
+-- Location: LCCOMB_X45_Y42_N10
 \UUT_accel|iacc|currentState.st09~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st09~feeder_combout\ = \UUT_accel|iacc|currentState.st08~q\
@@ -8061,7 +4394,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st08~q\,
 	combout => \UUT_accel|iacc|currentState.st09~feeder_combout\);
 
--- Location: FF_X46_Y42_N5
+-- Location: FF_X45_Y42_N11
 \UUT_accel|iacc|currentState.st09\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8077,7 +4410,21 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st09~q\);
 
--- Location: FF_X46_Y42_N7
+-- Location: LCCOMB_X45_Y42_N20
+\UUT_accel|iacc|currentState.st10~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st10~feeder_combout\ = \UUT_accel|iacc|currentState.st09~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st09~q\,
+	combout => \UUT_accel|iacc|currentState.st10~feeder_combout\);
+
+-- Location: FF_X45_Y42_N21
 \UUT_accel|iacc|currentState.st10\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8086,15 +4433,14 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \UUT_accel|iacc|currentState.st09~q\,
+	d => \UUT_accel|iacc|currentState.st10~feeder_combout\,
 	clrn => \ALT_INV_reset~input_o\,
-	sload => VCC,
 	ena => \UUT_accel|iacc|LessThan0~2_combout\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st10~q\);
 
--- Location: LCCOMB_X49_Y42_N6
+-- Location: LCCOMB_X47_Y42_N2
 \UUT_accel|iacc|currentState.st11~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st11~feeder_combout\ = \UUT_accel|iacc|currentState.st10~q\
@@ -8108,7 +4454,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st10~q\,
 	combout => \UUT_accel|iacc|currentState.st11~feeder_combout\);
 
--- Location: FF_X49_Y42_N7
+-- Location: FF_X47_Y42_N3
 \UUT_accel|iacc|currentState.st11\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8124,7 +4470,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st11~q\);
 
--- Location: LCCOMB_X49_Y42_N12
+-- Location: LCCOMB_X47_Y42_N8
 \UUT_accel|iacc|currentState.st12~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st12~feeder_combout\ = \UUT_accel|iacc|currentState.st11~q\
@@ -8138,7 +4484,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st11~q\,
 	combout => \UUT_accel|iacc|currentState.st12~feeder_combout\);
 
--- Location: FF_X49_Y42_N13
+-- Location: FF_X47_Y42_N9
 \UUT_accel|iacc|currentState.st12\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8154,7 +4500,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st12~q\);
 
--- Location: LCCOMB_X46_Y42_N8
+-- Location: LCCOMB_X45_Y42_N8
 \UUT_accel|iacc|currentState.st13~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st13~feeder_combout\ = \UUT_accel|iacc|currentState.st12~q\
@@ -8168,7 +4514,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st12~q\,
 	combout => \UUT_accel|iacc|currentState.st13~feeder_combout\);
 
--- Location: FF_X46_Y42_N9
+-- Location: FF_X45_Y42_N9
 \UUT_accel|iacc|currentState.st13\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8184,7 +4530,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st13~q\);
 
--- Location: FF_X46_Y42_N19
+-- Location: FF_X47_Y42_N7
 \UUT_accel|iacc|currentState.st14\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8201,7 +4547,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st14~q\);
 
--- Location: LCCOMB_X46_Y42_N28
+-- Location: LCCOMB_X47_Y42_N22
 \UUT_accel|iacc|currentState.st15~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st15~feeder_combout\ = \UUT_accel|iacc|currentState.st14~q\
@@ -8215,7 +4561,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st14~q\,
 	combout => \UUT_accel|iacc|currentState.st15~feeder_combout\);
 
--- Location: FF_X46_Y42_N29
+-- Location: FF_X47_Y42_N23
 \UUT_accel|iacc|currentState.st15\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8231,21 +4577,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st15~q\);
 
--- Location: LCCOMB_X46_Y42_N0
-\UUT_accel|iacc|currentState.st16~feeder\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|currentState.st16~feeder_combout\ = \UUT_accel|iacc|currentState.st15~q\
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st15~q\,
-	combout => \UUT_accel|iacc|currentState.st16~feeder_combout\);
-
--- Location: FF_X46_Y42_N1
+-- Location: FF_X47_Y42_N13
 \UUT_accel|iacc|currentState.st16\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8254,14 +4586,15 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|currentState.st16~feeder_combout\,
+	asdata => \UUT_accel|iacc|currentState.st15~q\,
 	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
 	ena => \UUT_accel|iacc|LessThan0~2_combout\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st16~q\);
 
--- Location: LCCOMB_X49_Y42_N14
+-- Location: LCCOMB_X47_Y42_N26
 \UUT_accel|iacc|currentState.st17~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st17~feeder_combout\ = \UUT_accel|iacc|currentState.st16~q\
@@ -8275,7 +4608,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st16~q\,
 	combout => \UUT_accel|iacc|currentState.st17~feeder_combout\);
 
--- Location: FF_X49_Y42_N15
+-- Location: FF_X47_Y42_N27
 \UUT_accel|iacc|currentState.st17\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8291,7 +4624,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st17~q\);
 
--- Location: FF_X49_Y42_N5
+-- Location: FF_X47_Y42_N25
 \UUT_accel|iacc|currentState.st18\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8308,21 +4641,21 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st18~q\);
 
--- Location: LCCOMB_X46_Y42_N30
+-- Location: LCCOMB_X47_Y42_N28
 \UUT_accel|iacc|currentState.st19~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st19~feeder_combout\ = \UUT_accel|iacc|currentState.st18~q\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011110000",
+	lut_mask => "1111111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|iacc|currentState.st18~q\,
+	datad => \UUT_accel|iacc|currentState.st18~q\,
 	combout => \UUT_accel|iacc|currentState.st19~feeder_combout\);
 
--- Location: FF_X46_Y42_N31
+-- Location: FF_X47_Y42_N29
 \UUT_accel|iacc|currentState.st19\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8338,7 +4671,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st19~q\);
 
--- Location: LCCOMB_X49_Y42_N26
+-- Location: LCCOMB_X46_Y42_N0
 \UUT_accel|iacc|currentState.st20~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st20~feeder_combout\ = \UUT_accel|iacc|currentState.st19~q\
@@ -8352,7 +4685,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st19~q\,
 	combout => \UUT_accel|iacc|currentState.st20~feeder_combout\);
 
--- Location: FF_X49_Y42_N27
+-- Location: FF_X46_Y42_N1
 \UUT_accel|iacc|currentState.st20\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8368,7 +4701,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st20~q\);
 
--- Location: LCCOMB_X47_Y39_N6
+-- Location: LCCOMB_X45_Y42_N26
 \UUT_accel|iacc|currentState.st21~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st21~feeder_combout\ = \UUT_accel|iacc|currentState.st20~q\
@@ -8382,7 +4715,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|currentState.st20~q\,
 	combout => \UUT_accel|iacc|currentState.st21~feeder_combout\);
 
--- Location: FF_X47_Y39_N7
+-- Location: FF_X45_Y42_N27
 \UUT_accel|iacc|currentState.st21\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8398,21 +4731,21 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st21~q\);
 
--- Location: LCCOMB_X49_Y42_N20
+-- Location: LCCOMB_X45_Y42_N0
 \UUT_accel|iacc|currentState.st22~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st22~feeder_combout\ = \UUT_accel|iacc|currentState.st21~q\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111100000000",
+	lut_mask => "1111000011110000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st21~q\,
+	datac => \UUT_accel|iacc|currentState.st21~q\,
 	combout => \UUT_accel|iacc|currentState.st22~feeder_combout\);
 
--- Location: FF_X49_Y42_N21
+-- Location: FF_X45_Y42_N1
 \UUT_accel|iacc|currentState.st22\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8428,21 +4761,21 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st22~q\);
 
--- Location: LCCOMB_X47_Y42_N18
+-- Location: LCCOMB_X46_Y42_N6
 \UUT_accel|iacc|currentState.st23~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|currentState.st23~feeder_combout\ = \UUT_accel|iacc|currentState.st22~q\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111100000000",
+	lut_mask => "1111000011110000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datad => \UUT_accel|iacc|currentState.st22~q\,
+	datac => \UUT_accel|iacc|currentState.st22~q\,
 	combout => \UUT_accel|iacc|currentState.st23~feeder_combout\);
 
--- Location: FF_X47_Y42_N19
+-- Location: FF_X46_Y42_N7
 \UUT_accel|iacc|currentState.st23\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8458,10 +4791,510 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|currentState.st23~q\);
 
--- Location: LCCOMB_X44_Y37_N8
-\UUT_accel|iacc|result_mux[5]~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y42_N10
+\UUT_accel|iacc|currentState.st24~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|result_mux[5]~4_combout\ = (\UUT_accel|iacc|currentState.st23~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st23~q\ & ((\UUT_accel|iacc|result_reg[5]~reg0_q\)))
+-- \UUT_accel|iacc|currentState.st24~feeder_combout\ = \UUT_accel|iacc|currentState.st23~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st23~q\,
+	combout => \UUT_accel|iacc|currentState.st24~feeder_combout\);
+
+-- Location: FF_X46_Y42_N11
+\UUT_accel|iacc|currentState.st24\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st24~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st24~q\);
+
+-- Location: LCCOMB_X47_Y42_N10
+\UUT_accel|iacc|currentState.st25~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st25~feeder_combout\ = \UUT_accel|iacc|currentState.st24~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st24~q\,
+	combout => \UUT_accel|iacc|currentState.st25~feeder_combout\);
+
+-- Location: FF_X47_Y42_N11
+\UUT_accel|iacc|currentState.st25\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st25~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st25~q\);
+
+-- Location: LCCOMB_X47_Y42_N4
+\UUT_accel|iacc|currentState.st26~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st26~feeder_combout\ = \UUT_accel|iacc|currentState.st25~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st25~q\,
+	combout => \UUT_accel|iacc|currentState.st26~feeder_combout\);
+
+-- Location: FF_X47_Y42_N5
+\UUT_accel|iacc|currentState.st26\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st26~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st26~q\);
+
+-- Location: LCCOMB_X47_Y42_N30
+\UUT_accel|iacc|currentState.st27~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st27~feeder_combout\ = \UUT_accel|iacc|currentState.st26~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \UUT_accel|iacc|currentState.st26~q\,
+	combout => \UUT_accel|iacc|currentState.st27~feeder_combout\);
+
+-- Location: FF_X47_Y42_N31
+\UUT_accel|iacc|currentState.st27\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st27~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st27~q\);
+
+-- Location: FF_X47_Y42_N19
+\UUT_accel|iacc|currentState.st28\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \UUT_accel|iacc|currentState.st27~q\,
+	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st28~q\);
+
+-- Location: LCCOMB_X47_Y42_N16
+\UUT_accel|iacc|currentState.st29~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st29~feeder_combout\ = \UUT_accel|iacc|currentState.st28~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st28~q\,
+	combout => \UUT_accel|iacc|currentState.st29~feeder_combout\);
+
+-- Location: FF_X47_Y42_N17
+\UUT_accel|iacc|currentState.st29\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st29~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st29~q\);
+
+-- Location: LCCOMB_X47_Y42_N20
+\UUT_accel|iacc|currentState.st30~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st30~feeder_combout\ = \UUT_accel|iacc|currentState.st29~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st29~q\,
+	combout => \UUT_accel|iacc|currentState.st30~feeder_combout\);
+
+-- Location: FF_X47_Y42_N21
+\UUT_accel|iacc|currentState.st30\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st30~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st30~q\);
+
+-- Location: FF_X47_Y39_N25
+\UUT_accel|iacc|currentState.st31\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \UUT_accel|iacc|currentState.st30~q\,
+	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st31~q\);
+
+-- Location: LCCOMB_X45_Y42_N18
+\UUT_accel|iacc|currentState.st32~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st32~feeder_combout\ = \UUT_accel|iacc|currentState.st31~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st31~q\,
+	combout => \UUT_accel|iacc|currentState.st32~feeder_combout\);
+
+-- Location: FF_X45_Y42_N19
+\UUT_accel|iacc|currentState.st32\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st32~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st32~q\);
+
+-- Location: LCCOMB_X45_Y42_N14
+\UUT_accel|iacc|currentState.st33~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st33~feeder_combout\ = \UUT_accel|iacc|currentState.st32~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st32~q\,
+	combout => \UUT_accel|iacc|currentState.st33~feeder_combout\);
+
+-- Location: FF_X45_Y42_N15
+\UUT_accel|iacc|currentState.st33\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st33~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st33~q\);
+
+-- Location: LCCOMB_X45_Y42_N28
+\UUT_accel|iacc|currentState.st34~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st34~feeder_combout\ = \UUT_accel|iacc|currentState.st33~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \UUT_accel|iacc|currentState.st33~q\,
+	combout => \UUT_accel|iacc|currentState.st34~feeder_combout\);
+
+-- Location: FF_X45_Y42_N29
+\UUT_accel|iacc|currentState.st34\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st34~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st34~q\);
+
+-- Location: LCCOMB_X46_Y42_N8
+\UUT_accel|iacc|currentState.st35~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|currentState.st35~feeder_combout\ = \UUT_accel|iacc|currentState.st34~q\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \UUT_accel|iacc|currentState.st34~q\,
+	combout => \UUT_accel|iacc|currentState.st35~feeder_combout\);
+
+-- Location: FF_X46_Y42_N9
+\UUT_accel|iacc|currentState.st35\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|currentState.st35~feeder_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|LessThan0~2_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.st35~q\);
+
+-- Location: LCCOMB_X45_Y50_N30
+\UUT_accel|iacc|Selector0~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|Selector0~0_combout\ = (!\UUT_accel|currentState.ST02~q\ & (\UUT_accel|WideOr0~0_combout\ & (!\UUT_accel|iacc|currentState.stIDLE~q\ & !\UUT_accel|iacc|address_mux~0_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000000100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|currentState.ST02~q\,
+	datab => \UUT_accel|WideOr0~0_combout\,
+	datac => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datad => \UUT_accel|iacc|address_mux~0_combout\,
+	combout => \UUT_accel|iacc|Selector0~0_combout\);
+
+-- Location: LCCOMB_X45_Y50_N22
+\UUT_accel|iacc|Selector0~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|Selector0~1_combout\ = (!\UUT_accel|iacc|Selector0~0_combout\ & ((!\UUT_accel|iacc|LessThan0~2_combout\) # (!\UUT_accel|iacc|currentState.st35~q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000001100001111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|iacc|currentState.st35~q\,
+	datac => \UUT_accel|iacc|Selector0~0_combout\,
+	datad => \UUT_accel|iacc|LessThan0~2_combout\,
+	combout => \UUT_accel|iacc|Selector0~1_combout\);
+
+-- Location: FF_X45_Y50_N23
+\UUT_accel|iacc|currentState.stIDLE\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|Selector0~1_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|currentState.stIDLE~q\);
+
+-- Location: LCCOMB_X45_Y50_N20
+\UUT_accel|Selector13~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|Selector13~0_combout\ = (\UUT_accel|currentState.ST07~q\) # ((\UUT_accel|currentState.WST07~q\ & \UUT_accel|iacc|currentState.stIDLE~q\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101010101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|currentState.ST07~q\,
+	datac => \UUT_accel|currentState.WST07~q\,
+	datad => \UUT_accel|iacc|currentState.stIDLE~q\,
+	combout => \UUT_accel|Selector13~0_combout\);
+
+-- Location: FF_X45_Y50_N21
+\UUT_accel|currentState.WST07\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~input_o\,
+	d => \UUT_accel|Selector13~0_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|currentState.WST07~q\);
+
+-- Location: LCCOMB_X45_Y50_N14
+\UUT_accel|Selector14~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|Selector14~0_combout\ = (!\UUT_accel|iacc|currentState.stIDLE~q\ & \UUT_accel|currentState.WST07~q\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datad => \UUT_accel|currentState.WST07~q\,
+	combout => \UUT_accel|Selector14~0_combout\);
+
+-- Location: CLKCTRL_G12
+\UUT_accel|Selector14~0clkctrl\ : fiftyfivenm_clkctrl
+-- pragma translate_off
+GENERIC MAP (
+	clock_type => "global clock",
+	ena_register_mode => "none")
+-- pragma translate_on
+PORT MAP (
+	inclk => \UUT_accel|Selector14~0clkctrl_INCLK_bus\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	outclk => \UUT_accel|Selector14~0clkctrl_outclk\);
+
+-- Location: IOIBUF_X38_Y0_N22
+\SPI_DI~input\ : fiftyfivenm_io_ibuf
+-- pragma translate_off
+GENERIC MAP (
+	bus_hold => "false",
+	listen_to_nsleep_signal => "false",
+	simulate_z_as => "z")
+-- pragma translate_on
+PORT MAP (
+	i => ww_SPI_DI,
+	o => \SPI_DI~input_o\);
+
+-- Location: LCCOMB_X49_Y39_N26
+\UUT_accel|iacc|result_mux[0]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|result_mux[0]~0_combout\ = (\UUT_accel|iacc|currentState.st33~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st33~q\ & ((\UUT_accel|iacc|result_reg[0]~reg0_q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100110011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \SPI_DI~input_o\,
+	datac => \UUT_accel|iacc|result_reg[0]~reg0_q\,
+	datad => \UUT_accel|iacc|currentState.st33~q\,
+	combout => \UUT_accel|iacc|result_mux[0]~0_combout\);
+
+-- Location: FF_X49_Y39_N27
+\UUT_accel|iacc|result_reg[0]~reg0\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|result_mux[0]~0_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|result_reg[0]~reg0_q\);
+
+-- Location: LCCOMB_X45_Y39_N0
+\UUT_accel|resY2[0]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resY2\(0) = (GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[0]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & (\UUT_accel|resY2\(0)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111110000001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|resY2\(0),
+	datac => \UUT_accel|Selector14~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[0]~reg0_q\,
+	combout => \UUT_accel|resY2\(0));
+
+-- Location: LCCOMB_X47_Y39_N2
+\UUT_accel|iacc|result_mux[1]~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|result_mux[1]~5_combout\ = (\UUT_accel|iacc|currentState.st31~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st31~q\ & ((\UUT_accel|iacc|result_reg[1]~reg0_q\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8470,11 +5303,58 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \SPI_DI~input_o\,
+	datac => \UUT_accel|iacc|result_reg[1]~reg0_q\,
+	datad => \UUT_accel|iacc|currentState.st31~q\,
+	combout => \UUT_accel|iacc|result_mux[1]~5_combout\);
+
+-- Location: FF_X47_Y39_N3
+\UUT_accel|iacc|result_reg[1]~reg0\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|result_mux[1]~5_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|result_reg[1]~reg0_q\);
+
+-- Location: LCCOMB_X47_Y39_N26
+\UUT_accel|resY2[1]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resY2\(1) = (GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[1]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & ((\UUT_accel|resY2\(1))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010101011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|result_reg[1]~reg0_q\,
+	datac => \UUT_accel|resY2\(1),
+	datad => \UUT_accel|Selector14~0clkctrl_outclk\,
+	combout => \UUT_accel|resY2\(1));
+
+-- Location: LCCOMB_X45_Y39_N2
+\UUT_accel|iacc|result_mux[5]~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|result_mux[5]~3_combout\ = (\UUT_accel|iacc|currentState.st23~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st23~q\ & ((\UUT_accel|iacc|result_reg[5]~reg0_q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100110011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \SPI_DI~input_o\,
 	datac => \UUT_accel|iacc|result_reg[5]~reg0_q\,
 	datad => \UUT_accel|iacc|currentState.st23~q\,
-	combout => \UUT_accel|iacc|result_mux[5]~4_combout\);
+	combout => \UUT_accel|iacc|result_mux[5]~3_combout\);
 
--- Location: FF_X44_Y37_N9
+-- Location: FF_X45_Y39_N3
 \UUT_accel|iacc|result_reg[5]~reg0\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8483,45 +5363,45 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|result_mux[5]~4_combout\,
+	d => \UUT_accel|iacc|result_mux[5]~3_combout\,
 	clrn => \ALT_INV_reset~input_o\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|result_reg[5]~reg0_q\);
 
--- Location: CLKCTRL_G14
-\UUT_accel|Selector6~0clkctrl\ : fiftyfivenm_clkctrl
+-- Location: CLKCTRL_G11
+\UUT_accel|Selector12~0clkctrl\ : fiftyfivenm_clkctrl
 -- pragma translate_off
 GENERIC MAP (
 	clock_type => "global clock",
 	ena_register_mode => "none")
 -- pragma translate_on
 PORT MAP (
-	inclk => \UUT_accel|Selector6~0clkctrl_INCLK_bus\,
+	inclk => \UUT_accel|Selector12~0clkctrl_INCLK_bus\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
-	outclk => \UUT_accel|Selector6~0clkctrl_outclk\);
+	outclk => \UUT_accel|Selector12~0clkctrl_outclk\);
 
--- Location: LCCOMB_X45_Y34_N22
-\UUT_accel|resX1[5]\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y39_N4
+\UUT_accel|resY1[5]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|resX1\(5) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[5]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(5)))
+-- \UUT_accel|resY1\(5) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[5]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|resY1\(5))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000010101010",
+	lut_mask => "1010101011110000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resX1\(5),
-	datac => \UUT_accel|iacc|result_reg[5]~reg0_q\,
-	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
-	combout => \UUT_accel|resX1\(5));
+	dataa => \UUT_accel|iacc|result_reg[5]~reg0_q\,
+	datac => \UUT_accel|resY1\(5),
+	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
+	combout => \UUT_accel|resY1\(5));
 
--- Location: LCCOMB_X46_Y37_N6
-\UUT_accel|iacc|result_mux[4]~5\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N30
+\UUT_accel|iacc|result_mux[4]~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|result_mux[4]~5_combout\ = (\UUT_accel|iacc|currentState.st25~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st25~q\ & ((\UUT_accel|iacc|result_reg[4]~reg0_q\)))
+-- \UUT_accel|iacc|result_mux[4]~4_combout\ = (\UUT_accel|iacc|currentState.st25~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st25~q\ & ((\UUT_accel|iacc|result_reg[4]~reg0_q\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8532,9 +5412,9 @@ PORT MAP (
 	datab => \SPI_DI~input_o\,
 	datac => \UUT_accel|iacc|result_reg[4]~reg0_q\,
 	datad => \UUT_accel|iacc|currentState.st25~q\,
-	combout => \UUT_accel|iacc|result_mux[4]~5_combout\);
+	combout => \UUT_accel|iacc|result_mux[4]~4_combout\);
 
--- Location: FF_X46_Y37_N7
+-- Location: FF_X47_Y40_N31
 \UUT_accel|iacc|result_reg[4]~reg0\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8543,45 +5423,372 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|result_mux[4]~5_combout\,
+	d => \UUT_accel|iacc|result_mux[4]~4_combout\,
 	clrn => \ALT_INV_reset~input_o\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|result_reg[4]~reg0_q\);
 
--- Location: LCCOMB_X45_Y34_N28
-\UUT_accel|resX1[4]\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N18
+\UUT_accel|resY1[4]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|resX1\(4) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[4]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(4)))
+-- \UUT_accel|resY1\(4) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[4]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|resY1\(4))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011001100",
+	lut_mask => "1010111110100000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|resX1\(4),
-	datac => \UUT_accel|iacc|result_reg[4]~reg0_q\,
-	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
-	combout => \UUT_accel|resX1\(4));
+	dataa => \UUT_accel|iacc|result_reg[4]~reg0_q\,
+	datac => \UUT_accel|Selector12~0clkctrl_outclk\,
+	datad => \UUT_accel|resY1\(4),
+	combout => \UUT_accel|resY1\(4));
 
--- Location: LCCOMB_X44_Y34_N26
+-- Location: LCCOMB_X49_Y40_N20
+\UUT_accel|iacc|result_mux[6]~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|result_mux[6]~2_combout\ = (\UUT_accel|iacc|currentState.st21~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st21~q\ & ((\UUT_accel|iacc|result_reg[6]~reg0_q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010101011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \SPI_DI~input_o\,
+	datac => \UUT_accel|iacc|result_reg[6]~reg0_q\,
+	datad => \UUT_accel|iacc|currentState.st21~q\,
+	combout => \UUT_accel|iacc|result_mux[6]~2_combout\);
+
+-- Location: FF_X49_Y40_N21
+\UUT_accel|iacc|result_reg[6]~reg0\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|iacc|result_mux[6]~2_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|result_reg[6]~reg0_q\);
+
+-- Location: LCCOMB_X46_Y40_N26
+\UUT_accel|resY1[6]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resY1\(6) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[6]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(6)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101000001010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(6),
+	datac => \UUT_accel|Selector12~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[6]~reg0_q\,
+	combout => \UUT_accel|resY1\(6));
+
+-- Location: LCCOMB_X47_Y40_N20
+\UUT_accel|iacc|result_mux[7]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|result_mux[7]~1_combout\ = (\UUT_accel|iacc|currentState.st19~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st19~q\ & ((\UUT_accel|iacc|result_reg[7]~reg0_q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1101100011011000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.st19~q\,
+	datab => \SPI_DI~input_o\,
+	datac => \UUT_accel|iacc|result_reg[7]~reg0_q\,
+	combout => \UUT_accel|iacc|result_mux[7]~1_combout\);
+
+-- Location: FF_X46_Y40_N5
+\UUT_accel|iacc|result_reg[7]~reg0\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \UUT_accel|iacc|result_mux[7]~1_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|result_reg[7]~reg0_q\);
+
+-- Location: LCCOMB_X46_Y40_N6
+\UUT_accel|resY1[7]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resY1\(7) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[7]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(7)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000010101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(7),
+	datac => \UUT_accel|iacc|result_reg[7]~reg0_q\,
+	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
+	combout => \UUT_accel|resY1\(7));
+
+-- Location: LCCOMB_X47_Y40_N28
+\Add8~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add8~0_combout\ = (\UUT_accel|resY1\(5)) # ((\UUT_accel|resY1\(4)) # ((\UUT_accel|resY1\(6)) # (\UUT_accel|resY1\(7))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111111110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(5),
+	datab => \UUT_accel|resY1\(4),
+	datac => \UUT_accel|resY1\(6),
+	datad => \UUT_accel|resY1\(7),
+	combout => \Add8~0_combout\);
+
+-- Location: LCCOMB_X46_Y40_N4
+\Add8~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add8~1_combout\ = (\UUT_accel|resY1\(6)) # ((\UUT_accel|resY1\(4)) # (\UUT_accel|resY1\(5)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111101110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(6),
+	datab => \UUT_accel|resY1\(4),
+	datad => \UUT_accel|resY1\(5),
+	combout => \Add8~1_combout\);
+
+-- Location: LCCOMB_X45_Y40_N4
+\Add8~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add8~2_combout\ = \UUT_accel|resY2\(0) $ (((\UUT_accel|resY1\(7)) # (\Add8~1_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111101011010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(7),
+	datac => \UUT_accel|resY2\(0),
+	datad => \Add8~1_combout\,
+	combout => \Add8~2_combout\);
+
+-- Location: LCCOMB_X46_Y38_N6
+\Add4~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add4~1_combout\ = cptpos(3) $ (((cptpos(0) & (cptpos(1) & cptpos(2)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0111100011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(0),
+	datab => cptpos(1),
+	datac => cptpos(3),
+	datad => cptpos(2),
+	combout => \Add4~1_combout\);
+
+-- Location: FF_X46_Y38_N7
+\cptpos[3]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \Add4~1_combout\,
+	sclr => \reset~input_o\,
+	ena => \cptpos[1]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => cptpos(3));
+
+-- Location: LCCOMB_X44_Y38_N26
+\muxposY[8]~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[8]~9_combout\ = (cptpos(1) & (cptpos(3) & ((cptpos(2)) # (!cptpos(0)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010000000100000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(3),
+	datad => cptpos(2),
+	combout => \muxposY[8]~9_combout\);
+
+-- Location: LCCOMB_X45_Y38_N2
+\muxposY[7]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[7]~1_combout\ = (cptpos(1) & ((cptpos(2) & (!cptpos(3))) # (!cptpos(2) & ((cptpos(0)))))) # (!cptpos(1) & ((cptpos(3) & (cptpos(2))) # (!cptpos(3) & ((!cptpos(0))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0110101001110001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(3),
+	datac => cptpos(2),
+	datad => cptpos(0),
+	combout => \muxposY[7]~1_combout\);
+
+-- Location: LCCOMB_X45_Y40_N8
+\Add8~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add8~4_combout\ = \UUT_accel|resY1\(7) $ (((\UUT_accel|resY1\(6)) # ((\UUT_accel|resY1\(5)) # (\UUT_accel|resY1\(4)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101010101010110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(7),
+	datab => \UUT_accel|resY1\(6),
+	datac => \UUT_accel|resY1\(5),
+	datad => \UUT_accel|resY1\(4),
+	combout => \Add8~4_combout\);
+
+-- Location: LCCOMB_X45_Y40_N6
+\Add8~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add8~3_combout\ = \UUT_accel|resY1\(6) $ (((\UUT_accel|resY1\(5)) # (\UUT_accel|resY1\(4))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011001100111100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|resY1\(6),
+	datac => \UUT_accel|resY1\(5),
+	datad => \UUT_accel|resY1\(4),
+	combout => \Add8~3_combout\);
+
+-- Location: LCCOMB_X44_Y38_N0
+\muxposY[6]~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[6]~2_combout\ = (cptpos(0) & ((cptpos(3) $ (cptpos(2))))) # (!cptpos(0) & ((cptpos(3) & (!cptpos(1) & cptpos(2))) # (!cptpos(3) & ((!cptpos(2))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0001110011000011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(3),
+	datad => cptpos(2),
+	combout => \muxposY[6]~2_combout\);
+
+-- Location: LCCOMB_X45_Y40_N30
+\Add8~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add8~7_combout\ = \UUT_accel|resY1\(5) $ (\UUT_accel|resY1\(4))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111111110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \UUT_accel|resY1\(5),
+	datad => \UUT_accel|resY1\(4),
+	combout => \Add8~7_combout\);
+
+-- Location: LCCOMB_X45_Y38_N24
+\muxposY[5]~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[5]~3_combout\ = (cptpos(0) & ((cptpos(3)) # (cptpos(1) $ (!cptpos(2))))) # (!cptpos(0) & ((cptpos(2) & (!cptpos(1))) # (!cptpos(2) & ((cptpos(3))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1011111110010010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(0),
+	datab => cptpos(1),
+	datac => cptpos(2),
+	datad => cptpos(3),
+	combout => \muxposY[5]~3_combout\);
+
+-- Location: LCCOMB_X45_Y38_N28
+\muxposY[4]~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[4]~4_combout\ = (cptpos(1) & (cptpos(3) $ (((!cptpos(2)) # (!cptpos(0)))))) # (!cptpos(1) & ((cptpos(3) & (cptpos(0))) # (!cptpos(3) & ((cptpos(2))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100010001111010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(2),
+	datad => cptpos(3),
+	combout => \muxposY[4]~4_combout\);
+
+-- Location: LCCOMB_X45_Y38_N26
+\muxposY[3]~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[3]~5_combout\ = (cptpos(0) & ((cptpos(1) $ (!cptpos(2))) # (!cptpos(3)))) # (!cptpos(0) & (((cptpos(2) & !cptpos(3))) # (!cptpos(1))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1001010111111101",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(2),
+	datad => cptpos(3),
+	combout => \muxposY[3]~5_combout\);
+
+-- Location: LCCOMB_X49_Y40_N26
 \UUT_accel|iacc|result_mux[3]~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|result_mux[3]~6_combout\ = (\UUT_accel|iacc|currentState.st27~q\ & ((\SPI_DI~input_o\))) # (!\UUT_accel|iacc|currentState.st27~q\ & (\UUT_accel|iacc|result_reg[3]~reg0_q\))
+-- \UUT_accel|iacc|result_mux[3]~6_combout\ = (\UUT_accel|iacc|currentState.st27~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st27~q\ & ((\UUT_accel|iacc|result_reg[3]~reg0_q\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111101001010000",
+	lut_mask => "1010101011110000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st27~q\,
+	dataa => \SPI_DI~input_o\,
 	datac => \UUT_accel|iacc|result_reg[3]~reg0_q\,
-	datad => \SPI_DI~input_o\,
+	datad => \UUT_accel|iacc|currentState.st27~q\,
 	combout => \UUT_accel|iacc|result_mux[3]~6_combout\);
 
--- Location: FF_X44_Y34_N27
+-- Location: FF_X49_Y40_N27
 \UUT_accel|iacc|result_reg[3]~reg0\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8596,39 +5803,56 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|result_reg[3]~reg0_q\);
 
--- Location: LCCOMB_X45_Y34_N30
-\UUT_accel|resX1[3]\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N24
+\UUT_accel|resY1[3]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|resX1\(3) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[3]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(3)))
+-- \UUT_accel|resY1\(3) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[3]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(3)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100110010101010",
+	lut_mask => "1111110000001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resX1\(3),
-	datab => \UUT_accel|iacc|result_reg[3]~reg0_q\,
-	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
-	combout => \UUT_accel|resX1\(3));
+	datab => \UUT_accel|resY1\(3),
+	datac => \UUT_accel|Selector12~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[3]~reg0_q\,
+	combout => \UUT_accel|resY1\(3));
 
--- Location: LCCOMB_X44_Y34_N0
+-- Location: LCCOMB_X45_Y38_N4
+\muxposY[2]~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[2]~6_combout\ = (cptpos(0) & (!cptpos(3) & ((cptpos(1)) # (!cptpos(2))))) # (!cptpos(0) & ((cptpos(1) & (!cptpos(2))) # (!cptpos(1) & (cptpos(2) & cptpos(3)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0001001010001110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(2),
+	datad => cptpos(3),
+	combout => \muxposY[2]~6_combout\);
+
+-- Location: LCCOMB_X47_Y39_N0
 \UUT_accel|iacc|result_mux[2]~7\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|result_mux[2]~7_combout\ = (\UUT_accel|iacc|currentState.st29~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st29~q\ & ((\UUT_accel|iacc|result_reg[2]~reg0_q\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100110011110000",
+	lut_mask => "1010101011110000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \SPI_DI~input_o\,
+	dataa => \SPI_DI~input_o\,
 	datac => \UUT_accel|iacc|result_reg[2]~reg0_q\,
 	datad => \UUT_accel|iacc|currentState.st29~q\,
 	combout => \UUT_accel|iacc|result_mux[2]~7_combout\);
 
--- Location: FF_X44_Y34_N1
+-- Location: FF_X47_Y39_N1
 \UUT_accel|iacc|result_reg[2]~reg0\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -8643,7 +5867,2508 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|result_reg[2]~reg0_q\);
 
--- Location: LCCOMB_X45_Y34_N24
+-- Location: LCCOMB_X46_Y40_N30
+\UUT_accel|resY1[2]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resY1\(2) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[2]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(2)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101000001010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(2),
+	datac => \UUT_accel|Selector12~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[2]~reg0_q\,
+	combout => \UUT_accel|resY1\(2));
+
+-- Location: LCCOMB_X47_Y40_N22
+\UUT_accel|resY1[1]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resY1\(1) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[1]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101000001010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(1),
+	datac => \UUT_accel|Selector12~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[1]~reg0_q\,
+	combout => \UUT_accel|resY1\(1));
+
+-- Location: LCCOMB_X45_Y38_N30
+\muxposY[1]~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[1]~7_combout\ = (cptpos(1) & ((cptpos(0) & (cptpos(2))) # (!cptpos(0) & ((!cptpos(3)) # (!cptpos(2)))))) # (!cptpos(1) & ((cptpos(0) & ((cptpos(3)))) # (!cptpos(0) & (cptpos(2)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1101011010110010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(2),
+	datad => cptpos(3),
+	combout => \muxposY[1]~7_combout\);
+
+-- Location: LCCOMB_X49_Y39_N0
+\UUT_accel|resY1[0]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resY1\(0) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[0]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|resY1\(0))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010111110100000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|result_reg[0]~reg0_q\,
+	datac => \UUT_accel|Selector12~0clkctrl_outclk\,
+	datad => \UUT_accel|resY1\(0),
+	combout => \UUT_accel|resY1\(0));
+
+-- Location: LCCOMB_X44_Y38_N22
+\muxposY[0]~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[0]~8_combout\ = (cptpos(0) & (cptpos(3) $ (((cptpos(1)) # (cptpos(2)))))) # (!cptpos(0) & (!cptpos(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0001110101011001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(3),
+	datad => cptpos(2),
+	combout => \muxposY[0]~8_combout\);
+
+-- Location: LCCOMB_X45_Y40_N12
+\LessThan3~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~3_cout\ = CARRY((!\UUT_accel|resY1\(0) & \muxposY[0]~8_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001000100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(0),
+	datab => \muxposY[0]~8_combout\,
+	datad => VCC,
+	cout => \LessThan3~3_cout\);
+
+-- Location: LCCOMB_X45_Y40_N14
+\LessThan3~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~5_cout\ = CARRY((\UUT_accel|resY1\(1) & ((!\LessThan3~3_cout\) # (!\muxposY[1]~7_combout\))) # (!\UUT_accel|resY1\(1) & (!\muxposY[1]~7_combout\ & !\LessThan3~3_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(1),
+	datab => \muxposY[1]~7_combout\,
+	datad => VCC,
+	cin => \LessThan3~3_cout\,
+	cout => \LessThan3~5_cout\);
+
+-- Location: LCCOMB_X45_Y40_N16
+\LessThan3~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~7_cout\ = CARRY((\muxposY[2]~6_combout\ & ((!\LessThan3~5_cout\) # (!\UUT_accel|resY1\(2)))) # (!\muxposY[2]~6_combout\ & (!\UUT_accel|resY1\(2) & !\LessThan3~5_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[2]~6_combout\,
+	datab => \UUT_accel|resY1\(2),
+	datad => VCC,
+	cin => \LessThan3~5_cout\,
+	cout => \LessThan3~7_cout\);
+
+-- Location: LCCOMB_X45_Y40_N18
+\LessThan3~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~9_cout\ = CARRY((\muxposY[3]~5_combout\ & (\UUT_accel|resY1\(3) & !\LessThan3~7_cout\)) # (!\muxposY[3]~5_combout\ & ((\UUT_accel|resY1\(3)) # (!\LessThan3~7_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[3]~5_combout\,
+	datab => \UUT_accel|resY1\(3),
+	datad => VCC,
+	cin => \LessThan3~7_cout\,
+	cout => \LessThan3~9_cout\);
+
+-- Location: LCCOMB_X45_Y40_N20
+\LessThan3~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~11_cout\ = CARRY((\muxposY[4]~4_combout\ & ((\UUT_accel|resY1\(4)) # (!\LessThan3~9_cout\))) # (!\muxposY[4]~4_combout\ & (\UUT_accel|resY1\(4) & !\LessThan3~9_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010001110",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[4]~4_combout\,
+	datab => \UUT_accel|resY1\(4),
+	datad => VCC,
+	cin => \LessThan3~9_cout\,
+	cout => \LessThan3~11_cout\);
+
+-- Location: LCCOMB_X45_Y40_N22
+\LessThan3~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~13_cout\ = CARRY((\Add8~7_combout\ & (!\muxposY[5]~3_combout\ & !\LessThan3~11_cout\)) # (!\Add8~7_combout\ & ((!\LessThan3~11_cout\) # (!\muxposY[5]~3_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add8~7_combout\,
+	datab => \muxposY[5]~3_combout\,
+	datad => VCC,
+	cin => \LessThan3~11_cout\,
+	cout => \LessThan3~13_cout\);
+
+-- Location: LCCOMB_X45_Y40_N24
+\LessThan3~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~15_cout\ = CARRY((\Add8~3_combout\ & ((\muxposY[6]~2_combout\) # (!\LessThan3~13_cout\))) # (!\Add8~3_combout\ & (\muxposY[6]~2_combout\ & !\LessThan3~13_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010001110",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add8~3_combout\,
+	datab => \muxposY[6]~2_combout\,
+	datad => VCC,
+	cin => \LessThan3~13_cout\,
+	cout => \LessThan3~15_cout\);
+
+-- Location: LCCOMB_X45_Y40_N26
+\LessThan3~17\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~17_cout\ = CARRY((\muxposY[7]~1_combout\ & (!\Add8~4_combout\ & !\LessThan3~15_cout\)) # (!\muxposY[7]~1_combout\ & ((!\LessThan3~15_cout\) # (!\Add8~4_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[7]~1_combout\,
+	datab => \Add8~4_combout\,
+	datad => VCC,
+	cin => \LessThan3~15_cout\,
+	cout => \LessThan3~17_cout\);
+
+-- Location: LCCOMB_X45_Y40_N28
+\LessThan3~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~18_combout\ = (\Add8~2_combout\ & (!\LessThan3~17_cout\ & \muxposY[8]~9_combout\)) # (!\Add8~2_combout\ & ((\muxposY[8]~9_combout\) # (!\LessThan3~17_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011111100000011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \Add8~2_combout\,
+	datad => \muxposY[8]~9_combout\,
+	cin => \LessThan3~17_cout\,
+	combout => \LessThan3~18_combout\);
+
+-- Location: LCCOMB_X46_Y39_N6
+\LessThan3~20\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan3~20_combout\ = (\LessThan3~18_combout\ & (\UUT_accel|resY2\(1) $ (((!\Add8~0_combout\) # (!\UUT_accel|resY2\(0))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1001001100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY2\(0),
+	datab => \UUT_accel|resY2\(1),
+	datac => \Add8~0_combout\,
+	datad => \LessThan3~18_combout\,
+	combout => \LessThan3~20_combout\);
+
+-- Location: IOIBUF_X49_Y54_N29
+\shoot~input\ : fiftyfivenm_io_ibuf
+-- pragma translate_off
+GENERIC MAP (
+	bus_hold => "false",
+	listen_to_nsleep_signal => "false",
+	simulate_z_as => "z")
+-- pragma translate_on
+PORT MAP (
+	i => ww_shoot,
+	o => \shoot~input_o\);
+
+-- Location: FF_X45_Y39_N11
+shoot_prev : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \shoot~input_o\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \shoot_prev~q\);
+
+-- Location: LCCOMB_X45_Y39_N10
+\mux~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \mux~0_combout\ = (\shoot_prev~q\) # (!\shoot~input_o\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111001111110011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \shoot~input_o\,
+	datac => \shoot_prev~q\,
+	combout => \mux~0_combout\);
+
+-- Location: LCCOMB_X46_Y39_N0
+\Add8~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add8~8_combout\ = \UUT_accel|resY2\(1) $ (((\UUT_accel|resY2\(0) & \Add8~0_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101111110100000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY2\(0),
+	datac => \Add8~0_combout\,
+	datad => \UUT_accel|resY2\(1),
+	combout => \Add8~8_combout\);
+
+-- Location: LCCOMB_X45_Y38_N0
+\muxposY[8]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposY[8]~0_combout\ = (cptpos(3) & (((cptpos(2) & cptpos(1))) # (!cptpos(0))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(2),
+	datab => cptpos(1),
+	datac => cptpos(0),
+	datad => cptpos(3),
+	combout => \muxposY[8]~0_combout\);
+
+-- Location: LCCOMB_X45_Y38_N6
+\Add10~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~1_cout\ = CARRY(\muxposY[1]~7_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[1]~7_combout\,
+	datad => VCC,
+	cout => \Add10~1_cout\);
+
+-- Location: LCCOMB_X45_Y38_N8
+\Add10~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~2_combout\ = (\muxposY[2]~6_combout\ & (\Add10~1_cout\ & VCC)) # (!\muxposY[2]~6_combout\ & (!\Add10~1_cout\))
+-- \Add10~3\ = CARRY((!\muxposY[2]~6_combout\ & !\Add10~1_cout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100000011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposY[2]~6_combout\,
+	datad => VCC,
+	cin => \Add10~1_cout\,
+	combout => \Add10~2_combout\,
+	cout => \Add10~3\);
+
+-- Location: LCCOMB_X45_Y38_N10
+\Add10~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~4_combout\ = (\muxposY[3]~5_combout\ & ((GND) # (!\Add10~3\))) # (!\muxposY[3]~5_combout\ & (\Add10~3\ $ (GND)))
+-- \Add10~5\ = CARRY((\muxposY[3]~5_combout\) # (!\Add10~3\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101010101111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[3]~5_combout\,
+	datad => VCC,
+	cin => \Add10~3\,
+	combout => \Add10~4_combout\,
+	cout => \Add10~5\);
+
+-- Location: LCCOMB_X45_Y38_N12
+\Add10~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~6_combout\ = (\muxposY[4]~4_combout\ & (\Add10~5\ & VCC)) # (!\muxposY[4]~4_combout\ & (!\Add10~5\))
+-- \Add10~7\ = CARRY((!\muxposY[4]~4_combout\ & !\Add10~5\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100000011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposY[4]~4_combout\,
+	datad => VCC,
+	cin => \Add10~5\,
+	combout => \Add10~6_combout\,
+	cout => \Add10~7\);
+
+-- Location: LCCOMB_X45_Y38_N14
+\Add10~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~8_combout\ = (\muxposY[5]~3_combout\ & (\Add10~7\ $ (GND))) # (!\muxposY[5]~3_combout\ & (!\Add10~7\ & VCC))
+-- \Add10~9\ = CARRY((\muxposY[5]~3_combout\ & !\Add10~7\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposY[5]~3_combout\,
+	datad => VCC,
+	cin => \Add10~7\,
+	combout => \Add10~8_combout\,
+	cout => \Add10~9\);
+
+-- Location: LCCOMB_X45_Y38_N16
+\Add10~10\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~10_combout\ = (\muxposY[6]~2_combout\ & (!\Add10~9\)) # (!\muxposY[6]~2_combout\ & ((\Add10~9\) # (GND)))
+-- \Add10~11\ = CARRY((!\Add10~9\) # (!\muxposY[6]~2_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[6]~2_combout\,
+	datad => VCC,
+	cin => \Add10~9\,
+	combout => \Add10~10_combout\,
+	cout => \Add10~11\);
+
+-- Location: LCCOMB_X45_Y38_N18
+\Add10~12\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~12_combout\ = (\muxposY[7]~1_combout\ & (\Add10~11\ $ (GND))) # (!\muxposY[7]~1_combout\ & (!\Add10~11\ & VCC))
+-- \Add10~13\ = CARRY((\muxposY[7]~1_combout\ & !\Add10~11\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposY[7]~1_combout\,
+	datad => VCC,
+	cin => \Add10~11\,
+	combout => \Add10~12_combout\,
+	cout => \Add10~13\);
+
+-- Location: LCCOMB_X45_Y38_N20
+\Add10~14\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~14_combout\ = (\Add10~13\ & (((!\muxposY[8]~0_combout\)) # (!cptpos(1)))) # (!\Add10~13\ & (((cptpos(1) & \muxposY[8]~0_combout\)) # (GND)))
+-- \Add10~15\ = CARRY(((!\Add10~13\) # (!\muxposY[8]~0_combout\)) # (!cptpos(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0111100001111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => \muxposY[8]~0_combout\,
+	datad => VCC,
+	cin => \Add10~13\,
+	combout => \Add10~14_combout\,
+	cout => \Add10~15\);
+
+-- Location: LCCOMB_X45_Y38_N22
+\Add10~16\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add10~16_combout\ = !\Add10~15\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111100001111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	cin => \Add10~15\,
+	combout => \Add10~16_combout\);
+
+-- Location: LCCOMB_X46_Y39_N10
+\LessThan4~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~1_cout\ = CARRY((!\muxposY[0]~8_combout\ & \UUT_accel|resY1\(0)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001000100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[0]~8_combout\,
+	datab => \UUT_accel|resY1\(0),
+	datad => VCC,
+	cout => \LessThan4~1_cout\);
+
+-- Location: LCCOMB_X46_Y39_N12
+\LessThan4~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~3_cout\ = CARRY((\UUT_accel|resY1\(1) & (!\muxposY[1]~7_combout\ & !\LessThan4~1_cout\)) # (!\UUT_accel|resY1\(1) & ((!\LessThan4~1_cout\) # (!\muxposY[1]~7_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(1),
+	datab => \muxposY[1]~7_combout\,
+	datad => VCC,
+	cin => \LessThan4~1_cout\,
+	cout => \LessThan4~3_cout\);
+
+-- Location: LCCOMB_X46_Y39_N14
+\LessThan4~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~5_cout\ = CARRY((\UUT_accel|resY1\(2) & ((!\LessThan4~3_cout\) # (!\Add10~2_combout\))) # (!\UUT_accel|resY1\(2) & (!\Add10~2_combout\ & !\LessThan4~3_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(2),
+	datab => \Add10~2_combout\,
+	datad => VCC,
+	cin => \LessThan4~3_cout\,
+	cout => \LessThan4~5_cout\);
+
+-- Location: LCCOMB_X46_Y39_N16
+\LessThan4~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~7_cout\ = CARRY((\UUT_accel|resY1\(3) & (\Add10~4_combout\ & !\LessThan4~5_cout\)) # (!\UUT_accel|resY1\(3) & ((\Add10~4_combout\) # (!\LessThan4~5_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(3),
+	datab => \Add10~4_combout\,
+	datad => VCC,
+	cin => \LessThan4~5_cout\,
+	cout => \LessThan4~7_cout\);
+
+-- Location: LCCOMB_X46_Y39_N18
+\LessThan4~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~9_cout\ = CARRY((\UUT_accel|resY1\(4) & (!\Add10~6_combout\ & !\LessThan4~7_cout\)) # (!\UUT_accel|resY1\(4) & ((!\LessThan4~7_cout\) # (!\Add10~6_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(4),
+	datab => \Add10~6_combout\,
+	datad => VCC,
+	cin => \LessThan4~7_cout\,
+	cout => \LessThan4~9_cout\);
+
+-- Location: LCCOMB_X46_Y39_N20
+\LessThan4~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~11_cout\ = CARRY((\Add10~8_combout\ & ((\Add8~7_combout\) # (!\LessThan4~9_cout\))) # (!\Add10~8_combout\ & (\Add8~7_combout\ & !\LessThan4~9_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010001110",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add10~8_combout\,
+	datab => \Add8~7_combout\,
+	datad => VCC,
+	cin => \LessThan4~9_cout\,
+	cout => \LessThan4~11_cout\);
+
+-- Location: LCCOMB_X46_Y39_N22
+\LessThan4~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~13_cout\ = CARRY((\Add8~3_combout\ & (!\Add10~10_combout\ & !\LessThan4~11_cout\)) # (!\Add8~3_combout\ & ((!\LessThan4~11_cout\) # (!\Add10~10_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add8~3_combout\,
+	datab => \Add10~10_combout\,
+	datad => VCC,
+	cin => \LessThan4~11_cout\,
+	cout => \LessThan4~13_cout\);
+
+-- Location: LCCOMB_X46_Y39_N24
+\LessThan4~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~15_cout\ = CARRY((\Add8~4_combout\ & ((\Add10~12_combout\) # (!\LessThan4~13_cout\))) # (!\Add8~4_combout\ & (\Add10~12_combout\ & !\LessThan4~13_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010001110",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add8~4_combout\,
+	datab => \Add10~12_combout\,
+	datad => VCC,
+	cin => \LessThan4~13_cout\,
+	cout => \LessThan4~15_cout\);
+
+-- Location: LCCOMB_X46_Y39_N26
+\LessThan4~17\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~17_cout\ = CARRY((\Add10~14_combout\ & (\Add8~2_combout\ & !\LessThan4~15_cout\)) # (!\Add10~14_combout\ & ((\Add8~2_combout\) # (!\LessThan4~15_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add10~14_combout\,
+	datab => \Add8~2_combout\,
+	datad => VCC,
+	cin => \LessThan4~15_cout\,
+	cout => \LessThan4~17_cout\);
+
+-- Location: LCCOMB_X46_Y39_N28
+\LessThan4~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan4~18_combout\ = (\Add8~8_combout\ & ((\LessThan4~17_cout\) # (!\Add10~16_combout\))) # (!\Add8~8_combout\ & (\LessThan4~17_cout\ & !\Add10~16_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100000011111100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \Add8~8_combout\,
+	datad => \Add10~16_combout\,
+	cin => \LessThan4~17_cout\,
+	combout => \LessThan4~18_combout\);
+
+-- Location: LCCOMB_X52_Y43_N18
+\timer_sec[0]~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_sec[0]~6_combout\ = timer_sec(0) $ (VCC)
+-- \timer_sec[0]~7\ = CARRY(timer_sec(0))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011001111001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_sec(0),
+	datad => VCC,
+	combout => \timer_sec[0]~6_combout\,
+	cout => \timer_sec[0]~7\);
+
+-- Location: LCCOMB_X55_Y43_N0
+\timer_cpt[0]~32\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[0]~32_combout\ = timer_cpt(0) $ (VCC)
+-- \timer_cpt[0]~33\ = CARRY(timer_cpt(0))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011001111001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(0),
+	datad => VCC,
+	combout => \timer_cpt[0]~32_combout\,
+	cout => \timer_cpt[0]~33\);
+
+-- Location: LCCOMB_X54_Y43_N8
+\mux_timer~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \mux_timer~0_combout\ = (\reset~input_o\) # (\Equal0~10_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101011111010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \reset~input_o\,
+	datac => \Equal0~10_combout\,
+	combout => \mux_timer~0_combout\);
+
+-- Location: FF_X55_Y43_N1
+\timer_cpt[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[0]~32_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(0));
+
+-- Location: LCCOMB_X55_Y43_N2
+\timer_cpt[1]~34\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[1]~34_combout\ = (timer_cpt(1) & (!\timer_cpt[0]~33\)) # (!timer_cpt(1) & ((\timer_cpt[0]~33\) # (GND)))
+-- \timer_cpt[1]~35\ = CARRY((!\timer_cpt[0]~33\) # (!timer_cpt(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(1),
+	datad => VCC,
+	cin => \timer_cpt[0]~33\,
+	combout => \timer_cpt[1]~34_combout\,
+	cout => \timer_cpt[1]~35\);
+
+-- Location: FF_X55_Y43_N3
+\timer_cpt[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[1]~34_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(1));
+
+-- Location: LCCOMB_X55_Y43_N4
+\timer_cpt[2]~36\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[2]~36_combout\ = (timer_cpt(2) & (\timer_cpt[1]~35\ $ (GND))) # (!timer_cpt(2) & (!\timer_cpt[1]~35\ & VCC))
+-- \timer_cpt[2]~37\ = CARRY((timer_cpt(2) & !\timer_cpt[1]~35\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(2),
+	datad => VCC,
+	cin => \timer_cpt[1]~35\,
+	combout => \timer_cpt[2]~36_combout\,
+	cout => \timer_cpt[2]~37\);
+
+-- Location: FF_X55_Y43_N5
+\timer_cpt[2]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[2]~36_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(2));
+
+-- Location: LCCOMB_X55_Y43_N6
+\timer_cpt[3]~38\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[3]~38_combout\ = (timer_cpt(3) & (!\timer_cpt[2]~37\)) # (!timer_cpt(3) & ((\timer_cpt[2]~37\) # (GND)))
+-- \timer_cpt[3]~39\ = CARRY((!\timer_cpt[2]~37\) # (!timer_cpt(3)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(3),
+	datad => VCC,
+	cin => \timer_cpt[2]~37\,
+	combout => \timer_cpt[3]~38_combout\,
+	cout => \timer_cpt[3]~39\);
+
+-- Location: FF_X55_Y43_N7
+\timer_cpt[3]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[3]~38_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(3));
+
+-- Location: LCCOMB_X55_Y43_N8
+\timer_cpt[4]~40\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[4]~40_combout\ = (timer_cpt(4) & (\timer_cpt[3]~39\ $ (GND))) # (!timer_cpt(4) & (!\timer_cpt[3]~39\ & VCC))
+-- \timer_cpt[4]~41\ = CARRY((timer_cpt(4) & !\timer_cpt[3]~39\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(4),
+	datad => VCC,
+	cin => \timer_cpt[3]~39\,
+	combout => \timer_cpt[4]~40_combout\,
+	cout => \timer_cpt[4]~41\);
+
+-- Location: FF_X55_Y43_N9
+\timer_cpt[4]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[4]~40_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(4));
+
+-- Location: LCCOMB_X55_Y43_N10
+\timer_cpt[5]~42\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[5]~42_combout\ = (timer_cpt(5) & (!\timer_cpt[4]~41\)) # (!timer_cpt(5) & ((\timer_cpt[4]~41\) # (GND)))
+-- \timer_cpt[5]~43\ = CARRY((!\timer_cpt[4]~41\) # (!timer_cpt(5)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(5),
+	datad => VCC,
+	cin => \timer_cpt[4]~41\,
+	combout => \timer_cpt[5]~42_combout\,
+	cout => \timer_cpt[5]~43\);
+
+-- Location: FF_X55_Y43_N11
+\timer_cpt[5]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[5]~42_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(5));
+
+-- Location: LCCOMB_X55_Y43_N12
+\timer_cpt[6]~44\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[6]~44_combout\ = (timer_cpt(6) & (\timer_cpt[5]~43\ $ (GND))) # (!timer_cpt(6) & (!\timer_cpt[5]~43\ & VCC))
+-- \timer_cpt[6]~45\ = CARRY((timer_cpt(6) & !\timer_cpt[5]~43\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(6),
+	datad => VCC,
+	cin => \timer_cpt[5]~43\,
+	combout => \timer_cpt[6]~44_combout\,
+	cout => \timer_cpt[6]~45\);
+
+-- Location: FF_X55_Y43_N13
+\timer_cpt[6]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[6]~44_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(6));
+
+-- Location: LCCOMB_X55_Y43_N14
+\timer_cpt[7]~46\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[7]~46_combout\ = (timer_cpt(7) & (!\timer_cpt[6]~45\)) # (!timer_cpt(7) & ((\timer_cpt[6]~45\) # (GND)))
+-- \timer_cpt[7]~47\ = CARRY((!\timer_cpt[6]~45\) # (!timer_cpt(7)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(7),
+	datad => VCC,
+	cin => \timer_cpt[6]~45\,
+	combout => \timer_cpt[7]~46_combout\,
+	cout => \timer_cpt[7]~47\);
+
+-- Location: FF_X55_Y43_N15
+\timer_cpt[7]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[7]~46_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(7));
+
+-- Location: LCCOMB_X55_Y43_N16
+\timer_cpt[8]~48\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[8]~48_combout\ = (timer_cpt(8) & (\timer_cpt[7]~47\ $ (GND))) # (!timer_cpt(8) & (!\timer_cpt[7]~47\ & VCC))
+-- \timer_cpt[8]~49\ = CARRY((timer_cpt(8) & !\timer_cpt[7]~47\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(8),
+	datad => VCC,
+	cin => \timer_cpt[7]~47\,
+	combout => \timer_cpt[8]~48_combout\,
+	cout => \timer_cpt[8]~49\);
+
+-- Location: FF_X55_Y43_N17
+\timer_cpt[8]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[8]~48_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(8));
+
+-- Location: LCCOMB_X55_Y43_N18
+\timer_cpt[9]~50\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[9]~50_combout\ = (timer_cpt(9) & (!\timer_cpt[8]~49\)) # (!timer_cpt(9) & ((\timer_cpt[8]~49\) # (GND)))
+-- \timer_cpt[9]~51\ = CARRY((!\timer_cpt[8]~49\) # (!timer_cpt(9)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(9),
+	datad => VCC,
+	cin => \timer_cpt[8]~49\,
+	combout => \timer_cpt[9]~50_combout\,
+	cout => \timer_cpt[9]~51\);
+
+-- Location: FF_X55_Y43_N19
+\timer_cpt[9]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[9]~50_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(9));
+
+-- Location: LCCOMB_X55_Y43_N20
+\timer_cpt[10]~52\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[10]~52_combout\ = (timer_cpt(10) & (\timer_cpt[9]~51\ $ (GND))) # (!timer_cpt(10) & (!\timer_cpt[9]~51\ & VCC))
+-- \timer_cpt[10]~53\ = CARRY((timer_cpt(10) & !\timer_cpt[9]~51\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(10),
+	datad => VCC,
+	cin => \timer_cpt[9]~51\,
+	combout => \timer_cpt[10]~52_combout\,
+	cout => \timer_cpt[10]~53\);
+
+-- Location: FF_X55_Y43_N21
+\timer_cpt[10]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[10]~52_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(10));
+
+-- Location: LCCOMB_X55_Y43_N22
+\timer_cpt[11]~54\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[11]~54_combout\ = (timer_cpt(11) & (!\timer_cpt[10]~53\)) # (!timer_cpt(11) & ((\timer_cpt[10]~53\) # (GND)))
+-- \timer_cpt[11]~55\ = CARRY((!\timer_cpt[10]~53\) # (!timer_cpt(11)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(11),
+	datad => VCC,
+	cin => \timer_cpt[10]~53\,
+	combout => \timer_cpt[11]~54_combout\,
+	cout => \timer_cpt[11]~55\);
+
+-- Location: FF_X55_Y43_N23
+\timer_cpt[11]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[11]~54_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(11));
+
+-- Location: LCCOMB_X55_Y43_N24
+\timer_cpt[12]~56\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[12]~56_combout\ = (timer_cpt(12) & (\timer_cpt[11]~55\ $ (GND))) # (!timer_cpt(12) & (!\timer_cpt[11]~55\ & VCC))
+-- \timer_cpt[12]~57\ = CARRY((timer_cpt(12) & !\timer_cpt[11]~55\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(12),
+	datad => VCC,
+	cin => \timer_cpt[11]~55\,
+	combout => \timer_cpt[12]~56_combout\,
+	cout => \timer_cpt[12]~57\);
+
+-- Location: FF_X55_Y43_N25
+\timer_cpt[12]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[12]~56_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(12));
+
+-- Location: LCCOMB_X55_Y43_N26
+\timer_cpt[13]~58\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[13]~58_combout\ = (timer_cpt(13) & (!\timer_cpt[12]~57\)) # (!timer_cpt(13) & ((\timer_cpt[12]~57\) # (GND)))
+-- \timer_cpt[13]~59\ = CARRY((!\timer_cpt[12]~57\) # (!timer_cpt(13)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(13),
+	datad => VCC,
+	cin => \timer_cpt[12]~57\,
+	combout => \timer_cpt[13]~58_combout\,
+	cout => \timer_cpt[13]~59\);
+
+-- Location: FF_X55_Y43_N27
+\timer_cpt[13]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[13]~58_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(13));
+
+-- Location: LCCOMB_X55_Y43_N28
+\timer_cpt[14]~60\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[14]~60_combout\ = (timer_cpt(14) & (\timer_cpt[13]~59\ $ (GND))) # (!timer_cpt(14) & (!\timer_cpt[13]~59\ & VCC))
+-- \timer_cpt[14]~61\ = CARRY((timer_cpt(14) & !\timer_cpt[13]~59\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(14),
+	datad => VCC,
+	cin => \timer_cpt[13]~59\,
+	combout => \timer_cpt[14]~60_combout\,
+	cout => \timer_cpt[14]~61\);
+
+-- Location: FF_X55_Y43_N29
+\timer_cpt[14]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[14]~60_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(14));
+
+-- Location: LCCOMB_X55_Y43_N30
+\timer_cpt[15]~62\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[15]~62_combout\ = (timer_cpt(15) & (!\timer_cpt[14]~61\)) # (!timer_cpt(15) & ((\timer_cpt[14]~61\) # (GND)))
+-- \timer_cpt[15]~63\ = CARRY((!\timer_cpt[14]~61\) # (!timer_cpt(15)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(15),
+	datad => VCC,
+	cin => \timer_cpt[14]~61\,
+	combout => \timer_cpt[15]~62_combout\,
+	cout => \timer_cpt[15]~63\);
+
+-- Location: FF_X55_Y43_N31
+\timer_cpt[15]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[15]~62_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(15));
+
+-- Location: LCCOMB_X55_Y42_N0
+\timer_cpt[16]~64\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[16]~64_combout\ = (timer_cpt(16) & (\timer_cpt[15]~63\ $ (GND))) # (!timer_cpt(16) & (!\timer_cpt[15]~63\ & VCC))
+-- \timer_cpt[16]~65\ = CARRY((timer_cpt(16) & !\timer_cpt[15]~63\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(16),
+	datad => VCC,
+	cin => \timer_cpt[15]~63\,
+	combout => \timer_cpt[16]~64_combout\,
+	cout => \timer_cpt[16]~65\);
+
+-- Location: FF_X55_Y42_N1
+\timer_cpt[16]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[16]~64_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(16));
+
+-- Location: LCCOMB_X55_Y42_N2
+\timer_cpt[17]~66\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[17]~66_combout\ = (timer_cpt(17) & (!\timer_cpt[16]~65\)) # (!timer_cpt(17) & ((\timer_cpt[16]~65\) # (GND)))
+-- \timer_cpt[17]~67\ = CARRY((!\timer_cpt[16]~65\) # (!timer_cpt(17)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(17),
+	datad => VCC,
+	cin => \timer_cpt[16]~65\,
+	combout => \timer_cpt[17]~66_combout\,
+	cout => \timer_cpt[17]~67\);
+
+-- Location: FF_X55_Y42_N3
+\timer_cpt[17]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[17]~66_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(17));
+
+-- Location: LCCOMB_X55_Y42_N4
+\timer_cpt[18]~68\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[18]~68_combout\ = (timer_cpt(18) & (\timer_cpt[17]~67\ $ (GND))) # (!timer_cpt(18) & (!\timer_cpt[17]~67\ & VCC))
+-- \timer_cpt[18]~69\ = CARRY((timer_cpt(18) & !\timer_cpt[17]~67\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(18),
+	datad => VCC,
+	cin => \timer_cpt[17]~67\,
+	combout => \timer_cpt[18]~68_combout\,
+	cout => \timer_cpt[18]~69\);
+
+-- Location: FF_X55_Y42_N5
+\timer_cpt[18]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[18]~68_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(18));
+
+-- Location: LCCOMB_X55_Y42_N6
+\timer_cpt[19]~70\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[19]~70_combout\ = (timer_cpt(19) & (!\timer_cpt[18]~69\)) # (!timer_cpt(19) & ((\timer_cpt[18]~69\) # (GND)))
+-- \timer_cpt[19]~71\ = CARRY((!\timer_cpt[18]~69\) # (!timer_cpt(19)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(19),
+	datad => VCC,
+	cin => \timer_cpt[18]~69\,
+	combout => \timer_cpt[19]~70_combout\,
+	cout => \timer_cpt[19]~71\);
+
+-- Location: FF_X55_Y42_N7
+\timer_cpt[19]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[19]~70_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(19));
+
+-- Location: LCCOMB_X55_Y42_N8
+\timer_cpt[20]~72\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[20]~72_combout\ = (timer_cpt(20) & (\timer_cpt[19]~71\ $ (GND))) # (!timer_cpt(20) & (!\timer_cpt[19]~71\ & VCC))
+-- \timer_cpt[20]~73\ = CARRY((timer_cpt(20) & !\timer_cpt[19]~71\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(20),
+	datad => VCC,
+	cin => \timer_cpt[19]~71\,
+	combout => \timer_cpt[20]~72_combout\,
+	cout => \timer_cpt[20]~73\);
+
+-- Location: FF_X55_Y42_N9
+\timer_cpt[20]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[20]~72_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(20));
+
+-- Location: LCCOMB_X55_Y42_N10
+\timer_cpt[21]~74\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[21]~74_combout\ = (timer_cpt(21) & (!\timer_cpt[20]~73\)) # (!timer_cpt(21) & ((\timer_cpt[20]~73\) # (GND)))
+-- \timer_cpt[21]~75\ = CARRY((!\timer_cpt[20]~73\) # (!timer_cpt(21)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(21),
+	datad => VCC,
+	cin => \timer_cpt[20]~73\,
+	combout => \timer_cpt[21]~74_combout\,
+	cout => \timer_cpt[21]~75\);
+
+-- Location: FF_X55_Y42_N11
+\timer_cpt[21]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[21]~74_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(21));
+
+-- Location: LCCOMB_X55_Y42_N12
+\timer_cpt[22]~76\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[22]~76_combout\ = (timer_cpt(22) & (\timer_cpt[21]~75\ $ (GND))) # (!timer_cpt(22) & (!\timer_cpt[21]~75\ & VCC))
+-- \timer_cpt[22]~77\ = CARRY((timer_cpt(22) & !\timer_cpt[21]~75\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(22),
+	datad => VCC,
+	cin => \timer_cpt[21]~75\,
+	combout => \timer_cpt[22]~76_combout\,
+	cout => \timer_cpt[22]~77\);
+
+-- Location: FF_X55_Y42_N13
+\timer_cpt[22]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[22]~76_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(22));
+
+-- Location: LCCOMB_X55_Y42_N14
+\timer_cpt[23]~78\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[23]~78_combout\ = (timer_cpt(23) & (!\timer_cpt[22]~77\)) # (!timer_cpt(23) & ((\timer_cpt[22]~77\) # (GND)))
+-- \timer_cpt[23]~79\ = CARRY((!\timer_cpt[22]~77\) # (!timer_cpt(23)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(23),
+	datad => VCC,
+	cin => \timer_cpt[22]~77\,
+	combout => \timer_cpt[23]~78_combout\,
+	cout => \timer_cpt[23]~79\);
+
+-- Location: FF_X55_Y42_N15
+\timer_cpt[23]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[23]~78_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(23));
+
+-- Location: LCCOMB_X54_Y42_N14
+\Equal0~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~6_combout\ = (timer_cpt(23) & (timer_cpt(21) & (timer_cpt(20) & timer_cpt(22))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000000000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(23),
+	datab => timer_cpt(21),
+	datac => timer_cpt(20),
+	datad => timer_cpt(22),
+	combout => \Equal0~6_combout\);
+
+-- Location: LCCOMB_X54_Y42_N0
+\Equal0~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~5_combout\ = (!timer_cpt(18) & (timer_cpt(19) & (!timer_cpt(16) & timer_cpt(17))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000010000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(18),
+	datab => timer_cpt(19),
+	datac => timer_cpt(16),
+	datad => timer_cpt(17),
+	combout => \Equal0~5_combout\);
+
+-- Location: LCCOMB_X55_Y42_N16
+\timer_cpt[24]~80\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[24]~80_combout\ = (timer_cpt(24) & (\timer_cpt[23]~79\ $ (GND))) # (!timer_cpt(24) & (!\timer_cpt[23]~79\ & VCC))
+-- \timer_cpt[24]~81\ = CARRY((timer_cpt(24) & !\timer_cpt[23]~79\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(24),
+	datad => VCC,
+	cin => \timer_cpt[23]~79\,
+	combout => \timer_cpt[24]~80_combout\,
+	cout => \timer_cpt[24]~81\);
+
+-- Location: FF_X55_Y42_N17
+\timer_cpt[24]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[24]~80_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(24));
+
+-- Location: LCCOMB_X55_Y42_N18
+\timer_cpt[25]~82\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[25]~82_combout\ = (timer_cpt(25) & (!\timer_cpt[24]~81\)) # (!timer_cpt(25) & ((\timer_cpt[24]~81\) # (GND)))
+-- \timer_cpt[25]~83\ = CARRY((!\timer_cpt[24]~81\) # (!timer_cpt(25)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(25),
+	datad => VCC,
+	cin => \timer_cpt[24]~81\,
+	combout => \timer_cpt[25]~82_combout\,
+	cout => \timer_cpt[25]~83\);
+
+-- Location: FF_X55_Y42_N19
+\timer_cpt[25]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[25]~82_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(25));
+
+-- Location: LCCOMB_X55_Y42_N20
+\timer_cpt[26]~84\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[26]~84_combout\ = (timer_cpt(26) & (\timer_cpt[25]~83\ $ (GND))) # (!timer_cpt(26) & (!\timer_cpt[25]~83\ & VCC))
+-- \timer_cpt[26]~85\ = CARRY((timer_cpt(26) & !\timer_cpt[25]~83\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(26),
+	datad => VCC,
+	cin => \timer_cpt[25]~83\,
+	combout => \timer_cpt[26]~84_combout\,
+	cout => \timer_cpt[26]~85\);
+
+-- Location: FF_X55_Y42_N21
+\timer_cpt[26]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[26]~84_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(26));
+
+-- Location: LCCOMB_X55_Y42_N22
+\timer_cpt[27]~86\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[27]~86_combout\ = (timer_cpt(27) & (!\timer_cpt[26]~85\)) # (!timer_cpt(27) & ((\timer_cpt[26]~85\) # (GND)))
+-- \timer_cpt[27]~87\ = CARRY((!\timer_cpt[26]~85\) # (!timer_cpt(27)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(27),
+	datad => VCC,
+	cin => \timer_cpt[26]~85\,
+	combout => \timer_cpt[27]~86_combout\,
+	cout => \timer_cpt[27]~87\);
+
+-- Location: FF_X55_Y42_N23
+\timer_cpt[27]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[27]~86_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(27));
+
+-- Location: LCCOMB_X55_Y42_N24
+\timer_cpt[28]~88\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[28]~88_combout\ = (timer_cpt(28) & (\timer_cpt[27]~87\ $ (GND))) # (!timer_cpt(28) & (!\timer_cpt[27]~87\ & VCC))
+-- \timer_cpt[28]~89\ = CARRY((timer_cpt(28) & !\timer_cpt[27]~87\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(28),
+	datad => VCC,
+	cin => \timer_cpt[27]~87\,
+	combout => \timer_cpt[28]~88_combout\,
+	cout => \timer_cpt[28]~89\);
+
+-- Location: FF_X55_Y42_N25
+\timer_cpt[28]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[28]~88_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(28));
+
+-- Location: LCCOMB_X55_Y42_N26
+\timer_cpt[29]~90\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[29]~90_combout\ = (timer_cpt(29) & (!\timer_cpt[28]~89\)) # (!timer_cpt(29) & ((\timer_cpt[28]~89\) # (GND)))
+-- \timer_cpt[29]~91\ = CARRY((!\timer_cpt[28]~89\) # (!timer_cpt(29)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(29),
+	datad => VCC,
+	cin => \timer_cpt[28]~89\,
+	combout => \timer_cpt[29]~90_combout\,
+	cout => \timer_cpt[29]~91\);
+
+-- Location: FF_X55_Y42_N27
+\timer_cpt[29]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[29]~90_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(29));
+
+-- Location: LCCOMB_X54_Y42_N6
+\Equal0~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~8_combout\ = (!timer_cpt(29) & !timer_cpt(28))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000110011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(29),
+	datad => timer_cpt(28),
+	combout => \Equal0~8_combout\);
+
+-- Location: LCCOMB_X54_Y42_N28
+\Equal0~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~7_combout\ = (!timer_cpt(27) & (timer_cpt(25) & (!timer_cpt(26) & !timer_cpt(24))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000000100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(27),
+	datab => timer_cpt(25),
+	datac => timer_cpt(26),
+	datad => timer_cpt(24),
+	combout => \Equal0~7_combout\);
+
+-- Location: LCCOMB_X55_Y42_N28
+\timer_cpt[30]~92\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[30]~92_combout\ = (timer_cpt(30) & (\timer_cpt[29]~91\ $ (GND))) # (!timer_cpt(30) & (!\timer_cpt[29]~91\ & VCC))
+-- \timer_cpt[30]~93\ = CARRY((timer_cpt(30) & !\timer_cpt[29]~91\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_cpt(30),
+	datad => VCC,
+	cin => \timer_cpt[29]~91\,
+	combout => \timer_cpt[30]~92_combout\,
+	cout => \timer_cpt[30]~93\);
+
+-- Location: FF_X55_Y42_N29
+\timer_cpt[30]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[30]~92_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(30));
+
+-- Location: LCCOMB_X55_Y42_N30
+\timer_cpt[31]~94\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_cpt[31]~94_combout\ = timer_cpt(31) $ (\timer_cpt[30]~93\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(31),
+	cin => \timer_cpt[30]~93\,
+	combout => \timer_cpt[31]~94_combout\);
+
+-- Location: FF_X55_Y42_N31
+\timer_cpt[31]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_cpt[31]~94_combout\,
+	sclr => \mux_timer~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_cpt(31));
+
+-- Location: LCCOMB_X54_Y42_N12
+\Equal0~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~9_combout\ = (\Equal0~8_combout\ & (\Equal0~7_combout\ & (!timer_cpt(31) & !timer_cpt(30))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000001000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Equal0~8_combout\,
+	datab => \Equal0~7_combout\,
+	datac => timer_cpt(31),
+	datad => timer_cpt(30),
+	combout => \Equal0~9_combout\);
+
+-- Location: LCCOMB_X54_Y43_N12
+\Equal0~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~2_combout\ = (!timer_cpt(11) & (!timer_cpt(9) & (!timer_cpt(10) & !timer_cpt(8))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000000001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(11),
+	datab => timer_cpt(9),
+	datac => timer_cpt(10),
+	datad => timer_cpt(8),
+	combout => \Equal0~2_combout\);
+
+-- Location: LCCOMB_X54_Y43_N18
+\Equal0~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~1_combout\ = (timer_cpt(7) & (!timer_cpt(5) & (!timer_cpt(4) & !timer_cpt(6))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000000010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(7),
+	datab => timer_cpt(5),
+	datac => timer_cpt(4),
+	datad => timer_cpt(6),
+	combout => \Equal0~1_combout\);
+
+-- Location: LCCOMB_X54_Y43_N30
+\Equal0~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~3_combout\ = (timer_cpt(13) & (timer_cpt(14) & (timer_cpt(15) & timer_cpt(12))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000000000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(13),
+	datab => timer_cpt(14),
+	datac => timer_cpt(15),
+	datad => timer_cpt(12),
+	combout => \Equal0~3_combout\);
+
+-- Location: LCCOMB_X54_Y43_N28
+\Equal0~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~0_combout\ = (!timer_cpt(2) & (!timer_cpt(3) & (!timer_cpt(0) & !timer_cpt(1))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000000001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_cpt(2),
+	datab => timer_cpt(3),
+	datac => timer_cpt(0),
+	datad => timer_cpt(1),
+	combout => \Equal0~0_combout\);
+
+-- Location: LCCOMB_X54_Y43_N16
+\Equal0~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~4_combout\ = (\Equal0~2_combout\ & (\Equal0~1_combout\ & (\Equal0~3_combout\ & \Equal0~0_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000000000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Equal0~2_combout\,
+	datab => \Equal0~1_combout\,
+	datac => \Equal0~3_combout\,
+	datad => \Equal0~0_combout\,
+	combout => \Equal0~4_combout\);
+
+-- Location: LCCOMB_X54_Y43_N14
+\Equal0~10\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Equal0~10_combout\ = (\Equal0~6_combout\ & (\Equal0~5_combout\ & (\Equal0~9_combout\ & \Equal0~4_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000000000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Equal0~6_combout\,
+	datab => \Equal0~5_combout\,
+	datac => \Equal0~9_combout\,
+	datad => \Equal0~4_combout\,
+	combout => \Equal0~10_combout\);
+
+-- Location: LCCOMB_X52_Y43_N10
+\timer_sec[0]~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_sec[0]~8_combout\ = (\reset~input_o\) # ((\LessThan0~0_combout\ & \Equal0~10_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \LessThan0~0_combout\,
+	datac => \reset~input_o\,
+	datad => \Equal0~10_combout\,
+	combout => \timer_sec[0]~8_combout\);
+
+-- Location: FF_X52_Y43_N19
+\timer_sec[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_sec[0]~6_combout\,
+	sclr => \reset~input_o\,
+	ena => \timer_sec[0]~8_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_sec(0));
+
+-- Location: LCCOMB_X52_Y43_N20
+\timer_sec[1]~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_sec[1]~9_combout\ = (timer_sec(1) & (!\timer_sec[0]~7\)) # (!timer_sec(1) & ((\timer_sec[0]~7\) # (GND)))
+-- \timer_sec[1]~10\ = CARRY((!\timer_sec[0]~7\) # (!timer_sec(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_sec(1),
+	datad => VCC,
+	cin => \timer_sec[0]~7\,
+	combout => \timer_sec[1]~9_combout\,
+	cout => \timer_sec[1]~10\);
+
+-- Location: FF_X52_Y43_N21
+\timer_sec[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_sec[1]~9_combout\,
+	sclr => \reset~input_o\,
+	ena => \timer_sec[0]~8_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_sec(1));
+
+-- Location: LCCOMB_X52_Y43_N22
+\timer_sec[2]~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_sec[2]~11_combout\ = (timer_sec(2) & (\timer_sec[1]~10\ $ (GND))) # (!timer_sec(2) & (!\timer_sec[1]~10\ & VCC))
+-- \timer_sec[2]~12\ = CARRY((timer_sec(2) & !\timer_sec[1]~10\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_sec(2),
+	datad => VCC,
+	cin => \timer_sec[1]~10\,
+	combout => \timer_sec[2]~11_combout\,
+	cout => \timer_sec[2]~12\);
+
+-- Location: FF_X52_Y43_N23
+\timer_sec[2]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_sec[2]~11_combout\,
+	sclr => \reset~input_o\,
+	ena => \timer_sec[0]~8_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_sec(2));
+
+-- Location: LCCOMB_X52_Y43_N24
+\timer_sec[3]~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_sec[3]~13_combout\ = (timer_sec(3) & (!\timer_sec[2]~12\)) # (!timer_sec(3) & ((\timer_sec[2]~12\) # (GND)))
+-- \timer_sec[3]~14\ = CARRY((!\timer_sec[2]~12\) # (!timer_sec(3)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => timer_sec(3),
+	datad => VCC,
+	cin => \timer_sec[2]~12\,
+	combout => \timer_sec[3]~13_combout\,
+	cout => \timer_sec[3]~14\);
+
+-- Location: FF_X52_Y43_N25
+\timer_sec[3]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_sec[3]~13_combout\,
+	sclr => \reset~input_o\,
+	ena => \timer_sec[0]~8_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_sec(3));
+
+-- Location: LCCOMB_X52_Y43_N26
+\timer_sec[4]~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_sec[4]~15_combout\ = (timer_sec(4) & (\timer_sec[3]~14\ $ (GND))) # (!timer_sec(4) & (!\timer_sec[3]~14\ & VCC))
+-- \timer_sec[4]~16\ = CARRY((timer_sec(4) & !\timer_sec[3]~14\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_sec(4),
+	datad => VCC,
+	cin => \timer_sec[3]~14\,
+	combout => \timer_sec[4]~15_combout\,
+	cout => \timer_sec[4]~16\);
+
+-- Location: FF_X52_Y43_N27
+\timer_sec[4]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_sec[4]~15_combout\,
+	sclr => \reset~input_o\,
+	ena => \timer_sec[0]~8_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_sec(4));
+
+-- Location: LCCOMB_X52_Y43_N28
+\timer_sec[5]~17\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \timer_sec[5]~17_combout\ = \timer_sec[4]~16\ $ (timer_sec(5))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111111110000",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datad => timer_sec(5),
+	cin => \timer_sec[4]~16\,
+	combout => \timer_sec[5]~17_combout\);
+
+-- Location: FF_X52_Y43_N29
+\timer_sec[5]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \timer_sec[5]~17_combout\,
+	sclr => \reset~input_o\,
+	ena => \timer_sec[0]~8_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => timer_sec(5));
+
+-- Location: LCCOMB_X52_Y43_N12
+\LessThan0~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan0~0_combout\ = (((!timer_sec(3)) # (!timer_sec(2))) # (!timer_sec(5))) # (!timer_sec(4))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0111111111111111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => timer_sec(4),
+	datab => timer_sec(5),
+	datac => timer_sec(2),
+	datad => timer_sec(3),
+	combout => \LessThan0~0_combout\);
+
+-- Location: LCCOMB_X46_Y38_N8
+\muxposX[7]~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[7]~5_combout\ = (cptpos(3) & (cptpos(0) $ (((!cptpos(1) & cptpos(2)))))) # (!cptpos(3) & (cptpos(0) & ((cptpos(2)) # (!cptpos(1)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1101001010110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(3),
+	datab => cptpos(1),
+	datac => cptpos(0),
+	datad => cptpos(2),
+	combout => \muxposX[7]~5_combout\);
+
+-- Location: LCCOMB_X47_Y38_N24
+\muxposX[6]~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[6]~11_combout\ = (cptpos(0) & ((cptpos(1) $ (cptpos(3))))) # (!cptpos(0) & (((!cptpos(3))) # (!cptpos(2))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110001011111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(2),
+	datab => cptpos(1),
+	datac => cptpos(3),
+	datad => cptpos(0),
+	combout => \muxposX[6]~11_combout\);
+
+-- Location: LCCOMB_X47_Y38_N30
+\muxposX[5]~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[5]~6_combout\ = (cptpos(0) & (cptpos(1) $ (((cptpos(3)) # (!cptpos(2)))))) # (!cptpos(0) & (((cptpos(3)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0010110111001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(2),
+	datab => cptpos(3),
+	datac => cptpos(1),
+	datad => cptpos(0),
+	combout => \muxposX[5]~6_combout\);
+
+-- Location: LCCOMB_X46_Y38_N2
+\muxposX[4]~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[4]~7_combout\ = (cptpos(1) & (cptpos(3) $ (((!cptpos(0) & !cptpos(2)))))) # (!cptpos(1) & (((!cptpos(3) & !cptpos(2))) # (!cptpos(0))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000101110010111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(3),
+	datab => cptpos(1),
+	datac => cptpos(0),
+	datad => cptpos(2),
+	combout => \muxposX[4]~7_combout\);
+
+-- Location: LCCOMB_X46_Y38_N28
+\muxposX[3]~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[3]~8_combout\ = (cptpos(3) & ((cptpos(0) & (!cptpos(1))) # (!cptpos(0) & ((cptpos(2)))))) # (!cptpos(3) & ((cptpos(1) & (!cptpos(0))) # (!cptpos(1) & ((cptpos(2))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011111100100100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(3),
+	datab => cptpos(1),
+	datac => cptpos(0),
+	datad => cptpos(2),
+	combout => \muxposX[3]~8_combout\);
+
+-- Location: LCCOMB_X46_Y38_N0
+\muxposX[2]~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[2]~9_combout\ = (cptpos(1) & (cptpos(2) $ (((cptpos(0)) # (!cptpos(3)))))) # (!cptpos(1) & ((cptpos(3) & (cptpos(0) & cptpos(2))) # (!cptpos(3) & (!cptpos(0)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0010100111000101",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(3),
+	datab => cptpos(1),
+	datac => cptpos(0),
+	datad => cptpos(2),
+	combout => \muxposX[2]~9_combout\);
+
+-- Location: LCCOMB_X46_Y38_N30
+\muxposX[1]~10\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[1]~10_combout\ = (cptpos(3) & (((!cptpos(1) & !cptpos(0))) # (!cptpos(2)))) # (!cptpos(3) & ((cptpos(0) & (cptpos(1) & cptpos(2))) # (!cptpos(0) & ((!cptpos(2))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0100001010101111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(3),
+	datab => cptpos(1),
+	datac => cptpos(0),
+	datad => cptpos(2),
+	combout => \muxposX[1]~10_combout\);
+
+-- Location: LCCOMB_X46_Y38_N10
+\Add9~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~1_cout\ = CARRY(\muxposX[1]~10_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[1]~10_combout\,
+	datad => VCC,
+	cout => \Add9~1_cout\);
+
+-- Location: LCCOMB_X46_Y38_N12
+\Add9~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~2_combout\ = (\muxposX[2]~9_combout\ & (\Add9~1_cout\ & VCC)) # (!\muxposX[2]~9_combout\ & (!\Add9~1_cout\))
+-- \Add9~3\ = CARRY((!\muxposX[2]~9_combout\ & !\Add9~1_cout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100000011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposX[2]~9_combout\,
+	datad => VCC,
+	cin => \Add9~1_cout\,
+	combout => \Add9~2_combout\,
+	cout => \Add9~3\);
+
+-- Location: LCCOMB_X46_Y38_N14
+\Add9~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~4_combout\ = (\muxposX[3]~8_combout\ & ((GND) # (!\Add9~3\))) # (!\muxposX[3]~8_combout\ & (\Add9~3\ $ (GND)))
+-- \Add9~5\ = CARRY((\muxposX[3]~8_combout\) # (!\Add9~3\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110011001111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposX[3]~8_combout\,
+	datad => VCC,
+	cin => \Add9~3\,
+	combout => \Add9~4_combout\,
+	cout => \Add9~5\);
+
+-- Location: LCCOMB_X46_Y38_N16
+\Add9~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~6_combout\ = (\muxposX[4]~7_combout\ & (\Add9~5\ & VCC)) # (!\muxposX[4]~7_combout\ & (!\Add9~5\))
+-- \Add9~7\ = CARRY((!\muxposX[4]~7_combout\ & !\Add9~5\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100000011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposX[4]~7_combout\,
+	datad => VCC,
+	cin => \Add9~5\,
+	combout => \Add9~6_combout\,
+	cout => \Add9~7\);
+
+-- Location: LCCOMB_X46_Y38_N18
+\Add9~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~8_combout\ = (\muxposX[5]~6_combout\ & (\Add9~7\ $ (GND))) # (!\muxposX[5]~6_combout\ & (!\Add9~7\ & VCC))
+-- \Add9~9\ = CARRY((\muxposX[5]~6_combout\ & !\Add9~7\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[5]~6_combout\,
+	datad => VCC,
+	cin => \Add9~7\,
+	combout => \Add9~8_combout\,
+	cout => \Add9~9\);
+
+-- Location: LCCOMB_X46_Y38_N20
+\Add9~10\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~10_combout\ = (\muxposX[6]~11_combout\ & (!\Add9~9\)) # (!\muxposX[6]~11_combout\ & ((\Add9~9\) # (GND)))
+-- \Add9~11\ = CARRY((!\Add9~9\) # (!\muxposX[6]~11_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \muxposX[6]~11_combout\,
+	datad => VCC,
+	cin => \Add9~9\,
+	combout => \Add9~10_combout\,
+	cout => \Add9~11\);
+
+-- Location: LCCOMB_X46_Y38_N22
+\Add9~12\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~12_combout\ = (\muxposX[7]~5_combout\ & (\Add9~11\ $ (GND))) # (!\muxposX[7]~5_combout\ & (!\Add9~11\ & VCC))
+-- \Add9~13\ = CARRY((\muxposX[7]~5_combout\ & !\Add9~11\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[7]~5_combout\,
+	datad => VCC,
+	cin => \Add9~11\,
+	combout => \Add9~12_combout\,
+	cout => \Add9~13\);
+
+-- Location: LCCOMB_X46_Y38_N24
+\Add9~14\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~14_combout\ = (\muxposX[8]~4_combout\ & (!\Add9~13\)) # (!\muxposX[8]~4_combout\ & ((\Add9~13\) # (GND)))
+-- \Add9~15\ = CARRY((!\Add9~13\) # (!\muxposX[8]~4_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[8]~4_combout\,
+	datad => VCC,
+	cin => \Add9~13\,
+	combout => \Add9~14_combout\,
+	cout => \Add9~15\);
+
+-- Location: LCCOMB_X46_Y38_N26
+\Add9~16\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add9~16_combout\ = !\Add9~15\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111100001111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	cin => \Add9~15\,
+	combout => \Add9~16_combout\);
+
+-- Location: CLKCTRL_G13
+\UUT_accel|Selector6~0clkctrl\ : fiftyfivenm_clkctrl
+-- pragma translate_off
+GENERIC MAP (
+	clock_type => "global clock",
+	ena_register_mode => "none")
+-- pragma translate_on
+PORT MAP (
+	inclk => \UUT_accel|Selector6~0clkctrl_INCLK_bus\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	outclk => \UUT_accel|Selector6~0clkctrl_outclk\);
+
+-- Location: LCCOMB_X46_Y40_N0
+\UUT_accel|resX1[7]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resX1\(7) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[7]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(7)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|resX1\(7),
+	datac => \UUT_accel|iacc|result_reg[7]~reg0_q\,
+	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
+	combout => \UUT_accel|resX1\(7));
+
+-- Location: LCCOMB_X50_Y39_N28
+\UUT_accel|resX1[6]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resX1\(6) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[6]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(6)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111110000001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|resX1\(6),
+	datac => \UUT_accel|Selector6~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[6]~reg0_q\,
+	combout => \UUT_accel|resX1\(6));
+
+-- Location: LCCOMB_X50_Y39_N22
+\UUT_accel|resX1[5]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resX1\(5) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[5]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(5)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101000001010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resX1\(5),
+	datac => \UUT_accel|Selector6~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[5]~reg0_q\,
+	combout => \UUT_accel|resX1\(5));
+
+-- Location: LCCOMB_X50_Y39_N24
+\UUT_accel|resX1[4]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resX1\(4) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[4]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(4)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111110000001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \UUT_accel|resX1\(4),
+	datac => \UUT_accel|Selector6~0clkctrl_outclk\,
+	datad => \UUT_accel|iacc|result_reg[4]~reg0_q\,
+	combout => \UUT_accel|resX1\(4));
+
+-- Location: LCCOMB_X50_Y39_N30
+\UUT_accel|resX1[3]\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|resX1\(3) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[3]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(3)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000010101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resX1\(3),
+	datac => \UUT_accel|iacc|result_reg[3]~reg0_q\,
+	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
+	combout => \UUT_accel|resX1\(3));
+
+-- Location: LCCOMB_X50_Y39_N20
 \UUT_accel|resX1[2]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|resX1\(2) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[2]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|resX1\(2))))
@@ -8659,86 +8384,23 @@ PORT MAP (
 	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
 	combout => \UUT_accel|resX1\(2));
 
--- Location: LCCOMB_X44_Y34_N28
-\UUT_accel|iacc|result_mux[1]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|result_mux[1]~0_combout\ = (\UUT_accel|iacc|currentState.st31~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st31~q\ & ((\UUT_accel|iacc|result_reg[1]~reg0_q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100110011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \SPI_DI~input_o\,
-	datac => \UUT_accel|iacc|result_reg[1]~reg0_q\,
-	datad => \UUT_accel|iacc|currentState.st31~q\,
-	combout => \UUT_accel|iacc|result_mux[1]~0_combout\);
-
--- Location: FF_X44_Y34_N29
-\UUT_accel|iacc|result_reg[1]~reg0\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|result_mux[1]~0_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|result_reg[1]~reg0_q\);
-
--- Location: LCCOMB_X44_Y34_N6
+-- Location: LCCOMB_X49_Y39_N6
 \UUT_accel|resX1[1]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|resX1\(1) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[1]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(1)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111101000001010",
+	lut_mask => "1111000010101010",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	dataa => \UUT_accel|resX1\(1),
-	datac => \UUT_accel|Selector6~0clkctrl_outclk\,
-	datad => \UUT_accel|iacc|result_reg[1]~reg0_q\,
+	datac => \UUT_accel|iacc|result_reg[1]~reg0_q\,
+	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
 	combout => \UUT_accel|resX1\(1));
 
--- Location: LCCOMB_X46_Y34_N30
-\UUT_accel|iacc|result_mux[0]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|result_mux[0]~1_combout\ = (\UUT_accel|iacc|currentState.st33~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st33~q\ & ((\UUT_accel|iacc|result_reg[0]~reg0_q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010101011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \SPI_DI~input_o\,
-	datab => \UUT_accel|iacc|result_reg[0]~reg0_q\,
-	datad => \UUT_accel|iacc|currentState.st33~q\,
-	combout => \UUT_accel|iacc|result_mux[0]~1_combout\);
-
--- Location: FF_X45_Y34_N1
-\UUT_accel|iacc|result_reg[0]~reg0\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	asdata => \UUT_accel|iacc|result_mux[0]~1_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	sload => VCC,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|result_reg[0]~reg0_q\);
-
--- Location: LCCOMB_X45_Y34_N26
+-- Location: LCCOMB_X50_Y39_N26
 \UUT_accel|resX1[0]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|resX1\(0) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[0]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|resX1\(0)))
@@ -8754,10 +8416,10 @@ PORT MAP (
 	datad => \UUT_accel|Selector6~0clkctrl_outclk\,
 	combout => \UUT_accel|resX1\(0));
 
--- Location: LCCOMB_X45_Y34_N2
-\Add3~1\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N0
+\Add6~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add3~1_cout\ = CARRY(!\UUT_accel|resX1\(0))
+-- \Add6~1_cout\ = CARRY(!\UUT_accel|resX1\(0))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8767,13 +8429,13 @@ GENERIC MAP (
 PORT MAP (
 	dataa => \UUT_accel|resX1\(0),
 	datad => VCC,
-	cout => \Add3~1_cout\);
+	cout => \Add6~1_cout\);
 
--- Location: LCCOMB_X45_Y34_N4
-\Add3~2\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N2
+\Add6~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add3~2_combout\ = (\UUT_accel|resX1\(1) & ((\Add3~1_cout\) # (GND))) # (!\UUT_accel|resX1\(1) & (!\Add3~1_cout\))
--- \Add3~3\ = CARRY((\UUT_accel|resX1\(1)) # (!\Add3~1_cout\))
+-- \Add6~2_combout\ = (\UUT_accel|resX1\(1) & ((\Add6~1_cout\) # (GND))) # (!\UUT_accel|resX1\(1) & (!\Add6~1_cout\))
+-- \Add6~3\ = CARRY((\UUT_accel|resX1\(1)) # (!\Add6~1_cout\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8783,15 +8445,15 @@ GENERIC MAP (
 PORT MAP (
 	datab => \UUT_accel|resX1\(1),
 	datad => VCC,
-	cin => \Add3~1_cout\,
-	combout => \Add3~2_combout\,
-	cout => \Add3~3\);
+	cin => \Add6~1_cout\,
+	combout => \Add6~2_combout\,
+	cout => \Add6~3\);
 
--- Location: LCCOMB_X45_Y34_N6
-\Add3~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N4
+\Add6~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add3~4_combout\ = (\UUT_accel|resX1\(2) & (!\Add3~3\ & VCC)) # (!\UUT_accel|resX1\(2) & (\Add3~3\ $ (GND)))
--- \Add3~5\ = CARRY((!\UUT_accel|resX1\(2) & !\Add3~3\))
+-- \Add6~4_combout\ = (\UUT_accel|resX1\(2) & (!\Add6~3\ & VCC)) # (!\UUT_accel|resX1\(2) & (\Add6~3\ $ (GND)))
+-- \Add6~5\ = CARRY((!\UUT_accel|resX1\(2) & !\Add6~3\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8801,15 +8463,15 @@ GENERIC MAP (
 PORT MAP (
 	datab => \UUT_accel|resX1\(2),
 	datad => VCC,
-	cin => \Add3~3\,
-	combout => \Add3~4_combout\,
-	cout => \Add3~5\);
+	cin => \Add6~3\,
+	combout => \Add6~4_combout\,
+	cout => \Add6~5\);
 
--- Location: LCCOMB_X45_Y34_N8
-\Add3~6\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N6
+\Add6~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add3~6_combout\ = (\UUT_accel|resX1\(3) & ((\Add3~5\) # (GND))) # (!\UUT_accel|resX1\(3) & (!\Add3~5\))
--- \Add3~7\ = CARRY((\UUT_accel|resX1\(3)) # (!\Add3~5\))
+-- \Add6~6_combout\ = (\UUT_accel|resX1\(3) & ((\Add6~5\) # (GND))) # (!\UUT_accel|resX1\(3) & (!\Add6~5\))
+-- \Add6~7\ = CARRY((\UUT_accel|resX1\(3)) # (!\Add6~5\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8819,15 +8481,15 @@ GENERIC MAP (
 PORT MAP (
 	dataa => \UUT_accel|resX1\(3),
 	datad => VCC,
-	cin => \Add3~5\,
-	combout => \Add3~6_combout\,
-	cout => \Add3~7\);
+	cin => \Add6~5\,
+	combout => \Add6~6_combout\,
+	cout => \Add6~7\);
 
--- Location: LCCOMB_X45_Y34_N10
-\Add3~8\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N8
+\Add6~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add3~8_combout\ = (\UUT_accel|resX1\(4) & (!\Add3~7\ & VCC)) # (!\UUT_accel|resX1\(4) & (\Add3~7\ $ (GND)))
--- \Add3~9\ = CARRY((!\UUT_accel|resX1\(4) & !\Add3~7\))
+-- \Add6~8_combout\ = (\UUT_accel|resX1\(4) & (!\Add6~7\ & VCC)) # (!\UUT_accel|resX1\(4) & (\Add6~7\ $ (GND)))
+-- \Add6~9\ = CARRY((!\UUT_accel|resX1\(4) & !\Add6~7\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8837,15 +8499,15 @@ GENERIC MAP (
 PORT MAP (
 	datab => \UUT_accel|resX1\(4),
 	datad => VCC,
-	cin => \Add3~7\,
-	combout => \Add3~8_combout\,
-	cout => \Add3~9\);
+	cin => \Add6~7\,
+	combout => \Add6~8_combout\,
+	cout => \Add6~9\);
 
--- Location: LCCOMB_X45_Y34_N12
-\Add3~10\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N10
+\Add6~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add3~10_combout\ = (\UUT_accel|resX1\(5) & ((\Add3~9\) # (GND))) # (!\UUT_accel|resX1\(5) & (!\Add3~9\))
--- \Add3~11\ = CARRY((\UUT_accel|resX1\(5)) # (!\Add3~9\))
+-- \Add6~10_combout\ = (\UUT_accel|resX1\(5) & ((\Add6~9\) # (GND))) # (!\UUT_accel|resX1\(5) & (!\Add6~9\))
+-- \Add6~11\ = CARRY((\UUT_accel|resX1\(5)) # (!\Add6~9\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -8855,140 +8517,47 @@ GENERIC MAP (
 PORT MAP (
 	dataa => \UUT_accel|resX1\(5),
 	datad => VCC,
-	cin => \Add3~9\,
-	combout => \Add3~10_combout\,
-	cout => \Add3~11\);
+	cin => \Add6~9\,
+	combout => \Add6~10_combout\,
+	cout => \Add6~11\);
 
--- Location: LCCOMB_X46_Y35_N8
-\Equal36~0\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N12
+\Add6~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Equal36~0_combout\ = \iCtlVga|beamX\(4) $ (\Add3~8_combout\)
+-- \Add6~12_combout\ = (\UUT_accel|resX1\(6) & (!\Add6~11\ & VCC)) # (!\UUT_accel|resX1\(6) & (\Add6~11\ $ (GND)))
+-- \Add6~13\ = CARRY((!\UUT_accel|resX1\(6) & !\Add6~11\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101001011010",
-	sum_lutc_input => "datac")
+	lut_mask => "0011110000000011",
+	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamX\(4),
-	datac => \Add3~8_combout\,
-	combout => \Equal36~0_combout\);
+	datab => \UUT_accel|resX1\(6),
+	datad => VCC,
+	cin => \Add6~11\,
+	combout => \Add6~12_combout\,
+	cout => \Add6~13\);
 
--- Location: LCCOMB_X46_Y35_N2
-\gin~10\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N14
+\Add6~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~10_combout\ = (\iCtlVga|beamX\(3) & (\Add3~6_combout\ & (\iCtlVga|beamX\(2) $ (!\Add3~4_combout\)))) # (!\iCtlVga|beamX\(3) & (!\Add3~6_combout\ & (\iCtlVga|beamX\(2) $ (!\Add3~4_combout\))))
+-- \Add6~14_combout\ = (\UUT_accel|resX1\(7) & ((\Add6~13\) # (GND))) # (!\UUT_accel|resX1\(7) & (!\Add6~13\))
+-- \Add6~15\ = CARRY((\UUT_accel|resX1\(7)) # (!\Add6~13\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1000001001000001",
-	sum_lutc_input => "datac")
+	lut_mask => "1010010110101111",
+	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamX\(3),
-	datab => \iCtlVga|beamX\(2),
-	datac => \Add3~4_combout\,
-	datad => \Add3~6_combout\,
-	combout => \gin~10_combout\);
+	dataa => \UUT_accel|resX1\(7),
+	datad => VCC,
+	cin => \Add6~13\,
+	combout => \Add6~14_combout\,
+	cout => \Add6~15\);
 
--- Location: LCCOMB_X46_Y35_N10
-\gin~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \gin~11_combout\ = (!\Equal36~0_combout\ & (\gin~10_combout\ & (\iCtlVga|beamX\(5) $ (!\Add3~10_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000100100000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(5),
-	datab => \Add3~10_combout\,
-	datac => \Equal36~0_combout\,
-	datad => \gin~10_combout\,
-	combout => \gin~11_combout\);
-
--- Location: IOIBUF_X49_Y54_N29
-\shoot~input\ : fiftyfivenm_io_ibuf
--- pragma translate_off
-GENERIC MAP (
-	bus_hold => "false",
-	listen_to_nsleep_signal => "false",
-	simulate_z_as => "z")
--- pragma translate_on
-PORT MAP (
-	i => ww_shoot,
-	o => \shoot~input_o\);
-
--- Location: LCCOMB_X46_Y38_N4
-\iCtlVga|greenComb[0]~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|greenComb[0]~0_combout\ = (!\shoot~input_o\ & (\iCtlVga|beamY\(7) & (\iCtlVga|beamY\(6) & !\iCtlVga|beamY\(9))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \shoot~input_o\,
-	datab => \iCtlVga|beamY\(7),
-	datac => \iCtlVga|beamY\(6),
-	datad => \iCtlVga|beamY\(9),
-	combout => \iCtlVga|greenComb[0]~0_combout\);
-
--- Location: LCCOMB_X45_Y38_N30
-\iCtlVga|greenComb[0]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|greenComb[0]~1_combout\ = (\iCtlVga|beamY\(4)) # ((\iCtlVga|beamY\(5) & ((\iCtlVga|beamY\(0)) # (\iCtlVga|beamY\(1)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(0),
-	datab => \iCtlVga|beamY\(1),
-	datac => \iCtlVga|beamY\(4),
-	datad => \iCtlVga|beamY\(5),
-	combout => \iCtlVga|greenComb[0]~1_combout\);
-
--- Location: LCCOMB_X45_Y38_N8
-\iCtlVga|greenComb[0]~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|greenComb[0]~2_combout\ = (\iCtlVga|greenComb[0]~1_combout\ & (((!\iCtlVga|beamY\(5))))) # (!\iCtlVga|greenComb[0]~1_combout\ & ((\iCtlVga|beamY\(2) & (\iCtlVga|beamY\(3) & !\iCtlVga|beamY\(5))) # (!\iCtlVga|beamY\(2) & (!\iCtlVga|beamY\(3) & 
--- \iCtlVga|beamY\(5)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000111101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|greenComb[0]~1_combout\,
-	datab => \iCtlVga|beamY\(2),
-	datac => \iCtlVga|beamY\(3),
-	datad => \iCtlVga|beamY\(5),
-	combout => \iCtlVga|greenComb[0]~2_combout\);
-
--- Location: LCCOMB_X46_Y35_N28
-\iCtlVga|greenComb[0]~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|greenComb[0]~3_combout\ = (\iCtlVga|beamY\(8) & (\iCtlVga|greenComb[0]~0_combout\ & \iCtlVga|greenComb[0]~2_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1000100000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(8),
-	datab => \iCtlVga|greenComb[0]~0_combout\,
-	datad => \iCtlVga|greenComb[0]~2_combout\,
-	combout => \iCtlVga|greenComb[0]~3_combout\);
-
--- Location: CLKCTRL_G13
+-- Location: CLKCTRL_G10
 \UUT_accel|Selector8~0clkctrl\ : fiftyfivenm_clkctrl
 -- pragma translate_off
 GENERIC MAP (
@@ -9001,173 +8570,27 @@ PORT MAP (
 	devpor => ww_devpor,
 	outclk => \UUT_accel|Selector8~0clkctrl_outclk\);
 
--- Location: LCCOMB_X43_Y34_N28
-\UUT_accel|resX2[1]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resX2\(1) = (GLOBAL(\UUT_accel|Selector8~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[1]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector8~0clkctrl_outclk\) & (\UUT_accel|resX2\(1)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resX2\(1),
-	datac => \UUT_accel|iacc|result_reg[1]~reg0_q\,
-	datad => \UUT_accel|Selector8~0clkctrl_outclk\,
-	combout => \UUT_accel|resX2\(1));
-
--- Location: LCCOMB_X45_Y35_N28
+-- Location: LCCOMB_X49_Y39_N16
 \UUT_accel|resX2[0]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|resX2\(0) = (GLOBAL(\UUT_accel|Selector8~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[0]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector8~0clkctrl_outclk\) & ((\UUT_accel|resX2\(0))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100110011110000",
+	lut_mask => "1010101011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|iacc|result_reg[0]~reg0_q\,
-	datac => \UUT_accel|resX2\(0),
+	dataa => \UUT_accel|iacc|result_reg[0]~reg0_q\,
+	datab => \UUT_accel|resX2\(0),
 	datad => \UUT_accel|Selector8~0clkctrl_outclk\,
 	combout => \UUT_accel|resX2\(0));
 
--- Location: LCCOMB_X45_Y37_N22
-\UUT_accel|iacc|result_mux[7]~2\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y39_N16
+\Add6~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|result_mux[7]~2_combout\ = (\UUT_accel|iacc|currentState.st19~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st19~q\ & ((\UUT_accel|iacc|result_reg[7]~reg0_q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100110011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \SPI_DI~input_o\,
-	datac => \UUT_accel|iacc|result_reg[7]~reg0_q\,
-	datad => \UUT_accel|iacc|currentState.st19~q\,
-	combout => \UUT_accel|iacc|result_mux[7]~2_combout\);
-
--- Location: FF_X45_Y37_N23
-\UUT_accel|iacc|result_reg[7]~reg0\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|result_mux[7]~2_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|result_reg[7]~reg0_q\);
-
--- Location: LCCOMB_X45_Y37_N20
-\UUT_accel|resX1[7]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resX1\(7) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[7]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|resX1\(7))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010111110100000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|result_reg[7]~reg0_q\,
-	datac => \UUT_accel|Selector6~0clkctrl_outclk\,
-	datad => \UUT_accel|resX1\(7),
-	combout => \UUT_accel|resX1\(7));
-
--- Location: LCCOMB_X44_Y37_N22
-\UUT_accel|iacc|result_mux[6]~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|result_mux[6]~3_combout\ = (\UUT_accel|iacc|currentState.st21~q\ & (\SPI_DI~input_o\)) # (!\UUT_accel|iacc|currentState.st21~q\ & ((\UUT_accel|iacc|result_reg[6]~reg0_q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010101011110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \SPI_DI~input_o\,
-	datac => \UUT_accel|iacc|result_reg[6]~reg0_q\,
-	datad => \UUT_accel|iacc|currentState.st21~q\,
-	combout => \UUT_accel|iacc|result_mux[6]~3_combout\);
-
--- Location: FF_X44_Y37_N23
-\UUT_accel|iacc|result_reg[6]~reg0\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|iacc|result_mux[6]~3_combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|result_reg[6]~reg0_q\);
-
--- Location: LCCOMB_X44_Y37_N28
-\UUT_accel|resX1[6]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resX1\(6) = (GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[6]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector6~0clkctrl_outclk\) & ((\UUT_accel|resX1\(6))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010111110100000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|result_reg[6]~reg0_q\,
-	datac => \UUT_accel|Selector6~0clkctrl_outclk\,
-	datad => \UUT_accel|resX1\(6),
-	combout => \UUT_accel|resX1\(6));
-
--- Location: LCCOMB_X45_Y34_N14
-\Add3~12\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add3~12_combout\ = (\UUT_accel|resX1\(6) & (!\Add3~11\ & VCC)) # (!\UUT_accel|resX1\(6) & (\Add3~11\ $ (GND)))
--- \Add3~13\ = CARRY((!\UUT_accel|resX1\(6) & !\Add3~11\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011110000000011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resX1\(6),
-	datad => VCC,
-	cin => \Add3~11\,
-	combout => \Add3~12_combout\,
-	cout => \Add3~13\);
-
--- Location: LCCOMB_X45_Y34_N16
-\Add3~14\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add3~14_combout\ = (\UUT_accel|resX1\(7) & ((\Add3~13\) # (GND))) # (!\UUT_accel|resX1\(7) & (!\Add3~13\))
--- \Add3~15\ = CARRY((\UUT_accel|resX1\(7)) # (!\Add3~13\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1100001111001111",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resX1\(7),
-	datad => VCC,
-	cin => \Add3~13\,
-	combout => \Add3~14_combout\,
-	cout => \Add3~15\);
-
--- Location: LCCOMB_X45_Y34_N18
-\Add3~16\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add3~16_combout\ = (\UUT_accel|resX2\(0) & (!\Add3~15\ & VCC)) # (!\UUT_accel|resX2\(0) & (\Add3~15\ $ (GND)))
--- \Add3~17\ = CARRY((!\UUT_accel|resX2\(0) & !\Add3~15\))
+-- \Add6~16_combout\ = (\UUT_accel|resX2\(0) & (!\Add6~15\ & VCC)) # (!\UUT_accel|resX2\(0) & (\Add6~15\ $ (GND)))
+-- \Add6~17\ = CARRY((!\UUT_accel|resX2\(0) & !\Add6~15\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9177,14 +8600,30 @@ GENERIC MAP (
 PORT MAP (
 	dataa => \UUT_accel|resX2\(0),
 	datad => VCC,
-	cin => \Add3~15\,
-	combout => \Add3~16_combout\,
-	cout => \Add3~17\);
+	cin => \Add6~15\,
+	combout => \Add6~16_combout\,
+	cout => \Add6~17\);
 
--- Location: LCCOMB_X45_Y34_N20
-\Add3~18\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y39_N24
+\UUT_accel|resX2[1]\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add3~18_combout\ = \Add3~17\ $ (!\UUT_accel|resX2\(1))
+-- \UUT_accel|resX2\(1) = (GLOBAL(\UUT_accel|Selector8~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[1]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector8~0clkctrl_outclk\) & ((\UUT_accel|resX2\(1))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010101011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|result_reg[1]~reg0_q\,
+	datab => \UUT_accel|resX2\(1),
+	datad => \UUT_accel|Selector8~0clkctrl_outclk\,
+	combout => \UUT_accel|resX2\(1));
+
+-- Location: LCCOMB_X50_Y39_N18
+\Add6~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add6~18_combout\ = \Add6~17\ $ (!\UUT_accel|resX2\(1))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9193,28 +8632,1997 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	datad => \UUT_accel|resX2\(1),
-	cin => \Add3~17\,
-	combout => \Add3~18_combout\);
+	cin => \Add6~17\,
+	combout => \Add6~18_combout\);
 
--- Location: LCCOMB_X45_Y34_N0
-\Add4~1\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y39_N28
+\Add7~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add4~1_combout\ = (\Add3~12_combout\ & \Add3~14_combout\)
+-- \Add7~2_combout\ = \Add6~18_combout\ $ (((\Add6~16_combout\) # ((\Add6~14_combout\ & \Add6~12_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100110000000000",
+	lut_mask => "0001001111101100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~12_combout\,
-	datad => \Add3~14_combout\,
-	combout => \Add4~1_combout\);
+	dataa => \Add6~14_combout\,
+	datab => \Add6~16_combout\,
+	datac => \Add6~12_combout\,
+	datad => \Add6~18_combout\,
+	combout => \Add7~2_combout\);
 
--- Location: LCCOMB_X47_Y34_N28
-\gin~7\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y39_N30
+\Add7~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~7_combout\ = (\UUT_accel|resX1\(0) & (\iCtlVga|beamX\(0) & (\iCtlVga|beamX\(1) $ (!\Add3~2_combout\)))) # (!\UUT_accel|resX1\(0) & (!\iCtlVga|beamX\(0) & (\iCtlVga|beamX\(1) $ (!\Add3~2_combout\))))
+-- \Add7~3_combout\ = \Add6~16_combout\ $ (((\Add6~12_combout\ & \Add6~14_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \Add6~12_combout\,
+	datac => \Add6~16_combout\,
+	datad => \Add6~14_combout\,
+	combout => \Add7~3_combout\);
+
+-- Location: LCCOMB_X47_Y39_N28
+\Add7~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add7~4_combout\ = \Add6~12_combout\ $ (\Add6~14_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111111110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \Add6~12_combout\,
+	datad => \Add6~14_combout\,
+	combout => \Add7~4_combout\);
+
+-- Location: LCCOMB_X44_Y38_N24
+\muxposX[0]~12\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[0]~12_combout\ = (cptpos(3) & (((cptpos(1) & cptpos(0))) # (!cptpos(2)))) # (!cptpos(3) & (cptpos(1) $ (((cptpos(0)) # (cptpos(2))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000010111110110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(1),
+	datab => cptpos(0),
+	datac => cptpos(3),
+	datad => cptpos(2),
+	combout => \muxposX[0]~12_combout\);
+
+-- Location: LCCOMB_X47_Y39_N4
+\LessThan2~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~1_cout\ = CARRY((\UUT_accel|resX1\(0) & !\muxposX[0]~12_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000100010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resX1\(0),
+	datab => \muxposX[0]~12_combout\,
+	datad => VCC,
+	cout => \LessThan2~1_cout\);
+
+-- Location: LCCOMB_X47_Y39_N6
+\LessThan2~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~3_cout\ = CARRY((\muxposX[1]~10_combout\ & (!\Add6~2_combout\ & !\LessThan2~1_cout\)) # (!\muxposX[1]~10_combout\ & ((!\LessThan2~1_cout\) # (!\Add6~2_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[1]~10_combout\,
+	datab => \Add6~2_combout\,
+	datad => VCC,
+	cin => \LessThan2~1_cout\,
+	cout => \LessThan2~3_cout\);
+
+-- Location: LCCOMB_X47_Y39_N8
+\LessThan2~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~5_cout\ = CARRY((\Add9~2_combout\ & (\Add6~4_combout\ & !\LessThan2~3_cout\)) # (!\Add9~2_combout\ & ((\Add6~4_combout\) # (!\LessThan2~3_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~2_combout\,
+	datab => \Add6~4_combout\,
+	datad => VCC,
+	cin => \LessThan2~3_cout\,
+	cout => \LessThan2~5_cout\);
+
+-- Location: LCCOMB_X47_Y39_N10
+\LessThan2~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~7_cout\ = CARRY((\Add9~4_combout\ & ((!\LessThan2~5_cout\) # (!\Add6~6_combout\))) # (!\Add9~4_combout\ & (!\Add6~6_combout\ & !\LessThan2~5_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~4_combout\,
+	datab => \Add6~6_combout\,
+	datad => VCC,
+	cin => \LessThan2~5_cout\,
+	cout => \LessThan2~7_cout\);
+
+-- Location: LCCOMB_X47_Y39_N12
+\LessThan2~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~9_cout\ = CARRY((\Add6~8_combout\ & ((!\LessThan2~7_cout\) # (!\Add9~6_combout\))) # (!\Add6~8_combout\ & (!\Add9~6_combout\ & !\LessThan2~7_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add6~8_combout\,
+	datab => \Add9~6_combout\,
+	datad => VCC,
+	cin => \LessThan2~7_cout\,
+	cout => \LessThan2~9_cout\);
+
+-- Location: LCCOMB_X47_Y39_N14
+\LessThan2~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~11_cout\ = CARRY((\Add6~10_combout\ & (\Add9~8_combout\ & !\LessThan2~9_cout\)) # (!\Add6~10_combout\ & ((\Add9~8_combout\) # (!\LessThan2~9_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add6~10_combout\,
+	datab => \Add9~8_combout\,
+	datad => VCC,
+	cin => \LessThan2~9_cout\,
+	cout => \LessThan2~11_cout\);
+
+-- Location: LCCOMB_X47_Y39_N16
+\LessThan2~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~13_cout\ = CARRY((\Add9~10_combout\ & (!\Add6~12_combout\ & !\LessThan2~11_cout\)) # (!\Add9~10_combout\ & ((!\LessThan2~11_cout\) # (!\Add6~12_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~10_combout\,
+	datab => \Add6~12_combout\,
+	datad => VCC,
+	cin => \LessThan2~11_cout\,
+	cout => \LessThan2~13_cout\);
+
+-- Location: LCCOMB_X47_Y39_N18
+\LessThan2~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~15_cout\ = CARRY((\Add7~4_combout\ & (\Add9~12_combout\ & !\LessThan2~13_cout\)) # (!\Add7~4_combout\ & ((\Add9~12_combout\) # (!\LessThan2~13_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add7~4_combout\,
+	datab => \Add9~12_combout\,
+	datad => VCC,
+	cin => \LessThan2~13_cout\,
+	cout => \LessThan2~15_cout\);
+
+-- Location: LCCOMB_X47_Y39_N20
+\LessThan2~17\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~17_cout\ = CARRY((\Add9~14_combout\ & (!\Add7~3_combout\ & !\LessThan2~15_cout\)) # (!\Add9~14_combout\ & ((!\LessThan2~15_cout\) # (!\Add7~3_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~14_combout\,
+	datab => \Add7~3_combout\,
+	datad => VCC,
+	cin => \LessThan2~15_cout\,
+	cout => \LessThan2~17_cout\);
+
+-- Location: LCCOMB_X47_Y39_N22
+\LessThan2~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan2~18_combout\ = (\Add9~16_combout\ & (\LessThan2~17_cout\ & \Add7~2_combout\)) # (!\Add9~16_combout\ & ((\LessThan2~17_cout\) # (\Add7~2_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111010101010000",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~16_combout\,
+	datad => \Add7~2_combout\,
+	cin => \LessThan2~17_cout\,
+	combout => \LessThan2~18_combout\);
+
+-- Location: LCCOMB_X46_Y39_N30
+\mux~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \mux~1_combout\ = (\mux~0_combout\) # ((\LessThan4~18_combout\) # ((\LessThan2~18_combout\) # (!\LessThan0~0_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111101111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \mux~0_combout\,
+	datab => \LessThan4~18_combout\,
+	datac => \LessThan0~0_combout\,
+	datad => \LessThan2~18_combout\,
+	combout => \mux~1_combout\);
+
+-- Location: LCCOMB_X44_Y39_N14
+\LessThan1~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~1_cout\ = CARRY((!\UUT_accel|resX1\(0) & \muxposX[0]~12_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001000100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resX1\(0),
+	datab => \muxposX[0]~12_combout\,
+	datad => VCC,
+	cout => \LessThan1~1_cout\);
+
+-- Location: LCCOMB_X44_Y39_N16
+\LessThan1~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~3_cout\ = CARRY((\muxposX[1]~10_combout\ & (\Add6~2_combout\ & !\LessThan1~1_cout\)) # (!\muxposX[1]~10_combout\ & ((\Add6~2_combout\) # (!\LessThan1~1_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[1]~10_combout\,
+	datab => \Add6~2_combout\,
+	datad => VCC,
+	cin => \LessThan1~1_cout\,
+	cout => \LessThan1~3_cout\);
+
+-- Location: LCCOMB_X44_Y39_N18
+\LessThan1~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~5_cout\ = CARRY((\muxposX[2]~9_combout\ & ((!\LessThan1~3_cout\) # (!\Add6~4_combout\))) # (!\muxposX[2]~9_combout\ & (!\Add6~4_combout\ & !\LessThan1~3_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[2]~9_combout\,
+	datab => \Add6~4_combout\,
+	datad => VCC,
+	cin => \LessThan1~3_cout\,
+	cout => \LessThan1~5_cout\);
+
+-- Location: LCCOMB_X44_Y39_N20
+\LessThan1~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~7_cout\ = CARRY((\muxposX[3]~8_combout\ & (\Add6~6_combout\ & !\LessThan1~5_cout\)) # (!\muxposX[3]~8_combout\ & ((\Add6~6_combout\) # (!\LessThan1~5_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[3]~8_combout\,
+	datab => \Add6~6_combout\,
+	datad => VCC,
+	cin => \LessThan1~5_cout\,
+	cout => \LessThan1~7_cout\);
+
+-- Location: LCCOMB_X44_Y39_N22
+\LessThan1~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~9_cout\ = CARRY((\muxposX[4]~7_combout\ & ((!\LessThan1~7_cout\) # (!\Add6~8_combout\))) # (!\muxposX[4]~7_combout\ & (!\Add6~8_combout\ & !\LessThan1~7_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[4]~7_combout\,
+	datab => \Add6~8_combout\,
+	datad => VCC,
+	cin => \LessThan1~7_cout\,
+	cout => \LessThan1~9_cout\);
+
+-- Location: LCCOMB_X44_Y39_N24
+\LessThan1~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~11_cout\ = CARRY((\Add6~10_combout\ & ((!\LessThan1~9_cout\) # (!\muxposX[5]~6_combout\))) # (!\Add6~10_combout\ & (!\muxposX[5]~6_combout\ & !\LessThan1~9_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add6~10_combout\,
+	datab => \muxposX[5]~6_combout\,
+	datad => VCC,
+	cin => \LessThan1~9_cout\,
+	cout => \LessThan1~11_cout\);
+
+-- Location: LCCOMB_X44_Y39_N26
+\LessThan1~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~13_cout\ = CARRY((\muxposX[6]~11_combout\ & ((\Add6~12_combout\) # (!\LessThan1~11_cout\))) # (!\muxposX[6]~11_combout\ & (\Add6~12_combout\ & !\LessThan1~11_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010001110",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[6]~11_combout\,
+	datab => \Add6~12_combout\,
+	datad => VCC,
+	cin => \LessThan1~11_cout\,
+	cout => \LessThan1~13_cout\);
+
+-- Location: LCCOMB_X44_Y39_N28
+\LessThan1~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~15_cout\ = CARRY((\Add7~4_combout\ & ((!\LessThan1~13_cout\) # (!\muxposX[7]~5_combout\))) # (!\Add7~4_combout\ & (!\muxposX[7]~5_combout\ & !\LessThan1~13_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add7~4_combout\,
+	datab => \muxposX[7]~5_combout\,
+	datad => VCC,
+	cin => \LessThan1~13_cout\,
+	cout => \LessThan1~15_cout\);
+
+-- Location: LCCOMB_X44_Y39_N30
+\LessThan1~16\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~16_combout\ = (\muxposX[8]~4_combout\ & ((\Add7~3_combout\) # (!\LessThan1~15_cout\))) # (!\muxposX[8]~4_combout\ & (!\LessThan1~15_cout\ & \Add7~3_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010111100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[8]~4_combout\,
+	datad => \Add7~3_combout\,
+	cin => \LessThan1~15_cout\,
+	combout => \LessThan1~16_combout\);
+
+-- Location: LCCOMB_X45_Y39_N28
+\LessThan1~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan1~18_combout\ = (!\Add7~2_combout\ & \LessThan1~16_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011001100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \Add7~2_combout\,
+	datad => \LessThan1~16_combout\,
+	combout => \LessThan1~18_combout\);
+
+-- Location: LCCOMB_X46_Y39_N8
+\cptpos[1]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \cptpos[1]~0_combout\ = (\reset~input_o\) # ((!\LessThan3~20_combout\ & (!\mux~1_combout\ & !\LessThan1~18_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100110011001101",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \LessThan3~20_combout\,
+	datab => \reset~input_o\,
+	datac => \mux~1_combout\,
+	datad => \LessThan1~18_combout\,
+	combout => \cptpos[1]~0_combout\);
+
+-- Location: FF_X45_Y38_N1
+\cptpos[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \mux[0]~6_combout\,
+	sload => VCC,
+	ena => \cptpos[1]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => cptpos(0));
+
+-- Location: LCCOMB_X46_Y38_N4
+\Add4~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add4~0_combout\ = cptpos(0) $ (cptpos(1))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(0),
+	datac => cptpos(1),
+	combout => \Add4~0_combout\);
+
+-- Location: FF_X46_Y38_N5
+\cptpos[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \Add4~0_combout\,
+	sclr => \reset~input_o\,
+	ena => \cptpos[1]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => cptpos(1));
+
+-- Location: LCCOMB_X47_Y38_N28
+\mux[2]~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \mux[2]~5_combout\ = (!\reset~input_o\ & (cptpos(2) $ (((cptpos(1) & cptpos(0))))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0001010001010000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \reset~input_o\,
+	datab => cptpos(1),
+	datac => cptpos(2),
+	datad => cptpos(0),
+	combout => \mux[2]~5_combout\);
+
+-- Location: FF_X47_Y38_N29
+\cptpos[2]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \mux[2]~5_combout\,
+	ena => \cptpos[1]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => cptpos(2));
+
+-- Location: LCCOMB_X47_Y38_N2
+\muxposX[8]~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \muxposX[8]~4_combout\ = (cptpos(2) & ((cptpos(0)) # ((cptpos(1) & cptpos(3))))) # (!cptpos(2) & (cptpos(0) & (cptpos(1) $ (cptpos(3)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1011111010000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => cptpos(2),
+	datab => cptpos(1),
+	datac => cptpos(3),
+	datad => cptpos(0),
+	combout => \muxposX[8]~4_combout\);
+
+-- Location: FF_X50_Y36_N21
+\iCtlVga|beamX[7]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamX[7]~20_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(7));
+
+-- Location: FF_X50_Y36_N19
+\iCtlVga|beamX[6]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamX[6]~18_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(6));
+
+-- Location: FF_X50_Y36_N17
+\iCtlVga|beamX[5]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamX[5]~16_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(5));
+
+-- Location: LCCOMB_X50_Y36_N4
+\iCtlVga|beamX[4]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamX[4]~feeder_combout\ = \iCtlVga|beamX[4]~14_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \iCtlVga|beamX[4]~14_combout\,
+	combout => \iCtlVga|beamX[4]~feeder_combout\);
+
+-- Location: FF_X50_Y36_N5
+\iCtlVga|beamX[4]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamX[4]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(4));
+
+-- Location: LCCOMB_X50_Y36_N26
+\iCtlVga|beamX[3]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamX[3]~feeder_combout\ = \iCtlVga|beamX[3]~12_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|beamX[3]~12_combout\,
+	combout => \iCtlVga|beamX[3]~feeder_combout\);
+
+-- Location: FF_X50_Y36_N27
+\iCtlVga|beamX[3]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamX[3]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(3));
+
+-- Location: LCCOMB_X50_Y36_N0
+\iCtlVga|beamX[2]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamX[2]~feeder_combout\ = \iCtlVga|beamX[2]~10_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|beamX[2]~10_combout\,
+	combout => \iCtlVga|beamX[2]~feeder_combout\);
+
+-- Location: FF_X50_Y36_N1
+\iCtlVga|beamX[2]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamX[2]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(2));
+
+-- Location: LCCOMB_X49_Y38_N22
+\iCtlVga|beamX[1]~26\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamX[1]~26_combout\ = !\iCtlVga|cpth\(1)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000011111111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|cpth\(1),
+	combout => \iCtlVga|beamX[1]~26_combout\);
+
+-- Location: FF_X49_Y38_N3
+\iCtlVga|beamX[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \iCtlVga|beamX[1]~26_combout\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(1));
+
+-- Location: FF_X49_Y38_N29
+\iCtlVga|beamX[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \iCtlVga|cpth\(0),
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamX\(0));
+
+-- Location: LCCOMB_X47_Y38_N4
+\LessThan5~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~1_cout\ = CARRY((\muxposX[0]~12_combout\ & !\iCtlVga|beamX\(0)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000100010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[0]~12_combout\,
+	datab => \iCtlVga|beamX\(0),
+	datad => VCC,
+	cout => \LessThan5~1_cout\);
+
+-- Location: LCCOMB_X47_Y38_N6
+\LessThan5~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~3_cout\ = CARRY((\iCtlVga|beamX\(1) & ((!\LessThan5~1_cout\) # (!\muxposX[1]~10_combout\))) # (!\iCtlVga|beamX\(1) & (!\muxposX[1]~10_combout\ & !\LessThan5~1_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(1),
+	datab => \muxposX[1]~10_combout\,
+	datad => VCC,
+	cin => \LessThan5~1_cout\,
+	cout => \LessThan5~3_cout\);
+
+-- Location: LCCOMB_X47_Y38_N8
+\LessThan5~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~5_cout\ = CARRY((\muxposX[2]~9_combout\ & ((!\LessThan5~3_cout\) # (!\iCtlVga|beamX\(2)))) # (!\muxposX[2]~9_combout\ & (!\iCtlVga|beamX\(2) & !\LessThan5~3_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[2]~9_combout\,
+	datab => \iCtlVga|beamX\(2),
+	datad => VCC,
+	cin => \LessThan5~3_cout\,
+	cout => \LessThan5~5_cout\);
+
+-- Location: LCCOMB_X47_Y38_N10
+\LessThan5~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~7_cout\ = CARRY((\iCtlVga|beamX\(3) & ((!\LessThan5~5_cout\) # (!\muxposX[3]~8_combout\))) # (!\iCtlVga|beamX\(3) & (!\muxposX[3]~8_combout\ & !\LessThan5~5_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(3),
+	datab => \muxposX[3]~8_combout\,
+	datad => VCC,
+	cin => \LessThan5~5_cout\,
+	cout => \LessThan5~7_cout\);
+
+-- Location: LCCOMB_X47_Y38_N12
+\LessThan5~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~9_cout\ = CARRY((\iCtlVga|beamX\(4) & (\muxposX[4]~7_combout\ & !\LessThan5~7_cout\)) # (!\iCtlVga|beamX\(4) & ((\muxposX[4]~7_combout\) # (!\LessThan5~7_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(4),
+	datab => \muxposX[4]~7_combout\,
+	datad => VCC,
+	cin => \LessThan5~7_cout\,
+	cout => \LessThan5~9_cout\);
+
+-- Location: LCCOMB_X47_Y38_N14
+\LessThan5~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~11_cout\ = CARRY((\muxposX[5]~6_combout\ & (\iCtlVga|beamX\(5) & !\LessThan5~9_cout\)) # (!\muxposX[5]~6_combout\ & ((\iCtlVga|beamX\(5)) # (!\LessThan5~9_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[5]~6_combout\,
+	datab => \iCtlVga|beamX\(5),
+	datad => VCC,
+	cin => \LessThan5~9_cout\,
+	cout => \LessThan5~11_cout\);
+
+-- Location: LCCOMB_X47_Y38_N16
+\LessThan5~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~13_cout\ = CARRY((\iCtlVga|beamX\(6) & (\muxposX[6]~11_combout\ & !\LessThan5~11_cout\)) # (!\iCtlVga|beamX\(6) & ((\muxposX[6]~11_combout\) # (!\LessThan5~11_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(6),
+	datab => \muxposX[6]~11_combout\,
+	datad => VCC,
+	cin => \LessThan5~11_cout\,
+	cout => \LessThan5~13_cout\);
+
+-- Location: LCCOMB_X47_Y38_N18
+\LessThan5~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~15_cout\ = CARRY((\iCtlVga|beamX\(7) & ((!\LessThan5~13_cout\) # (!\muxposX[7]~5_combout\))) # (!\iCtlVga|beamX\(7) & (!\muxposX[7]~5_combout\ & !\LessThan5~13_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(7),
+	datab => \muxposX[7]~5_combout\,
+	datad => VCC,
+	cin => \LessThan5~13_cout\,
+	cout => \LessThan5~15_cout\);
+
+-- Location: LCCOMB_X47_Y38_N20
+\LessThan5~16\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan5~16_combout\ = (\iCtlVga|beamX\(8) & (!\LessThan5~15_cout\ & \muxposX[8]~4_combout\)) # (!\iCtlVga|beamX\(8) & ((\muxposX[8]~4_combout\) # (!\LessThan5~15_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011111100000011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|beamX\(8),
+	datad => \muxposX[8]~4_combout\,
+	cin => \LessThan5~15_cout\,
+	combout => \LessThan5~16_combout\);
+
+-- Location: LCCOMB_X47_Y38_N0
+\iCtlVga|redComb[0]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|redComb[0]~1_combout\ = (\iCtlVga|beamX\(9)) # (!\LessThan5~16_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011111111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \iCtlVga|beamX\(9),
+	datad => \LessThan5~16_combout\,
+	combout => \iCtlVga|redComb[0]~1_combout\);
+
+-- Location: LCCOMB_X45_Y36_N6
+\iCtlVga|beamY[3]~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[3]~8_cout\ = CARRY(\iCtlVga|cptv\(2))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(2),
+	datad => VCC,
+	cout => \iCtlVga|beamY[3]~8_cout\);
+
+-- Location: LCCOMB_X45_Y36_N8
+\iCtlVga|beamY[3]~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[3]~9_combout\ = (\iCtlVga|cptv\(3) & (\iCtlVga|beamY[3]~8_cout\ & VCC)) # (!\iCtlVga|cptv\(3) & (!\iCtlVga|beamY[3]~8_cout\))
+-- \iCtlVga|beamY[3]~10\ = CARRY((!\iCtlVga|cptv\(3) & !\iCtlVga|beamY[3]~8_cout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100000101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(3),
+	datad => VCC,
+	cin => \iCtlVga|beamY[3]~8_cout\,
+	combout => \iCtlVga|beamY[3]~9_combout\,
+	cout => \iCtlVga|beamY[3]~10\);
+
+-- Location: LCCOMB_X45_Y36_N10
+\iCtlVga|beamY[4]~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[4]~11_combout\ = (\iCtlVga|cptv\(4) & ((GND) # (!\iCtlVga|beamY[3]~10\))) # (!\iCtlVga|cptv\(4) & (\iCtlVga|beamY[3]~10\ $ (GND)))
+-- \iCtlVga|beamY[4]~12\ = CARRY((\iCtlVga|cptv\(4)) # (!\iCtlVga|beamY[3]~10\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110011001111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|cptv\(4),
+	datad => VCC,
+	cin => \iCtlVga|beamY[3]~10\,
+	combout => \iCtlVga|beamY[4]~11_combout\,
+	cout => \iCtlVga|beamY[4]~12\);
+
+-- Location: LCCOMB_X45_Y36_N12
+\iCtlVga|beamY[5]~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[5]~13_combout\ = (\iCtlVga|cptv\(5) & (!\iCtlVga|beamY[4]~12\)) # (!\iCtlVga|cptv\(5) & ((\iCtlVga|beamY[4]~12\) # (GND)))
+-- \iCtlVga|beamY[5]~14\ = CARRY((!\iCtlVga|beamY[4]~12\) # (!\iCtlVga|cptv\(5)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(5),
+	datad => VCC,
+	cin => \iCtlVga|beamY[4]~12\,
+	combout => \iCtlVga|beamY[5]~13_combout\,
+	cout => \iCtlVga|beamY[5]~14\);
+
+-- Location: LCCOMB_X45_Y36_N14
+\iCtlVga|beamY[6]~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[6]~15_combout\ = (\iCtlVga|cptv\(6) & ((GND) # (!\iCtlVga|beamY[5]~14\))) # (!\iCtlVga|cptv\(6) & (\iCtlVga|beamY[5]~14\ $ (GND)))
+-- \iCtlVga|beamY[6]~16\ = CARRY((\iCtlVga|cptv\(6)) # (!\iCtlVga|beamY[5]~14\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101010101111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(6),
+	datad => VCC,
+	cin => \iCtlVga|beamY[5]~14\,
+	combout => \iCtlVga|beamY[6]~15_combout\,
+	cout => \iCtlVga|beamY[6]~16\);
+
+-- Location: LCCOMB_X45_Y36_N16
+\iCtlVga|beamY[7]~17\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[7]~17_combout\ = (\iCtlVga|cptv\(7) & (\iCtlVga|beamY[6]~16\ & VCC)) # (!\iCtlVga|cptv\(7) & (!\iCtlVga|beamY[6]~16\))
+-- \iCtlVga|beamY[7]~18\ = CARRY((!\iCtlVga|cptv\(7) & !\iCtlVga|beamY[6]~16\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100000101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(7),
+	datad => VCC,
+	cin => \iCtlVga|beamY[6]~16\,
+	combout => \iCtlVga|beamY[7]~17_combout\,
+	cout => \iCtlVga|beamY[7]~18\);
+
+-- Location: LCCOMB_X45_Y36_N18
+\iCtlVga|beamY[8]~19\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[8]~19_combout\ = (\iCtlVga|cptv\(8) & ((GND) # (!\iCtlVga|beamY[7]~18\))) # (!\iCtlVga|cptv\(8) & (\iCtlVga|beamY[7]~18\ $ (GND)))
+-- \iCtlVga|beamY[8]~20\ = CARRY((\iCtlVga|cptv\(8)) # (!\iCtlVga|beamY[7]~18\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110011001111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|cptv\(8),
+	datad => VCC,
+	cin => \iCtlVga|beamY[7]~18\,
+	combout => \iCtlVga|beamY[8]~19_combout\,
+	cout => \iCtlVga|beamY[8]~20\);
+
+-- Location: LCCOMB_X45_Y36_N20
+\iCtlVga|beamY[9]~21\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[9]~21_combout\ = \iCtlVga|cptv\(9) $ (!\iCtlVga|beamY[8]~20\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001111000011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|cptv\(9),
+	cin => \iCtlVga|beamY[8]~20\,
+	combout => \iCtlVga|beamY[9]~21_combout\);
+
+-- Location: FF_X45_Y36_N21
+\iCtlVga|beamY[9]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamY[9]~21_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(9));
+
+-- Location: FF_X45_Y36_N19
+\iCtlVga|beamY[8]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamY[8]~19_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(8));
+
+-- Location: FF_X45_Y36_N17
+\iCtlVga|beamY[7]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamY[7]~17_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(7));
+
+-- Location: FF_X45_Y36_N15
+\iCtlVga|beamY[6]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamY[6]~15_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(6));
+
+-- Location: FF_X45_Y36_N29
+\iCtlVga|beamY[5]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \iCtlVga|beamY[5]~13_combout\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(5));
+
+-- Location: FF_X45_Y36_N13
+\iCtlVga|beamY[4]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \iCtlVga|beamY[4]~11_combout\,
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(4));
+
+-- Location: LCCOMB_X45_Y37_N0
+\iCtlVga|beamY[3]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[3]~feeder_combout\ = \iCtlVga|beamY[3]~9_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|beamY[3]~9_combout\,
+	combout => \iCtlVga|beamY[3]~feeder_combout\);
+
+-- Location: FF_X45_Y37_N1
+\iCtlVga|beamY[3]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamY[3]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(3));
+
+-- Location: LCCOMB_X44_Y36_N2
+\iCtlVga|beamY[2]~23\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[2]~23_combout\ = !\iCtlVga|cptv\(2)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000011111111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|cptv\(2),
+	combout => \iCtlVga|beamY[2]~23_combout\);
+
+-- Location: LCCOMB_X44_Y38_N30
+\iCtlVga|beamY[2]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[2]~feeder_combout\ = \iCtlVga|beamY[2]~23_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|beamY[2]~23_combout\,
+	combout => \iCtlVga|beamY[2]~feeder_combout\);
+
+-- Location: FF_X44_Y38_N31
+\iCtlVga|beamY[2]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamY[2]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(2));
+
+-- Location: FF_X45_Y37_N7
+\iCtlVga|beamY[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	asdata => \iCtlVga|cptv\(1),
+	sload => VCC,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(1));
+
+-- Location: LCCOMB_X44_Y38_N28
+\iCtlVga|beamY[0]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|beamY[0]~feeder_combout\ = \iCtlVga|cptv\(0)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|cptv\(0),
+	combout => \iCtlVga|beamY[0]~feeder_combout\);
+
+-- Location: FF_X44_Y38_N29
+\iCtlVga|beamY[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \iCtlVga|beamY[0]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|beamY\(0));
+
+-- Location: LCCOMB_X46_Y34_N10
+\LessThan8~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~1_cout\ = CARRY((\iCtlVga|beamY\(0) & !\muxposY[0]~8_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000100010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(0),
+	datab => \muxposY[0]~8_combout\,
+	datad => VCC,
+	cout => \LessThan8~1_cout\);
+
+-- Location: LCCOMB_X46_Y34_N12
+\LessThan8~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~3_cout\ = CARRY((\iCtlVga|beamY\(1) & (!\muxposY[1]~7_combout\ & !\LessThan8~1_cout\)) # (!\iCtlVga|beamY\(1) & ((!\LessThan8~1_cout\) # (!\muxposY[1]~7_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(1),
+	datab => \muxposY[1]~7_combout\,
+	datad => VCC,
+	cin => \LessThan8~1_cout\,
+	cout => \LessThan8~3_cout\);
+
+-- Location: LCCOMB_X46_Y34_N14
+\LessThan8~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~5_cout\ = CARRY((\Add10~2_combout\ & (\iCtlVga|beamY\(2) & !\LessThan8~3_cout\)) # (!\Add10~2_combout\ & ((\iCtlVga|beamY\(2)) # (!\LessThan8~3_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add10~2_combout\,
+	datab => \iCtlVga|beamY\(2),
+	datad => VCC,
+	cin => \LessThan8~3_cout\,
+	cout => \LessThan8~5_cout\);
+
+-- Location: LCCOMB_X46_Y34_N16
+\LessThan8~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~7_cout\ = CARRY((\iCtlVga|beamY\(3) & (\Add10~4_combout\ & !\LessThan8~5_cout\)) # (!\iCtlVga|beamY\(3) & ((\Add10~4_combout\) # (!\LessThan8~5_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(3),
+	datab => \Add10~4_combout\,
+	datad => VCC,
+	cin => \LessThan8~5_cout\,
+	cout => \LessThan8~7_cout\);
+
+-- Location: LCCOMB_X46_Y34_N18
+\LessThan8~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~9_cout\ = CARRY((\Add10~6_combout\ & (\iCtlVga|beamY\(4) & !\LessThan8~7_cout\)) # (!\Add10~6_combout\ & ((\iCtlVga|beamY\(4)) # (!\LessThan8~7_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add10~6_combout\,
+	datab => \iCtlVga|beamY\(4),
+	datad => VCC,
+	cin => \LessThan8~7_cout\,
+	cout => \LessThan8~9_cout\);
+
+-- Location: LCCOMB_X46_Y34_N20
+\LessThan8~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~11_cout\ = CARRY((\Add10~8_combout\ & ((!\LessThan8~9_cout\) # (!\iCtlVga|beamY\(5)))) # (!\Add10~8_combout\ & (!\iCtlVga|beamY\(5) & !\LessThan8~9_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add10~8_combout\,
+	datab => \iCtlVga|beamY\(5),
+	datad => VCC,
+	cin => \LessThan8~9_cout\,
+	cout => \LessThan8~11_cout\);
+
+-- Location: LCCOMB_X46_Y34_N22
+\LessThan8~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~13_cout\ = CARRY((\iCtlVga|beamY\(6) & ((!\LessThan8~11_cout\) # (!\Add10~10_combout\))) # (!\iCtlVga|beamY\(6) & (!\Add10~10_combout\ & !\LessThan8~11_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(6),
+	datab => \Add10~10_combout\,
+	datad => VCC,
+	cin => \LessThan8~11_cout\,
+	cout => \LessThan8~13_cout\);
+
+-- Location: LCCOMB_X46_Y34_N24
+\LessThan8~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~15_cout\ = CARRY((\Add10~12_combout\ & ((!\LessThan8~13_cout\) # (!\iCtlVga|beamY\(7)))) # (!\Add10~12_combout\ & (!\iCtlVga|beamY\(7) & !\LessThan8~13_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add10~12_combout\,
+	datab => \iCtlVga|beamY\(7),
+	datad => VCC,
+	cin => \LessThan8~13_cout\,
+	cout => \LessThan8~15_cout\);
+
+-- Location: LCCOMB_X46_Y34_N26
+\LessThan8~17\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~17_cout\ = CARRY((\iCtlVga|beamY\(8) & ((!\LessThan8~15_cout\) # (!\Add10~14_combout\))) # (!\iCtlVga|beamY\(8) & (!\Add10~14_combout\ & !\LessThan8~15_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(8),
+	datab => \Add10~14_combout\,
+	datad => VCC,
+	cin => \LessThan8~15_cout\,
+	cout => \LessThan8~17_cout\);
+
+-- Location: LCCOMB_X46_Y34_N28
+\LessThan8~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan8~18_combout\ = (\iCtlVga|beamY\(9) & ((\LessThan8~17_cout\) # (!\Add10~16_combout\))) # (!\iCtlVga|beamY\(9) & (\LessThan8~17_cout\ & !\Add10~16_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010000011111010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(9),
+	datad => \Add10~16_combout\,
+	cin => \LessThan8~17_cout\,
+	combout => \LessThan8~18_combout\);
+
+-- Location: LCCOMB_X44_Y38_N4
+\LessThan7~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~1_cout\ = CARRY((\muxposY[0]~8_combout\ & !\iCtlVga|beamY\(0)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000100010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[0]~8_combout\,
+	datab => \iCtlVga|beamY\(0),
+	datad => VCC,
+	cout => \LessThan7~1_cout\);
+
+-- Location: LCCOMB_X44_Y38_N6
+\LessThan7~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~3_cout\ = CARRY((\muxposY[1]~7_combout\ & (\iCtlVga|beamY\(1) & !\LessThan7~1_cout\)) # (!\muxposY[1]~7_combout\ & ((\iCtlVga|beamY\(1)) # (!\LessThan7~1_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[1]~7_combout\,
+	datab => \iCtlVga|beamY\(1),
+	datad => VCC,
+	cin => \LessThan7~1_cout\,
+	cout => \LessThan7~3_cout\);
+
+-- Location: LCCOMB_X44_Y38_N8
+\LessThan7~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~5_cout\ = CARRY((\iCtlVga|beamY\(2) & (\muxposY[2]~6_combout\ & !\LessThan7~3_cout\)) # (!\iCtlVga|beamY\(2) & ((\muxposY[2]~6_combout\) # (!\LessThan7~3_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(2),
+	datab => \muxposY[2]~6_combout\,
+	datad => VCC,
+	cin => \LessThan7~3_cout\,
+	cout => \LessThan7~5_cout\);
+
+-- Location: LCCOMB_X44_Y38_N10
+\LessThan7~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~7_cout\ = CARRY((\iCtlVga|beamY\(3) & ((!\LessThan7~5_cout\) # (!\muxposY[3]~5_combout\))) # (!\iCtlVga|beamY\(3) & (!\muxposY[3]~5_combout\ & !\LessThan7~5_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(3),
+	datab => \muxposY[3]~5_combout\,
+	datad => VCC,
+	cin => \LessThan7~5_cout\,
+	cout => \LessThan7~7_cout\);
+
+-- Location: LCCOMB_X44_Y38_N12
+\LessThan7~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~9_cout\ = CARRY((\iCtlVga|beamY\(4) & (\muxposY[4]~4_combout\ & !\LessThan7~7_cout\)) # (!\iCtlVga|beamY\(4) & ((\muxposY[4]~4_combout\) # (!\LessThan7~7_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(4),
+	datab => \muxposY[4]~4_combout\,
+	datad => VCC,
+	cin => \LessThan7~7_cout\,
+	cout => \LessThan7~9_cout\);
+
+-- Location: LCCOMB_X44_Y38_N14
+\LessThan7~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~11_cout\ = CARRY((\muxposY[5]~3_combout\ & (\iCtlVga|beamY\(5) & !\LessThan7~9_cout\)) # (!\muxposY[5]~3_combout\ & ((\iCtlVga|beamY\(5)) # (!\LessThan7~9_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[5]~3_combout\,
+	datab => \iCtlVga|beamY\(5),
+	datad => VCC,
+	cin => \LessThan7~9_cout\,
+	cout => \LessThan7~11_cout\);
+
+-- Location: LCCOMB_X44_Y38_N16
+\LessThan7~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~13_cout\ = CARRY((\iCtlVga|beamY\(6) & (\muxposY[6]~2_combout\ & !\LessThan7~11_cout\)) # (!\iCtlVga|beamY\(6) & ((\muxposY[6]~2_combout\) # (!\LessThan7~11_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(6),
+	datab => \muxposY[6]~2_combout\,
+	datad => VCC,
+	cin => \LessThan7~11_cout\,
+	cout => \LessThan7~13_cout\);
+
+-- Location: LCCOMB_X44_Y38_N18
+\LessThan7~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~15_cout\ = CARRY((\muxposY[7]~1_combout\ & (\iCtlVga|beamY\(7) & !\LessThan7~13_cout\)) # (!\muxposY[7]~1_combout\ & ((\iCtlVga|beamY\(7)) # (!\LessThan7~13_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[7]~1_combout\,
+	datab => \iCtlVga|beamY\(7),
+	datad => VCC,
+	cin => \LessThan7~13_cout\,
+	cout => \LessThan7~15_cout\);
+
+-- Location: LCCOMB_X44_Y38_N20
+\LessThan7~16\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan7~16_combout\ = (\muxposY[8]~9_combout\ & ((!\iCtlVga|beamY\(8)) # (!\LessThan7~15_cout\))) # (!\muxposY[8]~9_combout\ & (!\LessThan7~15_cout\ & !\iCtlVga|beamY\(8)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000101010101111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposY[8]~9_combout\,
+	datad => \iCtlVga|beamY\(8),
+	cin => \LessThan7~15_cout\,
+	combout => \LessThan7~16_combout\);
+
+-- Location: LCCOMB_X46_Y36_N6
+\iCtlVga|blank~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|blank~7_combout\ = (\iCtlVga|cptv\(9) & ((\iCtlVga|cptv\(3)) # ((\iCtlVga|cptv\(2)) # (!\iCtlVga|LessThan7~0_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100110010001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(3),
+	datab => \iCtlVga|cptv\(9),
+	datac => \iCtlVga|LessThan7~0_combout\,
+	datad => \iCtlVga|cptv\(2),
+	combout => \iCtlVga|blank~7_combout\);
+
+-- Location: LCCOMB_X46_Y36_N16
+\iCtlVga|blank~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|blank~4_combout\ = (!\iCtlVga|cptv\(6) & (!\iCtlVga|cptv\(7) & !\iCtlVga|cptv\(8)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000000011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|cptv\(6),
+	datac => \iCtlVga|cptv\(7),
+	datad => \iCtlVga|cptv\(8),
+	combout => \iCtlVga|blank~4_combout\);
+
+-- Location: LCCOMB_X45_Y36_N28
+\iCtlVga|blank~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|blank~2_combout\ = (!\iCtlVga|cptv\(3) & !\iCtlVga|cptv\(2))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000110011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|cptv\(3),
+	datad => \iCtlVga|cptv\(2),
+	combout => \iCtlVga|blank~2_combout\);
+
+-- Location: LCCOMB_X45_Y36_N4
+\iCtlVga|blank~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|blank~5_combout\ = (\iCtlVga|cptv\(5) & (!\iCtlVga|cptv\(4) & ((\iCtlVga|blank~2_combout\)))) # (!\iCtlVga|cptv\(5) & (((!\iCtlVga|cptv\(9)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0100011100000011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cptv\(4),
+	datab => \iCtlVga|cptv\(5),
+	datac => \iCtlVga|cptv\(9),
+	datad => \iCtlVga|blank~2_combout\,
+	combout => \iCtlVga|blank~5_combout\);
+
+-- Location: LCCOMB_X49_Y36_N28
+\iCtlVga|LessThan1~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|LessThan1~0_combout\ = (!\iCtlVga|cpth\(4) & (((!\iCtlVga|cpth\(2) & !\iCtlVga|cpth\(1))) # (!\iCtlVga|cpth\(3))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000010100000111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cpth\(3),
+	datab => \iCtlVga|cpth\(2),
+	datac => \iCtlVga|cpth\(4),
+	datad => \iCtlVga|cpth\(1),
+	combout => \iCtlVga|LessThan1~0_combout\);
+
+-- Location: LCCOMB_X49_Y36_N2
+\iCtlVga|LessThan1~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|LessThan1~1_combout\ = (!\iCtlVga|cpth\(5) & (!\iCtlVga|cpth\(6) & \iCtlVga|LessThan1~0_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000001100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|cpth\(5),
+	datac => \iCtlVga|cpth\(6),
+	datad => \iCtlVga|LessThan1~0_combout\,
+	combout => \iCtlVga|LessThan1~1_combout\);
+
+-- Location: LCCOMB_X49_Y36_N0
+\iCtlVga|blank~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|blank~3_combout\ = (\iCtlVga|cpth\(9) & (\iCtlVga|cpth\(8) & ((\iCtlVga|cpth\(7)) # (!\iCtlVga|LessThan1~1_combout\)))) # (!\iCtlVga|cpth\(9) & (!\iCtlVga|cpth\(8) & ((\iCtlVga|LessThan1~1_combout\) # (!\iCtlVga|cpth\(7)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000001111000001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|cpth\(7),
+	datab => \iCtlVga|cpth\(9),
+	datac => \iCtlVga|cpth\(8),
+	datad => \iCtlVga|LessThan1~1_combout\,
+	combout => \iCtlVga|blank~3_combout\);
+
+-- Location: LCCOMB_X46_Y36_N18
+\iCtlVga|blank~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|blank~6_combout\ = (\iCtlVga|blank~7_combout\) # ((\iCtlVga|blank~3_combout\) # ((\iCtlVga|blank~4_combout\ & \iCtlVga|blank~5_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|blank~7_combout\,
+	datab => \iCtlVga|blank~4_combout\,
+	datac => \iCtlVga|blank~5_combout\,
+	datad => \iCtlVga|blank~3_combout\,
+	combout => \iCtlVga|blank~6_combout\);
+
+-- Location: LCCOMB_X46_Y34_N8
+\iCtlVga|redComb[0]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|redComb[0]~0_combout\ = (\LessThan0~0_combout\ & (!\iCtlVga|blank~6_combout\ & ((\iCtlVga|beamY\(9)) # (!\LessThan7~16_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000010100010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \LessThan0~0_combout\,
+	datab => \LessThan7~16_combout\,
+	datac => \iCtlVga|beamY\(9),
+	datad => \iCtlVga|blank~6_combout\,
+	combout => \iCtlVga|redComb[0]~0_combout\);
+
+-- Location: LCCOMB_X47_Y34_N0
+\LessThan6~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~1_cout\ = CARRY((!\muxposX[0]~12_combout\ & \iCtlVga|beamX\(0)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001000100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \muxposX[0]~12_combout\,
+	datab => \iCtlVga|beamX\(0),
+	datad => VCC,
+	cout => \LessThan6~1_cout\);
+
+-- Location: LCCOMB_X47_Y34_N2
+\LessThan6~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~3_cout\ = CARRY((\iCtlVga|beamX\(1) & (!\muxposX[1]~10_combout\ & !\LessThan6~1_cout\)) # (!\iCtlVga|beamX\(1) & ((!\LessThan6~1_cout\) # (!\muxposX[1]~10_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000010111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(1),
+	datab => \muxposX[1]~10_combout\,
+	datad => VCC,
+	cin => \LessThan6~1_cout\,
+	cout => \LessThan6~3_cout\);
+
+-- Location: LCCOMB_X47_Y34_N4
+\LessThan6~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~5_cout\ = CARRY((\Add9~2_combout\ & (\iCtlVga|beamX\(2) & !\LessThan6~3_cout\)) # (!\Add9~2_combout\ & ((\iCtlVga|beamX\(2)) # (!\LessThan6~3_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~2_combout\,
+	datab => \iCtlVga|beamX\(2),
+	datad => VCC,
+	cin => \LessThan6~3_cout\,
+	cout => \LessThan6~5_cout\);
+
+-- Location: LCCOMB_X47_Y34_N6
+\LessThan6~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~7_cout\ = CARRY((\iCtlVga|beamX\(3) & (\Add9~4_combout\ & !\LessThan6~5_cout\)) # (!\iCtlVga|beamX\(3) & ((\Add9~4_combout\) # (!\LessThan6~5_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(3),
+	datab => \Add9~4_combout\,
+	datad => VCC,
+	cin => \LessThan6~5_cout\,
+	cout => \LessThan6~7_cout\);
+
+-- Location: LCCOMB_X47_Y34_N8
+\LessThan6~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~9_cout\ = CARRY((\Add9~6_combout\ & (\iCtlVga|beamX\(4) & !\LessThan6~7_cout\)) # (!\Add9~6_combout\ & ((\iCtlVga|beamX\(4)) # (!\LessThan6~7_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~6_combout\,
+	datab => \iCtlVga|beamX\(4),
+	datad => VCC,
+	cin => \LessThan6~7_cout\,
+	cout => \LessThan6~9_cout\);
+
+-- Location: LCCOMB_X47_Y34_N10
+\LessThan6~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~11_cout\ = CARRY((\iCtlVga|beamX\(5) & (\Add9~8_combout\ & !\LessThan6~9_cout\)) # (!\iCtlVga|beamX\(5) & ((\Add9~8_combout\) # (!\LessThan6~9_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(5),
+	datab => \Add9~8_combout\,
+	datad => VCC,
+	cin => \LessThan6~9_cout\,
+	cout => \LessThan6~11_cout\);
+
+-- Location: LCCOMB_X47_Y34_N12
+\LessThan6~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~13_cout\ = CARRY((\Add9~10_combout\ & (\iCtlVga|beamX\(6) & !\LessThan6~11_cout\)) # (!\Add9~10_combout\ & ((\iCtlVga|beamX\(6)) # (!\LessThan6~11_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add9~10_combout\,
+	datab => \iCtlVga|beamX\(6),
+	datad => VCC,
+	cin => \LessThan6~11_cout\,
+	cout => \LessThan6~13_cout\);
+
+-- Location: LCCOMB_X47_Y34_N14
+\LessThan6~15\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~15_cout\ = CARRY((\iCtlVga|beamX\(7) & (\Add9~12_combout\ & !\LessThan6~13_cout\)) # (!\iCtlVga|beamX\(7) & ((\Add9~12_combout\) # (!\LessThan6~13_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(7),
+	datab => \Add9~12_combout\,
+	datad => VCC,
+	cin => \LessThan6~13_cout\,
+	cout => \LessThan6~15_cout\);
+
+-- Location: LCCOMB_X47_Y34_N16
+\LessThan6~17\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~17_cout\ = CARRY((\iCtlVga|beamX\(8) & ((!\LessThan6~15_cout\) # (!\Add9~14_combout\))) # (!\iCtlVga|beamX\(8) & (!\Add9~14_combout\ & !\LessThan6~15_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(8),
+	datab => \Add9~14_combout\,
+	datad => VCC,
+	cin => \LessThan6~15_cout\,
+	cout => \LessThan6~17_cout\);
+
+-- Location: LCCOMB_X47_Y34_N18
+\LessThan6~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan6~18_combout\ = (\iCtlVga|beamX\(9) & ((\LessThan6~17_cout\) # (!\Add9~16_combout\))) # (!\iCtlVga|beamX\(9) & (\LessThan6~17_cout\ & !\Add9~16_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010000011111010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(9),
+	datad => \Add9~16_combout\,
+	cin => \LessThan6~17_cout\,
+	combout => \LessThan6~18_combout\);
+
+-- Location: LCCOMB_X46_Y34_N2
+\iCtlVga|redComb[0]~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|redComb[0]~2_combout\ = (\iCtlVga|redComb[0]~1_combout\ & (!\LessThan8~18_combout\ & (\iCtlVga|redComb[0]~0_combout\ & !\LessThan6~18_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000100000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|redComb[0]~1_combout\,
+	datab => \LessThan8~18_combout\,
+	datac => \iCtlVga|redComb[0]~0_combout\,
+	datad => \LessThan6~18_combout\,
+	combout => \iCtlVga|redComb[0]~2_combout\);
+
+-- Location: LCCOMB_X46_Y34_N4
+\iCtlVga|rOut[0]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|rOut[0]~feeder_combout\ = \iCtlVga|redComb[0]~2_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|redComb[0]~2_combout\,
+	combout => \iCtlVga|rOut[0]~feeder_combout\);
+
+-- Location: FF_X46_Y34_N5
+\iCtlVga|rOut[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
+	d => \iCtlVga|rOut[0]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|rOut\(0));
+
+-- Location: LCCOMB_X46_Y34_N6
+\iCtlVga|rOut[1]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|rOut[1]~feeder_combout\ = \iCtlVga|redComb[0]~2_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|redComb[0]~2_combout\,
+	combout => \iCtlVga|rOut[1]~feeder_combout\);
+
+-- Location: FF_X46_Y34_N7
+\iCtlVga|rOut[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
+	d => \iCtlVga|rOut[1]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|rOut\(1));
+
+-- Location: LCCOMB_X46_Y34_N0
+\iCtlVga|rOut[2]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|rOut[2]~feeder_combout\ = \iCtlVga|redComb[0]~2_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|redComb[0]~2_combout\,
+	combout => \iCtlVga|rOut[2]~feeder_combout\);
+
+-- Location: FF_X46_Y34_N1
+\iCtlVga|rOut[2]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
+	d => \iCtlVga|rOut[2]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|rOut\(2));
+
+-- Location: LCCOMB_X46_Y34_N30
+\iCtlVga|rOut[3]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|rOut[3]~feeder_combout\ = \iCtlVga|redComb[0]~2_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|redComb[0]~2_combout\,
+	combout => \iCtlVga|rOut[3]~feeder_combout\);
+
+-- Location: FF_X46_Y34_N31
+\iCtlVga|rOut[3]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
+	d => \iCtlVga|rOut[3]~feeder_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \iCtlVga|rOut\(3));
+
+-- Location: LCCOMB_X49_Y38_N26
+\gin~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~11_combout\ = (\Add6~10_combout\ & (\iCtlVga|beamX\(5) & (\iCtlVga|beamX\(4) $ (!\Add6~8_combout\)))) # (!\Add6~10_combout\ & (!\iCtlVga|beamX\(5) & (\iCtlVga|beamX\(4) $ (!\Add6~8_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000010000100001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add6~10_combout\,
+	datab => \iCtlVga|beamX\(4),
+	datac => \iCtlVga|beamX\(5),
+	datad => \Add6~8_combout\,
+	combout => \gin~11_combout\);
+
+-- Location: LCCOMB_X49_Y38_N28
+\gin~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~8_combout\ = (\UUT_accel|resX1\(0) & (\iCtlVga|beamX\(0) & (\Add6~2_combout\ $ (!\iCtlVga|beamX\(1))))) # (!\UUT_accel|resX1\(0) & (!\iCtlVga|beamX\(0) & (\Add6~2_combout\ $ (!\iCtlVga|beamX\(1)))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9223,332 +10631,148 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \UUT_accel|resX1\(0),
-	datab => \iCtlVga|beamX\(1),
+	datab => \Add6~2_combout\,
 	datac => \iCtlVga|beamX\(0),
-	datad => \Add3~2_combout\,
-	combout => \gin~7_combout\);
-
--- Location: LCCOMB_X46_Y34_N22
-\gin~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \gin~8_combout\ = (\gin~7_combout\ & (\iCtlVga|beamX\(8) $ (\Add3~16_combout\ $ (\Add4~1_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1001011000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(8),
-	datab => \Add3~16_combout\,
-	datac => \Add4~1_combout\,
-	datad => \gin~7_combout\,
+	datad => \iCtlVga|beamX\(1),
 	combout => \gin~8_combout\);
 
--- Location: LCCOMB_X46_Y34_N24
-\Add4~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add4~0_combout\ = (\Add3~16_combout\) # ((\Add3~12_combout\ & \Add3~14_combout\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111110100000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add3~12_combout\,
-	datac => \Add3~14_combout\,
-	datad => \Add3~16_combout\,
-	combout => \Add4~0_combout\);
-
--- Location: LCCOMB_X46_Y34_N28
+-- Location: LCCOMB_X49_Y38_N30
 \gin~9\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~9_combout\ = (\gin~8_combout\ & (\iCtlVga|beamX\(9) $ (\Add3~18_combout\ $ (!\Add4~0_combout\))))
+-- \gin~9_combout\ = (\Add6~6_combout\ & (\iCtlVga|beamX\(3) & (\Add6~4_combout\ $ (!\iCtlVga|beamX\(2))))) # (!\Add6~6_combout\ & (!\iCtlVga|beamX\(3) & (\Add6~4_combout\ $ (!\iCtlVga|beamX\(2)))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0110000010010000",
+	lut_mask => "1001000000001001",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamX\(9),
-	datab => \Add3~18_combout\,
-	datac => \gin~8_combout\,
-	datad => \Add4~0_combout\,
+	dataa => \Add6~6_combout\,
+	datab => \iCtlVga|beamX\(3),
+	datac => \Add6~4_combout\,
+	datad => \iCtlVga|beamX\(2),
 	combout => \gin~9_combout\);
 
--- Location: LCCOMB_X46_Y35_N30
-\iCtlVga|greenComb[0]~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N24
+\gin~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|greenComb[0]~4_combout\ = (\iCtlVga|greenComb[0]~3_combout\) # ((\gin~11_combout\ & \gin~9_combout\))
+-- \gin~10_combout\ = (\iCtlVga|beamX\(6) & (!\Add6~12_combout\ & (\Add6~14_combout\ $ (!\iCtlVga|beamX\(7))))) # (!\iCtlVga|beamX\(6) & (\Add6~12_combout\ & (\Add6~14_combout\ $ (\iCtlVga|beamX\(7)))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1110111011001100",
+	lut_mask => "0010010001000010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(6),
+	datab => \Add6~12_combout\,
+	datac => \Add6~14_combout\,
+	datad => \iCtlVga|beamX\(7),
+	combout => \gin~10_combout\);
+
+-- Location: LCCOMB_X49_Y38_N20
+\gin~12\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~12_combout\ = (\gin~11_combout\ & (\gin~8_combout\ & (\gin~9_combout\ & \gin~10_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000000000000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	dataa => \gin~11_combout\,
-	datab => \iCtlVga|greenComb[0]~3_combout\,
-	datad => \gin~9_combout\,
-	combout => \iCtlVga|greenComb[0]~4_combout\);
+	datab => \gin~8_combout\,
+	datac => \gin~9_combout\,
+	datad => \gin~10_combout\,
+	combout => \gin~12_combout\);
 
--- Location: CLKCTRL_G12
-\UUT_accel|Selector14~0clkctrl\ : fiftyfivenm_clkctrl
--- pragma translate_off
-GENERIC MAP (
-	clock_type => "global clock",
-	ena_register_mode => "none")
--- pragma translate_on
-PORT MAP (
-	inclk => \UUT_accel|Selector14~0clkctrl_INCLK_bus\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	outclk => \UUT_accel|Selector14~0clkctrl_outclk\);
-
--- Location: LCCOMB_X44_Y34_N30
-\UUT_accel|resY2[1]\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y37_N26
+\Equal20~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|resY2\(1) = (GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[1]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & (\UUT_accel|resY2\(1)))
+-- \Equal20~0_combout\ = \Add6~16_combout\ $ (\iCtlVga|beamX\(8) $ (((\Add6~12_combout\ & \Add6~14_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111101000001010",
+	lut_mask => "1001011000111100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY2\(1),
-	datac => \UUT_accel|Selector14~0clkctrl_outclk\,
-	datad => \UUT_accel|iacc|result_reg[1]~reg0_q\,
-	combout => \UUT_accel|resY2\(1));
+	dataa => \Add6~12_combout\,
+	datab => \Add6~16_combout\,
+	datac => \iCtlVga|beamX\(8),
+	datad => \Add6~14_combout\,
+	combout => \Equal20~0_combout\);
 
--- Location: LCCOMB_X46_Y34_N18
-\UUT_accel|resY2[0]\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y37_N28
+\gin~7\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|resY2\(0) = (GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & (\UUT_accel|iacc|result_reg[0]~reg0_q\)) # (!GLOBAL(\UUT_accel|Selector14~0clkctrl_outclk\) & ((\UUT_accel|resY2\(0))))
+-- \gin~7_combout\ = (\Equal20~0_combout\ & (\LessThan0~0_combout\ & (\iCtlVga|beamX\(9) $ (!\Add7~2_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100111111000000",
+	lut_mask => "1000001000000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \UUT_accel|iacc|result_reg[0]~reg0_q\,
-	datac => \UUT_accel|Selector14~0clkctrl_outclk\,
-	datad => \UUT_accel|resY2\(0),
-	combout => \UUT_accel|resY2\(0));
+	dataa => \Equal20~0_combout\,
+	datab => \iCtlVga|beamX\(9),
+	datac => \Add7~2_combout\,
+	datad => \LessThan0~0_combout\,
+	combout => \gin~7_combout\);
 
--- Location: CLKCTRL_G11
-\UUT_accel|Selector12~0clkctrl\ : fiftyfivenm_clkctrl
--- pragma translate_off
-GENERIC MAP (
-	clock_type => "global clock",
-	ena_register_mode => "none")
--- pragma translate_on
-PORT MAP (
-	inclk => \UUT_accel|Selector12~0clkctrl_INCLK_bus\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	outclk => \UUT_accel|Selector12~0clkctrl_outclk\);
-
--- Location: LCCOMB_X44_Y37_N30
-\UUT_accel|resY1[6]\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N2
+\Add8~5\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|resY1\(6) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[6]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(6)))
+-- \Add8~5_combout\ = (\UUT_accel|resY1\(4)) # (\UUT_accel|resY1\(5))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000010101010",
+	lut_mask => "1111111111001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(6),
-	datac => \UUT_accel|iacc|result_reg[6]~reg0_q\,
-	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
-	combout => \UUT_accel|resY1\(6));
-
--- Location: LCCOMB_X45_Y37_N18
-\UUT_accel|resY1[7]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resY1\(7) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[7]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(7)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resY1\(7),
-	datac => \UUT_accel|iacc|result_reg[7]~reg0_q\,
-	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
-	combout => \UUT_accel|resY1\(7));
-
--- Location: LCCOMB_X46_Y37_N30
-\UUT_accel|resY1[4]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resY1\(4) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[4]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(4)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|resY1\(4),
-	datac => \UUT_accel|iacc|result_reg[4]~reg0_q\,
-	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
-	combout => \UUT_accel|resY1\(4));
-
--- Location: LCCOMB_X44_Y37_N20
-\UUT_accel|resY1[5]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resY1\(5) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[5]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(5)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111110000001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resY1\(5),
-	datac => \UUT_accel|Selector12~0clkctrl_outclk\,
-	datad => \UUT_accel|iacc|result_reg[5]~reg0_q\,
-	combout => \UUT_accel|resY1\(5));
-
--- Location: LCCOMB_X45_Y37_N24
-\Add5~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add5~1_combout\ = (\UUT_accel|resY1\(4)) # (\UUT_accel|resY1\(5))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111110000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datac => \UUT_accel|resY1\(4),
+	datab => \UUT_accel|resY1\(4),
 	datad => \UUT_accel|resY1\(5),
-	combout => \Add5~1_combout\);
+	combout => \Add8~5_combout\);
 
--- Location: LCCOMB_X45_Y37_N28
-\Add5~3\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N28
+\Add8~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add5~3_combout\ = (\UUT_accel|resY2\(0) & ((\UUT_accel|resY1\(6)) # ((\UUT_accel|resY1\(7)) # (\Add5~1_combout\))))
+-- \Add8~6_combout\ = (\UUT_accel|resY2\(0) & ((\UUT_accel|resY1\(7)) # ((\UUT_accel|resY1\(6)) # (\Add8~5_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010101010101000",
+	lut_mask => "1100110011001000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY2\(0),
-	datab => \UUT_accel|resY1\(6),
-	datac => \UUT_accel|resY1\(7),
-	datad => \Add5~1_combout\,
-	combout => \Add5~3_combout\);
+	dataa => \UUT_accel|resY1\(7),
+	datab => \UUT_accel|resY2\(0),
+	datac => \UUT_accel|resY1\(6),
+	datad => \Add8~5_combout\,
+	combout => \Add8~6_combout\);
 
--- Location: LCCOMB_X45_Y37_N30
-\Add5~2\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N8
+\Add17~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add5~2_combout\ = (\UUT_accel|resY1\(5)) # ((\UUT_accel|resY1\(6)) # ((\UUT_accel|resY1\(4)) # (\UUT_accel|resY1\(7))))
+-- \Add17~1_cout\ = CARRY(\UUT_accel|resY1\(1))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111111110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|resY1\(5),
-	datab => \UUT_accel|resY1\(6),
-	datac => \UUT_accel|resY1\(4),
-	datad => \UUT_accel|resY1\(7),
-	combout => \Add5~2_combout\);
-
--- Location: LCCOMB_X45_Y37_N26
-\Add5~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add5~0_combout\ = (\UUT_accel|resY1\(6)) # ((\UUT_accel|resY1\(4)) # (\UUT_accel|resY1\(5)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111111100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resY1\(6),
-	datac => \UUT_accel|resY1\(4),
-	datad => \UUT_accel|resY1\(5),
-	combout => \Add5~0_combout\);
-
--- Location: LCCOMB_X44_Y34_N2
-\UUT_accel|resY1[3]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resY1\(3) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[3]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(3)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resY1\(3),
-	datac => \UUT_accel|iacc|result_reg[3]~reg0_q\,
-	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
-	combout => \UUT_accel|resY1\(3));
-
--- Location: LCCOMB_X44_Y34_N24
-\UUT_accel|resY1[2]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resY1\(2) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[2]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(2)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resY1\(2),
-	datac => \UUT_accel|iacc|result_reg[2]~reg0_q\,
-	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
-	combout => \UUT_accel|resY1\(2));
-
--- Location: LCCOMB_X44_Y34_N4
-\UUT_accel|resY1[1]\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|resY1\(1) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[1]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(1)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011001100",
+	lut_mask => "0000000011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	datab => \UUT_accel|resY1\(1),
-	datac => \UUT_accel|iacc|result_reg[1]~reg0_q\,
-	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
-	combout => \UUT_accel|resY1\(1));
-
--- Location: LCCOMB_X45_Y37_N0
-\Add14~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add14~1_cout\ = CARRY(\UUT_accel|resY1\(1))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000010101010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|resY1\(1),
 	datad => VCC,
-	cout => \Add14~1_cout\);
+	cout => \Add17~1_cout\);
 
--- Location: LCCOMB_X45_Y37_N2
-\Add14~2\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N10
+\Add17~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~2_combout\ = (\UUT_accel|resY1\(2) & (\Add14~1_cout\ & VCC)) # (!\UUT_accel|resY1\(2) & (!\Add14~1_cout\))
--- \Add14~3\ = CARRY((!\UUT_accel|resY1\(2) & !\Add14~1_cout\))
+-- \Add17~2_combout\ = (\UUT_accel|resY1\(2) & (\Add17~1_cout\ & VCC)) # (!\UUT_accel|resY1\(2) & (!\Add17~1_cout\))
+-- \Add17~3\ = CARRY((!\UUT_accel|resY1\(2) & !\Add17~1_cout\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9558,51 +10782,51 @@ GENERIC MAP (
 PORT MAP (
 	dataa => \UUT_accel|resY1\(2),
 	datad => VCC,
-	cin => \Add14~1_cout\,
-	combout => \Add14~2_combout\,
-	cout => \Add14~3\);
+	cin => \Add17~1_cout\,
+	combout => \Add17~2_combout\,
+	cout => \Add17~3\);
 
--- Location: LCCOMB_X45_Y37_N4
-\Add14~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N12
+\Add17~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~4_combout\ = (\UUT_accel|resY1\(3) & (\Add14~3\ $ (GND))) # (!\UUT_accel|resY1\(3) & (!\Add14~3\ & VCC))
--- \Add14~5\ = CARRY((\UUT_accel|resY1\(3) & !\Add14~3\))
+-- \Add17~4_combout\ = (\UUT_accel|resY1\(3) & (\Add17~3\ $ (GND))) # (!\UUT_accel|resY1\(3) & (!\Add17~3\ & VCC))
+-- \Add17~5\ = CARRY((\UUT_accel|resY1\(3) & !\Add17~3\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010010100001010",
+	lut_mask => "1100001100001100",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(3),
+	datab => \UUT_accel|resY1\(3),
 	datad => VCC,
-	cin => \Add14~3\,
-	combout => \Add14~4_combout\,
-	cout => \Add14~5\);
+	cin => \Add17~3\,
+	combout => \Add17~4_combout\,
+	cout => \Add17~5\);
 
--- Location: LCCOMB_X45_Y37_N6
-\Add14~6\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N14
+\Add17~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~6_combout\ = (\UUT_accel|resY1\(4) & (!\Add14~5\)) # (!\UUT_accel|resY1\(4) & (\Add14~5\ & VCC))
--- \Add14~7\ = CARRY((\UUT_accel|resY1\(4) & !\Add14~5\))
+-- \Add17~6_combout\ = (\UUT_accel|resY1\(4) & (!\Add17~5\)) # (!\UUT_accel|resY1\(4) & (\Add17~5\ & VCC))
+-- \Add17~7\ = CARRY((\UUT_accel|resY1\(4) & !\Add17~5\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101000001010",
+	lut_mask => "0011110000001100",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(4),
+	datab => \UUT_accel|resY1\(4),
 	datad => VCC,
-	cin => \Add14~5\,
-	combout => \Add14~6_combout\,
-	cout => \Add14~7\);
+	cin => \Add17~5\,
+	combout => \Add17~6_combout\,
+	cout => \Add17~7\);
 
--- Location: LCCOMB_X45_Y37_N8
-\Add14~8\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N16
+\Add17~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~8_combout\ = (\Add14~7\ & (\UUT_accel|resY1\(4) $ (\UUT_accel|resY1\(5) $ (GND)))) # (!\Add14~7\ & ((\UUT_accel|resY1\(4) $ (!\UUT_accel|resY1\(5))) # (GND)))
--- \Add14~9\ = CARRY((\UUT_accel|resY1\(4) $ (!\UUT_accel|resY1\(5))) # (!\Add14~7\))
+-- \Add17~8_combout\ = (\Add17~7\ & (\UUT_accel|resY1\(5) $ (\UUT_accel|resY1\(4) $ (GND)))) # (!\Add17~7\ & ((\UUT_accel|resY1\(5) $ (!\UUT_accel|resY1\(4))) # (GND)))
+-- \Add17~9\ = CARRY((\UUT_accel|resY1\(5) $ (!\UUT_accel|resY1\(4))) # (!\Add17~7\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9610,18 +10834,18 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(4),
-	datab => \UUT_accel|resY1\(5),
+	dataa => \UUT_accel|resY1\(5),
+	datab => \UUT_accel|resY1\(4),
 	datad => VCC,
-	cin => \Add14~7\,
-	combout => \Add14~8_combout\,
-	cout => \Add14~9\);
+	cin => \Add17~7\,
+	combout => \Add17~8_combout\,
+	cout => \Add17~9\);
 
--- Location: LCCOMB_X45_Y37_N10
-\Add14~10\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N18
+\Add17~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~10_combout\ = (\Add14~9\ & ((\Add5~1_combout\ $ (!\UUT_accel|resY1\(6))))) # (!\Add14~9\ & (\Add5~1_combout\ $ ((\UUT_accel|resY1\(6)))))
--- \Add14~11\ = CARRY((!\Add14~9\ & (\Add5~1_combout\ $ (\UUT_accel|resY1\(6)))))
+-- \Add17~10_combout\ = (\Add17~9\ & ((\UUT_accel|resY1\(6) $ (!\Add8~5_combout\)))) # (!\Add17~9\ & (\UUT_accel|resY1\(6) $ ((\Add8~5_combout\))))
+-- \Add17~11\ = CARRY((!\Add17~9\ & (\UUT_accel|resY1\(6) $ (\Add8~5_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9629,18 +10853,18 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add5~1_combout\,
-	datab => \UUT_accel|resY1\(6),
+	dataa => \UUT_accel|resY1\(6),
+	datab => \Add8~5_combout\,
 	datad => VCC,
-	cin => \Add14~9\,
-	combout => \Add14~10_combout\,
-	cout => \Add14~11\);
+	cin => \Add17~9\,
+	combout => \Add17~10_combout\,
+	cout => \Add17~11\);
 
--- Location: LCCOMB_X45_Y37_N12
-\Add14~12\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N20
+\Add17~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~12_combout\ = (\Add14~11\ & (\Add5~0_combout\ $ (\UUT_accel|resY1\(7) $ (GND)))) # (!\Add14~11\ & ((\Add5~0_combout\ $ (!\UUT_accel|resY1\(7))) # (GND)))
--- \Add14~13\ = CARRY((\Add5~0_combout\ $ (!\UUT_accel|resY1\(7))) # (!\Add14~11\))
+-- \Add17~12_combout\ = (\Add17~11\ & (\UUT_accel|resY1\(7) $ (\Add8~1_combout\ $ (GND)))) # (!\Add17~11\ & ((\UUT_accel|resY1\(7) $ (!\Add8~1_combout\)) # (GND)))
+-- \Add17~13\ = CARRY((\UUT_accel|resY1\(7) $ (!\Add8~1_combout\)) # (!\Add17~11\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9648,18 +10872,18 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add5~0_combout\,
-	datab => \UUT_accel|resY1\(7),
+	dataa => \UUT_accel|resY1\(7),
+	datab => \Add8~1_combout\,
 	datad => VCC,
-	cin => \Add14~11\,
-	combout => \Add14~12_combout\,
-	cout => \Add14~13\);
+	cin => \Add17~11\,
+	combout => \Add17~12_combout\,
+	cout => \Add17~13\);
 
--- Location: LCCOMB_X45_Y37_N14
-\Add14~14\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N22
+\Add17~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~14_combout\ = (\Add14~13\ & ((\UUT_accel|resY2\(0) $ (\Add5~2_combout\)))) # (!\Add14~13\ & (\UUT_accel|resY2\(0) $ ((!\Add5~2_combout\))))
--- \Add14~15\ = CARRY((!\Add14~13\ & (\UUT_accel|resY2\(0) $ (!\Add5~2_combout\))))
+-- \Add17~14_combout\ = (\Add17~13\ & ((\Add8~0_combout\ $ (\UUT_accel|resY2\(0))))) # (!\Add17~13\ & (\Add8~0_combout\ $ ((!\UUT_accel|resY2\(0)))))
+-- \Add17~15\ = CARRY((!\Add17~13\ & (\Add8~0_combout\ $ (!\UUT_accel|resY2\(0)))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9667,17 +10891,17 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY2\(0),
-	datab => \Add5~2_combout\,
+	dataa => \Add8~0_combout\,
+	datab => \UUT_accel|resY2\(0),
 	datad => VCC,
-	cin => \Add14~13\,
-	combout => \Add14~14_combout\,
-	cout => \Add14~15\);
+	cin => \Add17~13\,
+	combout => \Add17~14_combout\,
+	cout => \Add17~15\);
 
--- Location: LCCOMB_X45_Y37_N16
-\Add14~16\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y40_N24
+\Add17~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add14~16_combout\ = \UUT_accel|resY2\(1) $ (\Add14~15\ $ (\Add5~3_combout\))
+-- \Add17~16_combout\ = \UUT_accel|resY2\(1) $ (\Add17~15\ $ (\Add8~6_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9686,30 +10910,14 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	datab => \UUT_accel|resY2\(1),
-	datad => \Add5~3_combout\,
-	cin => \Add14~15\,
-	combout => \Add14~16_combout\);
+	datad => \Add8~6_combout\,
+	cin => \Add17~15\,
+	combout => \Add17~16_combout\);
 
--- Location: LCCOMB_X46_Y34_N20
-\UUT_accel|resY1[0]\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N8
+\LessThan17~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|resY1\(0) = (GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & ((\UUT_accel|iacc|result_reg[0]~reg0_q\))) # (!GLOBAL(\UUT_accel|Selector12~0clkctrl_outclk\) & (\UUT_accel|resY1\(0)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111000011001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|resY1\(0),
-	datac => \UUT_accel|iacc|result_reg[0]~reg0_q\,
-	datad => \UUT_accel|Selector12~0clkctrl_outclk\,
-	combout => \UUT_accel|resY1\(0));
-
--- Location: LCCOMB_X44_Y38_N0
-\LessThan12~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan12~1_cout\ = CARRY((!\iCtlVga|beamY\(0) & \UUT_accel|resY1\(0)))
+-- \LessThan17~1_cout\ = CARRY((!\iCtlVga|beamY\(0) & \UUT_accel|resY1\(0)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9720,12 +10928,12 @@ PORT MAP (
 	dataa => \iCtlVga|beamY\(0),
 	datab => \UUT_accel|resY1\(0),
 	datad => VCC,
-	cout => \LessThan12~1_cout\);
+	cout => \LessThan17~1_cout\);
 
--- Location: LCCOMB_X44_Y38_N2
-\LessThan12~3\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N10
+\LessThan17~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan12~3_cout\ = CARRY((\iCtlVga|beamY\(1) & ((\UUT_accel|resY1\(1)) # (!\LessThan12~1_cout\))) # (!\iCtlVga|beamY\(1) & (\UUT_accel|resY1\(1) & !\LessThan12~1_cout\)))
+-- \LessThan17~3_cout\ = CARRY((\UUT_accel|resY1\(1) & ((\iCtlVga|beamY\(1)) # (!\LessThan17~1_cout\))) # (!\UUT_accel|resY1\(1) & (\iCtlVga|beamY\(1) & !\LessThan17~1_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9733,16 +10941,50 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamY\(1),
-	datab => \UUT_accel|resY1\(1),
+	dataa => \UUT_accel|resY1\(1),
+	datab => \iCtlVga|beamY\(1),
 	datad => VCC,
-	cin => \LessThan12~1_cout\,
-	cout => \LessThan12~3_cout\);
+	cin => \LessThan17~1_cout\,
+	cout => \LessThan17~3_cout\);
 
--- Location: LCCOMB_X44_Y38_N4
-\LessThan12~5\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N12
+\LessThan17~5\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan12~5_cout\ = CARRY((\Add14~2_combout\ & ((!\LessThan12~3_cout\) # (!\iCtlVga|beamY\(2)))) # (!\Add14~2_combout\ & (!\iCtlVga|beamY\(2) & !\LessThan12~3_cout\)))
+-- \LessThan17~5_cout\ = CARRY((\iCtlVga|beamY\(2) & (\Add17~2_combout\ & !\LessThan17~3_cout\)) # (!\iCtlVga|beamY\(2) & ((\Add17~2_combout\) # (!\LessThan17~3_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(2),
+	datab => \Add17~2_combout\,
+	datad => VCC,
+	cin => \LessThan17~3_cout\,
+	cout => \LessThan17~5_cout\);
+
+-- Location: LCCOMB_X45_Y37_N14
+\LessThan17~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan17~7_cout\ = CARRY((\Add17~4_combout\ & (\iCtlVga|beamY\(3) & !\LessThan17~5_cout\)) # (!\Add17~4_combout\ & ((\iCtlVga|beamY\(3)) # (!\LessThan17~5_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add17~4_combout\,
+	datab => \iCtlVga|beamY\(3),
+	datad => VCC,
+	cin => \LessThan17~5_cout\,
+	cout => \LessThan17~7_cout\);
+
+-- Location: LCCOMB_X45_Y37_N16
+\LessThan17~9\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan17~9_cout\ = CARRY((\Add17~6_combout\ & ((!\LessThan17~7_cout\) # (!\iCtlVga|beamY\(4)))) # (!\Add17~6_combout\ & (!\iCtlVga|beamY\(4) & !\LessThan17~7_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9750,50 +10992,16 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add14~2_combout\,
-	datab => \iCtlVga|beamY\(2),
-	datad => VCC,
-	cin => \LessThan12~3_cout\,
-	cout => \LessThan12~5_cout\);
-
--- Location: LCCOMB_X44_Y38_N6
-\LessThan12~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan12~7_cout\ = CARRY((\iCtlVga|beamY\(3) & ((!\LessThan12~5_cout\) # (!\Add14~4_combout\))) # (!\iCtlVga|beamY\(3) & (!\Add14~4_combout\ & !\LessThan12~5_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamY\(3),
-	datab => \Add14~4_combout\,
-	datad => VCC,
-	cin => \LessThan12~5_cout\,
-	cout => \LessThan12~7_cout\);
-
--- Location: LCCOMB_X44_Y38_N8
-\LessThan12~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan12~9_cout\ = CARRY((\Add14~6_combout\ & ((!\LessThan12~7_cout\) # (!\iCtlVga|beamY\(4)))) # (!\Add14~6_combout\ & (!\iCtlVga|beamY\(4) & !\LessThan12~7_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add14~6_combout\,
+	dataa => \Add17~6_combout\,
 	datab => \iCtlVga|beamY\(4),
 	datad => VCC,
-	cin => \LessThan12~7_cout\,
-	cout => \LessThan12~9_cout\);
+	cin => \LessThan17~7_cout\,
+	cout => \LessThan17~9_cout\);
 
--- Location: LCCOMB_X44_Y38_N10
-\LessThan12~11\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N18
+\LessThan17~11\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan12~11_cout\ = CARRY((\iCtlVga|beamY\(5) & ((!\LessThan12~9_cout\) # (!\Add14~8_combout\))) # (!\iCtlVga|beamY\(5) & (!\Add14~8_combout\ & !\LessThan12~9_cout\)))
+-- \LessThan17~11_cout\ = CARRY((\iCtlVga|beamY\(5) & ((!\LessThan17~9_cout\) # (!\Add17~8_combout\))) # (!\iCtlVga|beamY\(5) & (!\Add17~8_combout\ & !\LessThan17~9_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9802,15 +11010,15 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamY\(5),
-	datab => \Add14~8_combout\,
+	datab => \Add17~8_combout\,
 	datad => VCC,
-	cin => \LessThan12~9_cout\,
-	cout => \LessThan12~11_cout\);
+	cin => \LessThan17~9_cout\,
+	cout => \LessThan17~11_cout\);
 
--- Location: LCCOMB_X44_Y38_N12
-\LessThan12~13\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N20
+\LessThan17~13\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan12~13_cout\ = CARRY((\Add14~10_combout\ & ((!\LessThan12~11_cout\) # (!\iCtlVga|beamY\(6)))) # (!\Add14~10_combout\ & (!\iCtlVga|beamY\(6) & !\LessThan12~11_cout\)))
+-- \LessThan17~13_cout\ = CARRY((\Add17~10_combout\ & ((!\LessThan17~11_cout\) # (!\iCtlVga|beamY\(6)))) # (!\Add17~10_combout\ & (!\iCtlVga|beamY\(6) & !\LessThan17~11_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9818,16 +11026,16 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add14~10_combout\,
+	dataa => \Add17~10_combout\,
 	datab => \iCtlVga|beamY\(6),
 	datad => VCC,
-	cin => \LessThan12~11_cout\,
-	cout => \LessThan12~13_cout\);
+	cin => \LessThan17~11_cout\,
+	cout => \LessThan17~13_cout\);
 
--- Location: LCCOMB_X44_Y38_N14
-\LessThan12~15\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N22
+\LessThan17~15\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan12~15_cout\ = CARRY((\iCtlVga|beamY\(7) & ((!\LessThan12~13_cout\) # (!\Add14~12_combout\))) # (!\iCtlVga|beamY\(7) & (!\Add14~12_combout\ & !\LessThan12~13_cout\)))
+-- \LessThan17~15_cout\ = CARRY((\iCtlVga|beamY\(7) & ((!\LessThan17~13_cout\) # (!\Add17~12_combout\))) # (!\iCtlVga|beamY\(7) & (!\Add17~12_combout\ & !\LessThan17~13_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9836,66 +11044,49 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamY\(7),
-	datab => \Add14~12_combout\,
+	datab => \Add17~12_combout\,
 	datad => VCC,
-	cin => \LessThan12~13_cout\,
-	cout => \LessThan12~15_cout\);
+	cin => \LessThan17~13_cout\,
+	cout => \LessThan17~15_cout\);
 
--- Location: LCCOMB_X44_Y38_N16
-\LessThan12~17\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N24
+\LessThan17~17\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan12~17_cout\ = CARRY((\iCtlVga|beamY\(8) & (\Add14~14_combout\ & !\LessThan12~15_cout\)) # (!\iCtlVga|beamY\(8) & ((\Add14~14_combout\) # (!\LessThan12~15_cout\))))
+-- \LessThan17~17_cout\ = CARRY((\Add17~14_combout\ & ((!\LessThan17~15_cout\) # (!\iCtlVga|beamY\(8)))) # (!\Add17~14_combout\ & (!\iCtlVga|beamY\(8) & !\LessThan17~15_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000001001101",
+	lut_mask => "0000000000101011",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamY\(8),
-	datab => \Add14~14_combout\,
+	dataa => \Add17~14_combout\,
+	datab => \iCtlVga|beamY\(8),
 	datad => VCC,
-	cin => \LessThan12~15_cout\,
-	cout => \LessThan12~17_cout\);
+	cin => \LessThan17~15_cout\,
+	cout => \LessThan17~17_cout\);
 
--- Location: LCCOMB_X44_Y38_N18
-\LessThan12~18\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N26
+\LessThan17~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan12~18_combout\ = (\iCtlVga|beamY\(9) & (\LessThan12~17_cout\ & \Add14~16_combout\)) # (!\iCtlVga|beamY\(9) & ((\LessThan12~17_cout\) # (\Add14~16_combout\)))
+-- \LessThan17~18_combout\ = (\iCtlVga|beamY\(9) & (\LessThan17~17_cout\ & \Add17~16_combout\)) # (!\iCtlVga|beamY\(9) & ((\LessThan17~17_cout\) # (\Add17~16_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111001100110000",
+	lut_mask => "1111010101010000",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \iCtlVga|beamY\(9),
-	datad => \Add14~16_combout\,
-	cin => \LessThan12~17_cout\,
-	combout => \LessThan12~18_combout\);
+	dataa => \iCtlVga|beamY\(9),
+	datad => \Add17~16_combout\,
+	cin => \LessThan17~17_cout\,
+	combout => \LessThan17~18_combout\);
 
--- Location: LCCOMB_X45_Y35_N2
-\gin~12\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N0
+\Add18~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~12_combout\ = (\Add3~12_combout\ & (!\iCtlVga|beamX\(6) & (\Add3~14_combout\ $ (\iCtlVga|beamX\(7))))) # (!\Add3~12_combout\ & (\iCtlVga|beamX\(6) & (\Add3~14_combout\ $ (!\iCtlVga|beamX\(7)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0100001000011000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add3~12_combout\,
-	datab => \Add3~14_combout\,
-	datac => \iCtlVga|beamX\(6),
-	datad => \iCtlVga|beamX\(7),
-	combout => \gin~12_combout\);
-
--- Location: LCCOMB_X44_Y34_N8
-\Add15~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add15~0_combout\ = (\UUT_accel|resY1\(1) & (\UUT_accel|resY1\(2) $ (VCC))) # (!\UUT_accel|resY1\(1) & (\UUT_accel|resY1\(2) & VCC))
--- \Add15~1\ = CARRY((\UUT_accel|resY1\(1) & \UUT_accel|resY1\(2)))
+-- \Add18~0_combout\ = (\UUT_accel|resY1\(1) & (\UUT_accel|resY1\(2) $ (VCC))) # (!\UUT_accel|resY1\(1) & (\UUT_accel|resY1\(2) & VCC))
+-- \Add18~1\ = CARRY((\UUT_accel|resY1\(1) & \UUT_accel|resY1\(2)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9906,14 +11097,14 @@ PORT MAP (
 	dataa => \UUT_accel|resY1\(1),
 	datab => \UUT_accel|resY1\(2),
 	datad => VCC,
-	combout => \Add15~0_combout\,
-	cout => \Add15~1\);
+	combout => \Add18~0_combout\,
+	cout => \Add18~1\);
 
--- Location: LCCOMB_X44_Y34_N10
-\Add15~2\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N2
+\Add18~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add15~2_combout\ = (\UUT_accel|resY1\(3) & (\Add15~1\ & VCC)) # (!\UUT_accel|resY1\(3) & (!\Add15~1\))
--- \Add15~3\ = CARRY((!\UUT_accel|resY1\(3) & !\Add15~1\))
+-- \Add18~2_combout\ = (\UUT_accel|resY1\(3) & (\Add18~1\ & VCC)) # (!\UUT_accel|resY1\(3) & (!\Add18~1\))
+-- \Add18~3\ = CARRY((!\UUT_accel|resY1\(3) & !\Add18~1\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9923,33 +11114,33 @@ GENERIC MAP (
 PORT MAP (
 	datab => \UUT_accel|resY1\(3),
 	datad => VCC,
-	cin => \Add15~1\,
-	combout => \Add15~2_combout\,
-	cout => \Add15~3\);
+	cin => \Add18~1\,
+	combout => \Add18~2_combout\,
+	cout => \Add18~3\);
 
--- Location: LCCOMB_X44_Y34_N12
-\Add15~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N4
+\Add18~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add15~4_combout\ = (\UUT_accel|resY1\(4) & (!\Add15~3\ & VCC)) # (!\UUT_accel|resY1\(4) & (\Add15~3\ $ (GND)))
--- \Add15~5\ = CARRY((!\UUT_accel|resY1\(4) & !\Add15~3\))
+-- \Add18~4_combout\ = (\UUT_accel|resY1\(4) & (!\Add18~3\ & VCC)) # (!\UUT_accel|resY1\(4) & (\Add18~3\ $ (GND)))
+-- \Add18~5\ = CARRY((!\UUT_accel|resY1\(4) & !\Add18~3\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101000000101",
+	lut_mask => "0011110000000011",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(4),
+	datab => \UUT_accel|resY1\(4),
 	datad => VCC,
-	cin => \Add15~3\,
-	combout => \Add15~4_combout\,
-	cout => \Add15~5\);
+	cin => \Add18~3\,
+	combout => \Add18~4_combout\,
+	cout => \Add18~5\);
 
--- Location: LCCOMB_X44_Y34_N14
-\Add15~6\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N6
+\Add18~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add15~6_combout\ = (\Add15~5\ & (\UUT_accel|resY1\(4) $ ((\UUT_accel|resY1\(5))))) # (!\Add15~5\ & ((\UUT_accel|resY1\(4) $ (!\UUT_accel|resY1\(5))) # (GND)))
--- \Add15~7\ = CARRY((\UUT_accel|resY1\(4) $ (\UUT_accel|resY1\(5))) # (!\Add15~5\))
+-- \Add18~6_combout\ = (\Add18~5\ & (\UUT_accel|resY1\(5) $ ((\UUT_accel|resY1\(4))))) # (!\Add18~5\ & ((\UUT_accel|resY1\(5) $ (!\UUT_accel|resY1\(4))) # (GND)))
+-- \Add18~7\ = CARRY((\UUT_accel|resY1\(5) $ (\UUT_accel|resY1\(4))) # (!\Add18~5\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9957,18 +11148,18 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(4),
-	datab => \UUT_accel|resY1\(5),
+	dataa => \UUT_accel|resY1\(5),
+	datab => \UUT_accel|resY1\(4),
 	datad => VCC,
-	cin => \Add15~5\,
-	combout => \Add15~6_combout\,
-	cout => \Add15~7\);
+	cin => \Add18~5\,
+	combout => \Add18~6_combout\,
+	cout => \Add18~7\);
 
--- Location: LCCOMB_X44_Y34_N16
-\Add15~8\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N8
+\Add18~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add15~8_combout\ = (\Add15~7\ & ((\UUT_accel|resY1\(6) $ (!\Add5~1_combout\)))) # (!\Add15~7\ & (\UUT_accel|resY1\(6) $ (\Add5~1_combout\ $ (GND))))
--- \Add15~9\ = CARRY((!\Add15~7\ & (\UUT_accel|resY1\(6) $ (!\Add5~1_combout\))))
+-- \Add18~8_combout\ = (\Add18~7\ & ((\Add8~5_combout\ $ (!\UUT_accel|resY1\(6))))) # (!\Add18~7\ & (\Add8~5_combout\ $ (\UUT_accel|resY1\(6) $ (GND))))
+-- \Add18~9\ = CARRY((!\Add18~7\ & (\Add8~5_combout\ $ (!\UUT_accel|resY1\(6)))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9976,18 +11167,18 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(6),
-	datab => \Add5~1_combout\,
+	dataa => \Add8~5_combout\,
+	datab => \UUT_accel|resY1\(6),
 	datad => VCC,
-	cin => \Add15~7\,
-	combout => \Add15~8_combout\,
-	cout => \Add15~9\);
+	cin => \Add18~7\,
+	combout => \Add18~8_combout\,
+	cout => \Add18~9\);
 
--- Location: LCCOMB_X44_Y34_N18
-\Add15~10\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N10
+\Add18~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add15~10_combout\ = (\Add15~9\ & (\UUT_accel|resY1\(7) $ ((\Add5~0_combout\)))) # (!\Add15~9\ & ((\UUT_accel|resY1\(7) $ (!\Add5~0_combout\)) # (GND)))
--- \Add15~11\ = CARRY((\UUT_accel|resY1\(7) $ (\Add5~0_combout\)) # (!\Add15~9\))
+-- \Add18~10_combout\ = (\Add18~9\ & (\UUT_accel|resY1\(7) $ ((\Add8~1_combout\)))) # (!\Add18~9\ & ((\UUT_accel|resY1\(7) $ (!\Add8~1_combout\)) # (GND)))
+-- \Add18~11\ = CARRY((\UUT_accel|resY1\(7) $ (\Add8~1_combout\)) # (!\Add18~9\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -9996,17 +11187,17 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \UUT_accel|resY1\(7),
-	datab => \Add5~0_combout\,
+	datab => \Add8~1_combout\,
 	datad => VCC,
-	cin => \Add15~9\,
-	combout => \Add15~10_combout\,
-	cout => \Add15~11\);
+	cin => \Add18~9\,
+	combout => \Add18~10_combout\,
+	cout => \Add18~11\);
 
--- Location: LCCOMB_X44_Y34_N20
-\Add15~12\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N12
+\Add18~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add15~12_combout\ = (\Add15~11\ & ((\UUT_accel|resY2\(0) $ (\Add5~2_combout\)))) # (!\Add15~11\ & (\UUT_accel|resY2\(0) $ (\Add5~2_combout\ $ (VCC))))
--- \Add15~13\ = CARRY((!\Add15~11\ & (\UUT_accel|resY2\(0) $ (\Add5~2_combout\))))
+-- \Add18~12_combout\ = (\Add18~11\ & ((\UUT_accel|resY2\(0) $ (\Add8~0_combout\)))) # (!\Add18~11\ & (\UUT_accel|resY2\(0) $ (\Add8~0_combout\ $ (VCC))))
+-- \Add18~13\ = CARRY((!\Add18~11\ & (\UUT_accel|resY2\(0) $ (\Add8~0_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10015,32 +11206,32 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \UUT_accel|resY2\(0),
-	datab => \Add5~2_combout\,
+	datab => \Add8~0_combout\,
 	datad => VCC,
-	cin => \Add15~11\,
-	combout => \Add15~12_combout\,
-	cout => \Add15~13\);
+	cin => \Add18~11\,
+	combout => \Add18~12_combout\,
+	cout => \Add18~13\);
 
--- Location: LCCOMB_X44_Y34_N22
-\Add15~14\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X47_Y40_N14
+\Add18~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add15~14_combout\ = \UUT_accel|resY2\(1) $ (\Add15~13\ $ (\Add5~3_combout\))
+-- \Add18~14_combout\ = \UUT_accel|resY2\(1) $ (\Add18~13\ $ (\Add8~6_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010010101011010",
+	lut_mask => "1100001100111100",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY2\(1),
-	datad => \Add5~3_combout\,
-	cin => \Add15~13\,
-	combout => \Add15~14_combout\);
+	datab => \UUT_accel|resY2\(1),
+	datad => \Add8~6_combout\,
+	cin => \Add18~13\,
+	combout => \Add18~14_combout\);
 
--- Location: LCCOMB_X45_Y38_N10
-\LessThan13~1\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N0
+\LessThan18~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~1_cout\ = CARRY((\iCtlVga|beamY\(0) & !\UUT_accel|resY1\(0)))
+-- \LessThan18~1_cout\ = CARRY((\iCtlVga|beamY\(0) & !\UUT_accel|resY1\(0)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10051,12 +11242,12 @@ PORT MAP (
 	dataa => \iCtlVga|beamY\(0),
 	datab => \UUT_accel|resY1\(0),
 	datad => VCC,
-	cout => \LessThan13~1_cout\);
+	cout => \LessThan18~1_cout\);
 
--- Location: LCCOMB_X45_Y38_N12
-\LessThan13~3\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N2
+\LessThan18~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~3_cout\ = CARRY((\UUT_accel|resY1\(1) & (!\iCtlVga|beamY\(1) & !\LessThan13~1_cout\)) # (!\UUT_accel|resY1\(1) & ((!\LessThan13~1_cout\) # (!\iCtlVga|beamY\(1)))))
+-- \LessThan18~3_cout\ = CARRY((\UUT_accel|resY1\(1) & (!\iCtlVga|beamY\(1) & !\LessThan18~1_cout\)) # (!\UUT_accel|resY1\(1) & ((!\LessThan18~1_cout\) # (!\iCtlVga|beamY\(1)))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10067,30 +11258,30 @@ PORT MAP (
 	dataa => \UUT_accel|resY1\(1),
 	datab => \iCtlVga|beamY\(1),
 	datad => VCC,
-	cin => \LessThan13~1_cout\,
-	cout => \LessThan13~3_cout\);
+	cin => \LessThan18~1_cout\,
+	cout => \LessThan18~3_cout\);
 
--- Location: LCCOMB_X45_Y38_N14
-\LessThan13~5\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N4
+\LessThan18~5\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~5_cout\ = CARRY((\Add15~0_combout\ & (\iCtlVga|beamY\(2) & !\LessThan13~3_cout\)) # (!\Add15~0_combout\ & ((\iCtlVga|beamY\(2)) # (!\LessThan13~3_cout\))))
+-- \LessThan18~5_cout\ = CARRY((\iCtlVga|beamY\(2) & ((!\LessThan18~3_cout\) # (!\Add18~0_combout\))) # (!\iCtlVga|beamY\(2) & (!\Add18~0_combout\ & !\LessThan18~3_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000001001101",
+	lut_mask => "0000000000101011",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add15~0_combout\,
-	datab => \iCtlVga|beamY\(2),
+	dataa => \iCtlVga|beamY\(2),
+	datab => \Add18~0_combout\,
 	datad => VCC,
-	cin => \LessThan13~3_cout\,
-	cout => \LessThan13~5_cout\);
+	cin => \LessThan18~3_cout\,
+	cout => \LessThan18~5_cout\);
 
--- Location: LCCOMB_X45_Y38_N16
-\LessThan13~7\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N6
+\LessThan18~7\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~7_cout\ = CARRY((\iCtlVga|beamY\(3) & (\Add15~2_combout\ & !\LessThan13~5_cout\)) # (!\iCtlVga|beamY\(3) & ((\Add15~2_combout\) # (!\LessThan13~5_cout\))))
+-- \LessThan18~7_cout\ = CARRY((\iCtlVga|beamY\(3) & (\Add18~2_combout\ & !\LessThan18~5_cout\)) # (!\iCtlVga|beamY\(3) & ((\Add18~2_combout\) # (!\LessThan18~5_cout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10099,15 +11290,32 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamY\(3),
-	datab => \Add15~2_combout\,
+	datab => \Add18~2_combout\,
 	datad => VCC,
-	cin => \LessThan13~5_cout\,
-	cout => \LessThan13~7_cout\);
+	cin => \LessThan18~5_cout\,
+	cout => \LessThan18~7_cout\);
 
--- Location: LCCOMB_X45_Y38_N18
-\LessThan13~9\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N8
+\LessThan18~9\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~9_cout\ = CARRY((\iCtlVga|beamY\(4) & ((!\LessThan13~7_cout\) # (!\Add15~4_combout\))) # (!\iCtlVga|beamY\(4) & (!\Add15~4_combout\ & !\LessThan13~7_cout\)))
+-- \LessThan18~9_cout\ = CARRY((\Add18~4_combout\ & (\iCtlVga|beamY\(4) & !\LessThan18~7_cout\)) # (!\Add18~4_combout\ & ((\iCtlVga|beamY\(4)) # (!\LessThan18~7_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add18~4_combout\,
+	datab => \iCtlVga|beamY\(4),
+	datad => VCC,
+	cin => \LessThan18~7_cout\,
+	cout => \LessThan18~9_cout\);
+
+-- Location: LCCOMB_X46_Y37_N10
+\LessThan18~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan18~11_cout\ = CARRY((\Add18~6_combout\ & ((!\LessThan18~9_cout\) # (!\iCtlVga|beamY\(5)))) # (!\Add18~6_combout\ & (!\iCtlVga|beamY\(5) & !\LessThan18~9_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10115,33 +11323,16 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamY\(4),
-	datab => \Add15~4_combout\,
-	datad => VCC,
-	cin => \LessThan13~7_cout\,
-	cout => \LessThan13~9_cout\);
-
--- Location: LCCOMB_X45_Y38_N20
-\LessThan13~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan13~11_cout\ = CARRY((\Add15~6_combout\ & ((!\LessThan13~9_cout\) # (!\iCtlVga|beamY\(5)))) # (!\Add15~6_combout\ & (!\iCtlVga|beamY\(5) & !\LessThan13~9_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add15~6_combout\,
+	dataa => \Add18~6_combout\,
 	datab => \iCtlVga|beamY\(5),
 	datad => VCC,
-	cin => \LessThan13~9_cout\,
-	cout => \LessThan13~11_cout\);
+	cin => \LessThan18~9_cout\,
+	cout => \LessThan18~11_cout\);
 
--- Location: LCCOMB_X45_Y38_N22
-\LessThan13~13\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N12
+\LessThan18~13\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~13_cout\ = CARRY((\iCtlVga|beamY\(6) & ((!\LessThan13~11_cout\) # (!\Add15~8_combout\))) # (!\iCtlVga|beamY\(6) & (!\Add15~8_combout\ & !\LessThan13~11_cout\)))
+-- \LessThan18~13_cout\ = CARRY((\iCtlVga|beamY\(6) & ((!\LessThan18~11_cout\) # (!\Add18~8_combout\))) # (!\iCtlVga|beamY\(6) & (!\Add18~8_combout\ & !\LessThan18~11_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10150,15 +11341,15 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamY\(6),
-	datab => \Add15~8_combout\,
+	datab => \Add18~8_combout\,
 	datad => VCC,
-	cin => \LessThan13~11_cout\,
-	cout => \LessThan13~13_cout\);
+	cin => \LessThan18~11_cout\,
+	cout => \LessThan18~13_cout\);
 
--- Location: LCCOMB_X45_Y38_N24
-\LessThan13~15\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N14
+\LessThan18~15\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~15_cout\ = CARRY((\iCtlVga|beamY\(7) & (\Add15~10_combout\ & !\LessThan13~13_cout\)) # (!\iCtlVga|beamY\(7) & ((\Add15~10_combout\) # (!\LessThan13~13_cout\))))
+-- \LessThan18~15_cout\ = CARRY((\iCtlVga|beamY\(7) & (\Add18~10_combout\ & !\LessThan18~13_cout\)) # (!\iCtlVga|beamY\(7) & ((\Add18~10_combout\) # (!\LessThan18~13_cout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10167,15 +11358,15 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamY\(7),
-	datab => \Add15~10_combout\,
+	datab => \Add18~10_combout\,
 	datad => VCC,
-	cin => \LessThan13~13_cout\,
-	cout => \LessThan13~15_cout\);
+	cin => \LessThan18~13_cout\,
+	cout => \LessThan18~15_cout\);
 
--- Location: LCCOMB_X45_Y38_N26
-\LessThan13~17\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N16
+\LessThan18~17\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~17_cout\ = CARRY((\Add15~12_combout\ & (\iCtlVga|beamY\(8) & !\LessThan13~15_cout\)) # (!\Add15~12_combout\ & ((\iCtlVga|beamY\(8)) # (!\LessThan13~15_cout\))))
+-- \LessThan18~17_cout\ = CARRY((\Add18~12_combout\ & (\iCtlVga|beamY\(8) & !\LessThan18~15_cout\)) # (!\Add18~12_combout\ & ((\iCtlVga|beamY\(8)) # (!\LessThan18~15_cout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10183,16 +11374,16 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add15~12_combout\,
+	dataa => \Add18~12_combout\,
 	datab => \iCtlVga|beamY\(8),
 	datad => VCC,
-	cin => \LessThan13~15_cout\,
-	cout => \LessThan13~17_cout\);
+	cin => \LessThan18~15_cout\,
+	cout => \LessThan18~17_cout\);
 
--- Location: LCCOMB_X45_Y38_N28
-\LessThan13~18\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N18
+\LessThan18~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan13~18_combout\ = (\iCtlVga|beamY\(9) & ((\LessThan13~17_cout\) # (!\Add15~14_combout\))) # (!\iCtlVga|beamY\(9) & (\LessThan13~17_cout\ & !\Add15~14_combout\))
+-- \LessThan18~18_combout\ = (\iCtlVga|beamY\(9) & ((\LessThan18~17_cout\) # (!\Add18~14_combout\))) # (!\iCtlVga|beamY\(9) & (\LessThan18~17_cout\ & !\Add18~14_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10201,80 +11392,167 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamY\(9),
-	datad => \Add15~14_combout\,
-	cin => \LessThan13~17_cout\,
-	combout => \LessThan13~18_combout\);
+	datad => \Add18~14_combout\,
+	cin => \LessThan18~17_cout\,
+	combout => \LessThan18~18_combout\);
 
--- Location: LCCOMB_X46_Y35_N12
+-- Location: LCCOMB_X49_Y37_N6
 \gin~13\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~13_combout\ = (!\LessThan12~18_combout\ & (\gin~12_combout\ & !\LessThan13~18_combout\))
+-- \gin~13_combout\ = (\gin~12_combout\ & (\gin~7_combout\ & (!\LessThan17~18_combout\ & !\LessThan18~18_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000001000100",
+	lut_mask => "0000000000001000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \LessThan12~18_combout\,
-	datab => \gin~12_combout\,
-	datad => \LessThan13~18_combout\,
+	dataa => \gin~12_combout\,
+	datab => \gin~7_combout\,
+	datac => \LessThan17~18_combout\,
+	datad => \LessThan18~18_combout\,
 	combout => \gin~13_combout\);
 
--- Location: LCCOMB_X46_Y35_N4
-\iCtlVga|greenComb[0]~5\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N26
+\iCtlVga|greenComb[0]~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|greenComb[0]~5_combout\ = (\gin~13_combout\) # ((\iCtlVga|greenComb[0]~2_combout\ & (\iCtlVga|greenComb[0]~0_combout\ & \iCtlVga|beamY\(8))))
+-- \iCtlVga|greenComb[0]~0_combout\ = (!\iCtlVga|beamY\(9) & (!\shoot~input_o\ & (\iCtlVga|beamY\(6) & \iCtlVga|beamY\(7))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111110000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|greenComb[0]~2_combout\,
-	datab => \iCtlVga|greenComb[0]~0_combout\,
-	datac => \iCtlVga|beamY\(8),
-	datad => \gin~13_combout\,
-	combout => \iCtlVga|greenComb[0]~5_combout\);
-
--- Location: LCCOMB_X45_Y38_N4
-\Equal35~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Equal35~0_combout\ = \iCtlVga|beamY\(9) $ (\UUT_accel|resY2\(1))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0101010110101010",
+	lut_mask => "0001000000000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamY\(9),
-	datad => \UUT_accel|resY2\(1),
-	combout => \Equal35~0_combout\);
+	datab => \shoot~input_o\,
+	datac => \iCtlVga|beamY\(6),
+	datad => \iCtlVga|beamY\(7),
+	combout => \iCtlVga|greenComb[0]~0_combout\);
 
--- Location: LCCOMB_X45_Y38_N6
-\gin~5\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N6
+\gin~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~5_combout\ = (\Add5~2_combout\ & ((\UUT_accel|resY2\(0) & (\Equal35~0_combout\ & !\iCtlVga|beamY\(8))) # (!\UUT_accel|resY2\(0) & (!\Equal35~0_combout\ & \iCtlVga|beamY\(8))))) # (!\Add5~2_combout\ & (!\Equal35~0_combout\ & (\UUT_accel|resY2\(0) $ 
--- (!\iCtlVga|beamY\(8)))))
+-- \gin~14_combout\ = (\iCtlVga|beamY\(4)) # ((\iCtlVga|beamY\(5) & ((\iCtlVga|beamY\(0)) # (\iCtlVga|beamY\(1)))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000011010000001",
+	lut_mask => "1111111011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add5~2_combout\,
-	datab => \UUT_accel|resY2\(0),
-	datac => \Equal35~0_combout\,
-	datad => \iCtlVga|beamY\(8),
-	combout => \gin~5_combout\);
+	dataa => \iCtlVga|beamY\(0),
+	datab => \iCtlVga|beamY\(4),
+	datac => \iCtlVga|beamY\(1),
+	datad => \iCtlVga|beamY\(5),
+	combout => \gin~14_combout\);
 
--- Location: LCCOMB_X45_Y35_N24
-\gin~6\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y37_N2
+\gin~15\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~6_combout\ = (\iCtlVga|beamY\(3) & (\UUT_accel|resY1\(3) & (\iCtlVga|beamY\(2) $ (!\UUT_accel|resY1\(2))))) # (!\iCtlVga|beamY\(3) & (!\UUT_accel|resY1\(3) & (\iCtlVga|beamY\(2) $ (!\UUT_accel|resY1\(2)))))
+-- \gin~15_combout\ = (\iCtlVga|beamY\(5) & (!\iCtlVga|beamY\(2) & (!\iCtlVga|beamY\(3) & !\gin~14_combout\))) # (!\iCtlVga|beamY\(5) & ((\gin~14_combout\) # ((\iCtlVga|beamY\(2) & \iCtlVga|beamY\(3)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000111100011000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamY\(2),
+	datab => \iCtlVga|beamY\(3),
+	datac => \iCtlVga|beamY\(5),
+	datad => \gin~14_combout\,
+	combout => \gin~15_combout\);
+
+-- Location: LCCOMB_X46_Y37_N20
+\iCtlVga|greenComb[0]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|greenComb[0]~1_combout\ = (\iCtlVga|greenComb[0]~0_combout\ & (\iCtlVga|beamY\(8) & (\LessThan0~0_combout\ & \gin~15_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000000000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|greenComb[0]~0_combout\,
+	datab => \iCtlVga|beamY\(8),
+	datac => \LessThan0~0_combout\,
+	datad => \gin~15_combout\,
+	combout => \iCtlVga|greenComb[0]~1_combout\);
+
+-- Location: LCCOMB_X46_Y37_N30
+\gin~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~1_combout\ = (\iCtlVga|beamY\(4) & (!\UUT_accel|resY1\(4) & (\UUT_accel|resY1\(5) $ (\iCtlVga|beamY\(5))))) # (!\iCtlVga|beamY\(4) & (\UUT_accel|resY1\(4) & (\UUT_accel|resY1\(5) $ (!\iCtlVga|beamY\(5)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000100101100000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(5),
+	datab => \iCtlVga|beamY\(5),
+	datac => \iCtlVga|beamY\(4),
+	datad => \UUT_accel|resY1\(4),
+	combout => \gin~1_combout\);
+
+-- Location: LCCOMB_X45_Y37_N30
+\gin~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~3_combout\ = (\Add8~3_combout\ & (!\iCtlVga|beamY\(6) & (\iCtlVga|beamY\(7) $ (\Add8~4_combout\)))) # (!\Add8~3_combout\ & (\iCtlVga|beamY\(6) & (\iCtlVga|beamY\(7) $ (\Add8~4_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0001010000101000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add8~3_combout\,
+	datab => \iCtlVga|beamY\(7),
+	datac => \Add8~4_combout\,
+	datad => \iCtlVga|beamY\(6),
+	combout => \gin~3_combout\);
+
+-- Location: LCCOMB_X45_Y37_N28
+\gin~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~2_combout\ = (\UUT_accel|resY1\(1) & (\iCtlVga|beamY\(1) & (\UUT_accel|resY1\(0) $ (!\iCtlVga|beamY\(0))))) # (!\UUT_accel|resY1\(1) & (!\iCtlVga|beamY\(1) & (\UUT_accel|resY1\(0) $ (!\iCtlVga|beamY\(0)))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1001000000001001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|resY1\(1),
+	datab => \iCtlVga|beamY\(1),
+	datac => \UUT_accel|resY1\(0),
+	datad => \iCtlVga|beamY\(0),
+	combout => \gin~2_combout\);
+
+-- Location: LCCOMB_X45_Y37_N4
+\gin~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~4_combout\ = (\gin~3_combout\ & (\gin~2_combout\ & (\iCtlVga|beamY\(8) $ (!\Add8~2_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000001000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \gin~3_combout\,
+	datab => \iCtlVga|beamY\(8),
+	datac => \Add8~2_combout\,
+	datad => \gin~2_combout\,
+	combout => \gin~4_combout\);
+
+-- Location: LCCOMB_X46_Y37_N24
+\gin~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \gin~0_combout\ = (\iCtlVga|beamY\(3) & (\UUT_accel|resY1\(3) & (\UUT_accel|resY1\(2) $ (!\iCtlVga|beamY\(2))))) # (!\iCtlVga|beamY\(3) & (!\UUT_accel|resY1\(3) & (\UUT_accel|resY1\(2) $ (!\iCtlVga|beamY\(2)))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10284,49 +11562,97 @@ GENERIC MAP (
 PORT MAP (
 	dataa => \iCtlVga|beamY\(3),
 	datab => \UUT_accel|resY1\(3),
-	datac => \iCtlVga|beamY\(2),
-	datad => \UUT_accel|resY1\(2),
-	combout => \gin~6_combout\);
+	datac => \UUT_accel|resY1\(2),
+	datad => \iCtlVga|beamY\(2),
+	combout => \gin~0_combout\);
 
--- Location: LCCOMB_X44_Y37_N16
-\gin~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y37_N28
+\gin~5\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~4_combout\ = (\UUT_accel|resY1\(4) & (!\iCtlVga|beamY\(4) & (\UUT_accel|resY1\(5) $ (!\iCtlVga|beamY\(5))))) # (!\UUT_accel|resY1\(4) & (\iCtlVga|beamY\(4) & (\UUT_accel|resY1\(5) $ (\iCtlVga|beamY\(5)))))
+-- \gin~5_combout\ = (\gin~1_combout\ & (\gin~4_combout\ & (\LessThan0~0_combout\ & \gin~0_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0001100000100100",
+	lut_mask => "1000000000000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|resY1\(5),
-	datab => \UUT_accel|resY1\(4),
-	datac => \iCtlVga|beamY\(4),
-	datad => \iCtlVga|beamY\(5),
-	combout => \gin~4_combout\);
+	dataa => \gin~1_combout\,
+	datab => \gin~4_combout\,
+	datac => \LessThan0~0_combout\,
+	datad => \gin~0_combout\,
+	combout => \gin~5_combout\);
 
--- Location: LCCOMB_X46_Y34_N0
-\Add12~0\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X45_Y39_N6
+\Equal19~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~0_combout\ = \Add3~2_combout\ $ (VCC)
--- \Add12~1\ = CARRY(\Add3~2_combout\)
+-- \Equal19~0_combout\ = \iCtlVga|beamY\(9) $ (\UUT_accel|resY2\(1) $ (((\UUT_accel|resY2\(0) & \Add8~0_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011001111001100",
+	lut_mask => "1001010101101010",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~2_combout\,
+	dataa => \iCtlVga|beamY\(9),
+	datab => \UUT_accel|resY2\(0),
+	datac => \Add8~0_combout\,
+	datad => \UUT_accel|resY2\(1),
+	combout => \Equal19~0_combout\);
+
+-- Location: LCCOMB_X50_Y38_N30
+\Add7~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add7~0_combout\ = (\Add6~16_combout\) # ((\Add6~12_combout\ & \Add6~14_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111100011111000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add6~12_combout\,
+	datab => \Add6~14_combout\,
+	datac => \Add6~16_combout\,
+	combout => \Add7~0_combout\);
+
+-- Location: LCCOMB_X50_Y38_N28
+\Add7~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add7~1_combout\ = (\Add6~12_combout\ & \Add6~14_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000000000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \Add6~12_combout\,
+	datad => \Add6~14_combout\,
+	combout => \Add7~1_combout\);
+
+-- Location: LCCOMB_X51_Y37_N14
+\Add15~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add15~0_combout\ = \Add6~2_combout\ $ (VCC)
+-- \Add15~1\ = CARRY(\Add6~2_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101010110101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add6~2_combout\,
 	datad => VCC,
-	combout => \Add12~0_combout\,
-	cout => \Add12~1\);
+	combout => \Add15~0_combout\,
+	cout => \Add15~1\);
 
--- Location: LCCOMB_X46_Y34_N2
-\Add12~2\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N16
+\Add15~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~2_combout\ = (\Add3~4_combout\ & (\Add12~1\ & VCC)) # (!\Add3~4_combout\ & (!\Add12~1\))
--- \Add12~3\ = CARRY((!\Add3~4_combout\ & !\Add12~1\))
+-- \Add15~2_combout\ = (\Add6~4_combout\ & (\Add15~1\ & VCC)) # (!\Add6~4_combout\ & (!\Add15~1\))
+-- \Add15~3\ = CARRY((!\Add6~4_combout\ & !\Add15~1\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10334,17 +11660,17 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~4_combout\,
+	datab => \Add6~4_combout\,
 	datad => VCC,
-	cin => \Add12~1\,
-	combout => \Add12~2_combout\,
-	cout => \Add12~3\);
+	cin => \Add15~1\,
+	combout => \Add15~2_combout\,
+	cout => \Add15~3\);
 
--- Location: LCCOMB_X46_Y34_N4
-\Add12~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N18
+\Add15~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~4_combout\ = (\Add3~6_combout\ & (\Add12~3\ $ (GND))) # (!\Add3~6_combout\ & (!\Add12~3\ & VCC))
--- \Add12~5\ = CARRY((\Add3~6_combout\ & !\Add12~3\))
+-- \Add15~4_combout\ = (\Add6~6_combout\ & (\Add15~3\ $ (GND))) # (!\Add6~6_combout\ & (!\Add15~3\ & VCC))
+-- \Add15~5\ = CARRY((\Add6~6_combout\ & !\Add15~3\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10352,17 +11678,17 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~6_combout\,
+	dataa => \Add6~6_combout\,
 	datad => VCC,
-	cin => \Add12~3\,
-	combout => \Add12~4_combout\,
-	cout => \Add12~5\);
+	cin => \Add15~3\,
+	combout => \Add15~4_combout\,
+	cout => \Add15~5\);
 
--- Location: LCCOMB_X46_Y34_N6
-\Add12~6\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N20
+\Add15~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~6_combout\ = (\Add3~8_combout\ & (\Add12~5\ & VCC)) # (!\Add3~8_combout\ & (!\Add12~5\))
--- \Add12~7\ = CARRY((!\Add3~8_combout\ & !\Add12~5\))
+-- \Add15~6_combout\ = (\Add6~8_combout\ & (\Add15~5\ & VCC)) # (!\Add6~8_combout\ & (!\Add15~5\))
+-- \Add15~7\ = CARRY((!\Add6~8_combout\ & !\Add15~5\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10370,35 +11696,35 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~8_combout\,
+	dataa => \Add6~8_combout\,
 	datad => VCC,
-	cin => \Add12~5\,
-	combout => \Add12~6_combout\,
-	cout => \Add12~7\);
+	cin => \Add15~5\,
+	combout => \Add15~6_combout\,
+	cout => \Add15~7\);
 
--- Location: LCCOMB_X46_Y34_N8
-\Add12~8\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N22
+\Add15~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~8_combout\ = (\Add3~10_combout\ & ((GND) # (!\Add12~7\))) # (!\Add3~10_combout\ & (\Add12~7\ $ (GND)))
--- \Add12~9\ = CARRY((\Add3~10_combout\) # (!\Add12~7\))
+-- \Add15~8_combout\ = (\Add6~10_combout\ & ((GND) # (!\Add15~7\))) # (!\Add6~10_combout\ & (\Add15~7\ $ (GND)))
+-- \Add15~9\ = CARRY((\Add6~10_combout\) # (!\Add15~7\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101010101111",
+	lut_mask => "0011110011001111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~10_combout\,
+	datab => \Add6~10_combout\,
 	datad => VCC,
-	cin => \Add12~7\,
-	combout => \Add12~8_combout\,
-	cout => \Add12~9\);
+	cin => \Add15~7\,
+	combout => \Add15~8_combout\,
+	cout => \Add15~9\);
 
--- Location: LCCOMB_X46_Y34_N10
-\Add12~10\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N24
+\Add15~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~10_combout\ = (\Add3~12_combout\ & (!\Add12~9\)) # (!\Add3~12_combout\ & (\Add12~9\ & VCC))
--- \Add12~11\ = CARRY((\Add3~12_combout\ & !\Add12~9\))
+-- \Add15~10_combout\ = (\Add6~12_combout\ & (!\Add15~9\)) # (!\Add6~12_combout\ & (\Add15~9\ & VCC))
+-- \Add15~11\ = CARRY((\Add6~12_combout\ & !\Add15~9\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10406,17 +11732,17 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~12_combout\,
+	dataa => \Add6~12_combout\,
 	datad => VCC,
-	cin => \Add12~9\,
-	combout => \Add12~10_combout\,
-	cout => \Add12~11\);
+	cin => \Add15~9\,
+	combout => \Add15~10_combout\,
+	cout => \Add15~11\);
 
--- Location: LCCOMB_X46_Y34_N12
-\Add12~12\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N26
+\Add15~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~12_combout\ = (\Add12~11\ & (\Add3~14_combout\ $ (\Add3~12_combout\ $ (VCC)))) # (!\Add12~11\ & ((\Add3~14_combout\ $ (\Add3~12_combout\)) # (GND)))
--- \Add12~13\ = CARRY((\Add3~14_combout\ $ (\Add3~12_combout\)) # (!\Add12~11\))
+-- \Add15~12_combout\ = (\Add15~11\ & (\Add6~12_combout\ $ (\Add6~14_combout\ $ (VCC)))) # (!\Add15~11\ & ((\Add6~12_combout\ $ (\Add6~14_combout\)) # (GND)))
+-- \Add15~13\ = CARRY((\Add6~12_combout\ $ (\Add6~14_combout\)) # (!\Add15~11\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10424,18 +11750,18 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~14_combout\,
-	datab => \Add3~12_combout\,
+	dataa => \Add6~12_combout\,
+	datab => \Add6~14_combout\,
 	datad => VCC,
-	cin => \Add12~11\,
-	combout => \Add12~12_combout\,
-	cout => \Add12~13\);
+	cin => \Add15~11\,
+	combout => \Add15~12_combout\,
+	cout => \Add15~13\);
 
--- Location: LCCOMB_X46_Y34_N14
-\Add12~14\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N28
+\Add15~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~14_combout\ = (\Add12~13\ & ((\Add4~1_combout\ $ (!\Add3~16_combout\)))) # (!\Add12~13\ & (\Add4~1_combout\ $ ((\Add3~16_combout\))))
--- \Add12~15\ = CARRY((!\Add12~13\ & (\Add4~1_combout\ $ (\Add3~16_combout\))))
+-- \Add15~14_combout\ = (\Add15~13\ & ((\Add7~1_combout\ $ (!\Add6~16_combout\)))) # (!\Add15~13\ & (\Add7~1_combout\ $ ((\Add6~16_combout\))))
+-- \Add15~15\ = CARRY((!\Add15~13\ & (\Add7~1_combout\ $ (\Add6~16_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10443,66 +11769,49 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add4~1_combout\,
-	datab => \Add3~16_combout\,
+	dataa => \Add7~1_combout\,
+	datab => \Add6~16_combout\,
 	datad => VCC,
-	cin => \Add12~13\,
-	combout => \Add12~14_combout\,
-	cout => \Add12~15\);
+	cin => \Add15~13\,
+	combout => \Add15~14_combout\,
+	cout => \Add15~15\);
 
--- Location: LCCOMB_X46_Y34_N16
-\Add12~16\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X51_Y37_N30
+\Add15~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add12~16_combout\ = \Add3~18_combout\ $ (\Add12~15\ $ (\Add4~0_combout\))
+-- \Add15~16_combout\ = \Add6~18_combout\ $ (\Add15~15\ $ (\Add7~0_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100001100111100",
+	lut_mask => "1010010101011010",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~18_combout\,
-	datad => \Add4~0_combout\,
-	cin => \Add12~15\,
-	combout => \Add12~16_combout\);
+	dataa => \Add6~18_combout\,
+	datad => \Add7~0_combout\,
+	cin => \Add15~15\,
+	combout => \Add15~16_combout\);
 
--- Location: LCCOMB_X47_Y34_N0
-\LessThan10~1\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y37_N4
+\LessThan15~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan10~1_cout\ = CARRY((!\iCtlVga|beamX\(0) & \UUT_accel|resX1\(0)))
+-- \LessThan15~1_cout\ = CARRY((\UUT_accel|resX1\(0) & !\iCtlVga|beamX\(0)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000001000100",
+	lut_mask => "0000000000100010",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamX\(0),
-	datab => \UUT_accel|resX1\(0),
+	dataa => \UUT_accel|resX1\(0),
+	datab => \iCtlVga|beamX\(0),
 	datad => VCC,
-	cout => \LessThan10~1_cout\);
+	cout => \LessThan15~1_cout\);
 
--- Location: LCCOMB_X47_Y34_N2
-\LessThan10~3\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y37_N6
+\LessThan15~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan10~3_cout\ = CARRY((\Add12~0_combout\ & (\iCtlVga|beamX\(1) & !\LessThan10~1_cout\)) # (!\Add12~0_combout\ & ((\iCtlVga|beamX\(1)) # (!\LessThan10~1_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add12~0_combout\,
-	datab => \iCtlVga|beamX\(1),
-	datad => VCC,
-	cin => \LessThan10~1_cout\,
-	cout => \LessThan10~3_cout\);
-
--- Location: LCCOMB_X47_Y34_N4
-\LessThan10~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan10~5_cout\ = CARRY((\Add12~2_combout\ & ((!\LessThan10~3_cout\) # (!\iCtlVga|beamX\(2)))) # (!\Add12~2_combout\ & (!\iCtlVga|beamX\(2) & !\LessThan10~3_cout\)))
+-- \LessThan15~3_cout\ = CARRY((\iCtlVga|beamX\(1) & ((!\LessThan15~1_cout\) # (!\Add15~0_combout\))) # (!\iCtlVga|beamX\(1) & (!\Add15~0_combout\ & !\LessThan15~1_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10510,16 +11819,33 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add12~2_combout\,
-	datab => \iCtlVga|beamX\(2),
+	dataa => \iCtlVga|beamX\(1),
+	datab => \Add15~0_combout\,
 	datad => VCC,
-	cin => \LessThan10~3_cout\,
-	cout => \LessThan10~5_cout\);
+	cin => \LessThan15~1_cout\,
+	cout => \LessThan15~3_cout\);
 
--- Location: LCCOMB_X47_Y34_N6
-\LessThan10~7\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y37_N8
+\LessThan15~5\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan10~7_cout\ = CARRY((\iCtlVga|beamX\(3) & ((!\LessThan10~5_cout\) # (!\Add12~4_combout\))) # (!\iCtlVga|beamX\(3) & (!\Add12~4_combout\ & !\LessThan10~5_cout\)))
+-- \LessThan15~5_cout\ = CARRY((\iCtlVga|beamX\(2) & (\Add15~2_combout\ & !\LessThan15~3_cout\)) # (!\iCtlVga|beamX\(2) & ((\Add15~2_combout\) # (!\LessThan15~3_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(2),
+	datab => \Add15~2_combout\,
+	datad => VCC,
+	cin => \LessThan15~3_cout\,
+	cout => \LessThan15~5_cout\);
+
+-- Location: LCCOMB_X50_Y37_N10
+\LessThan15~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan15~7_cout\ = CARRY((\iCtlVga|beamX\(3) & ((!\LessThan15~5_cout\) # (!\Add15~4_combout\))) # (!\iCtlVga|beamX\(3) & (!\Add15~4_combout\ & !\LessThan15~5_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10528,49 +11854,15 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamX\(3),
-	datab => \Add12~4_combout\,
+	datab => \Add15~4_combout\,
 	datad => VCC,
-	cin => \LessThan10~5_cout\,
-	cout => \LessThan10~7_cout\);
+	cin => \LessThan15~5_cout\,
+	cout => \LessThan15~7_cout\);
 
--- Location: LCCOMB_X47_Y34_N8
-\LessThan10~9\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y37_N12
+\LessThan15~9\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan10~9_cout\ = CARRY((\iCtlVga|beamX\(4) & (\Add12~6_combout\ & !\LessThan10~7_cout\)) # (!\iCtlVga|beamX\(4) & ((\Add12~6_combout\) # (!\LessThan10~7_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(4),
-	datab => \Add12~6_combout\,
-	datad => VCC,
-	cin => \LessThan10~7_cout\,
-	cout => \LessThan10~9_cout\);
-
--- Location: LCCOMB_X47_Y34_N10
-\LessThan10~11\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan10~11_cout\ = CARRY((\Add12~8_combout\ & (\iCtlVga|beamX\(5) & !\LessThan10~9_cout\)) # (!\Add12~8_combout\ & ((\iCtlVga|beamX\(5)) # (!\LessThan10~9_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add12~8_combout\,
-	datab => \iCtlVga|beamX\(5),
-	datad => VCC,
-	cin => \LessThan10~9_cout\,
-	cout => \LessThan10~11_cout\);
-
--- Location: LCCOMB_X47_Y34_N12
-\LessThan10~13\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan10~13_cout\ = CARRY((\Add12~10_combout\ & ((!\LessThan10~11_cout\) # (!\iCtlVga|beamX\(6)))) # (!\Add12~10_combout\ & (!\iCtlVga|beamX\(6) & !\LessThan10~11_cout\)))
+-- \LessThan15~9_cout\ = CARRY((\Add15~6_combout\ & ((!\LessThan15~7_cout\) # (!\iCtlVga|beamX\(4)))) # (!\Add15~6_combout\ & (!\iCtlVga|beamX\(4) & !\LessThan15~7_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10578,33 +11870,50 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add12~10_combout\,
+	dataa => \Add15~6_combout\,
+	datab => \iCtlVga|beamX\(4),
+	datad => VCC,
+	cin => \LessThan15~7_cout\,
+	cout => \LessThan15~9_cout\);
+
+-- Location: LCCOMB_X50_Y37_N14
+\LessThan15~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan15~11_cout\ = CARRY((\iCtlVga|beamX\(5) & ((!\LessThan15~9_cout\) # (!\Add15~8_combout\))) # (!\iCtlVga|beamX\(5) & (!\Add15~8_combout\ & !\LessThan15~9_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \iCtlVga|beamX\(5),
+	datab => \Add15~8_combout\,
+	datad => VCC,
+	cin => \LessThan15~9_cout\,
+	cout => \LessThan15~11_cout\);
+
+-- Location: LCCOMB_X50_Y37_N16
+\LessThan15~13\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan15~13_cout\ = CARRY((\Add15~10_combout\ & ((!\LessThan15~11_cout\) # (!\iCtlVga|beamX\(6)))) # (!\Add15~10_combout\ & (!\iCtlVga|beamX\(6) & !\LessThan15~11_cout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000101011",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add15~10_combout\,
 	datab => \iCtlVga|beamX\(6),
 	datad => VCC,
-	cin => \LessThan10~11_cout\,
-	cout => \LessThan10~13_cout\);
+	cin => \LessThan15~11_cout\,
+	cout => \LessThan15~13_cout\);
 
--- Location: LCCOMB_X47_Y34_N14
-\LessThan10~15\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y37_N18
+\LessThan15~15\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan10~15_cout\ = CARRY((\Add12~12_combout\ & (\iCtlVga|beamX\(7) & !\LessThan10~13_cout\)) # (!\Add12~12_combout\ & ((\iCtlVga|beamX\(7)) # (!\LessThan10~13_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add12~12_combout\,
-	datab => \iCtlVga|beamX\(7),
-	datad => VCC,
-	cin => \LessThan10~13_cout\,
-	cout => \LessThan10~15_cout\);
-
--- Location: LCCOMB_X47_Y34_N16
-\LessThan10~17\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan10~17_cout\ = CARRY((\Add12~14_combout\ & ((!\LessThan10~15_cout\) # (!\iCtlVga|beamX\(8)))) # (!\Add12~14_combout\ & (!\iCtlVga|beamX\(8) & !\LessThan10~15_cout\)))
+-- \LessThan15~15_cout\ = CARRY((\iCtlVga|beamX\(7) & ((!\LessThan15~13_cout\) # (!\Add15~12_combout\))) # (!\iCtlVga|beamX\(7) & (!\Add15~12_combout\ & !\LessThan15~13_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10612,101 +11921,67 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add12~14_combout\,
-	datab => \iCtlVga|beamX\(8),
+	dataa => \iCtlVga|beamX\(7),
+	datab => \Add15~12_combout\,
 	datad => VCC,
-	cin => \LessThan10~15_cout\,
-	cout => \LessThan10~17_cout\);
+	cin => \LessThan15~13_cout\,
+	cout => \LessThan15~15_cout\);
 
--- Location: LCCOMB_X47_Y34_N18
-\LessThan10~18\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y37_N20
+\LessThan15~17\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan10~18_combout\ = (\Add12~16_combout\ & ((\LessThan10~17_cout\) # (!\iCtlVga|beamX\(9)))) # (!\Add12~16_combout\ & (\LessThan10~17_cout\ & !\iCtlVga|beamX\(9)))
+-- \LessThan15~17_cout\ = CARRY((\iCtlVga|beamX\(8) & (\Add15~14_combout\ & !\LessThan15~15_cout\)) # (!\iCtlVga|beamX\(8) & ((\Add15~14_combout\) # (!\LessThan15~15_cout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010000011111010",
+	lut_mask => "0000000001001101",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add12~16_combout\,
-	datad => \iCtlVga|beamX\(9),
-	cin => \LessThan10~17_cout\,
-	combout => \LessThan10~18_combout\);
-
--- Location: LCCOMB_X44_Y37_N26
-\gin~14\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \gin~14_combout\ = \UUT_accel|resY1\(6) $ (\iCtlVga|beamY\(6) $ (((\UUT_accel|resY1\(4)) # (\UUT_accel|resY1\(5)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1010010110010110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|resY1\(6),
-	datab => \UUT_accel|resY1\(4),
-	datac => \iCtlVga|beamY\(6),
-	datad => \UUT_accel|resY1\(5),
-	combout => \gin~14_combout\);
-
--- Location: LCCOMB_X46_Y37_N26
-\gin~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \gin~3_combout\ = (\gin~14_combout\ & (\Add5~0_combout\ $ (\UUT_accel|resY1\(7) $ (\iCtlVga|beamY\(7)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1001011000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add5~0_combout\,
-	datab => \UUT_accel|resY1\(7),
-	datac => \iCtlVga|beamY\(7),
-	datad => \gin~14_combout\,
-	combout => \gin~3_combout\);
-
--- Location: LCCOMB_X45_Y38_N2
-\gin~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \gin~2_combout\ = (\UUT_accel|resY1\(1) & (\iCtlVga|beamY\(1) & (\iCtlVga|beamY\(0) $ (!\UUT_accel|resY1\(0))))) # (!\UUT_accel|resY1\(1) & (!\iCtlVga|beamY\(1) & (\iCtlVga|beamY\(0) $ (!\UUT_accel|resY1\(0)))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1000010000100001",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|resY1\(1),
-	datab => \iCtlVga|beamY\(0),
-	datac => \iCtlVga|beamY\(1),
-	datad => \UUT_accel|resY1\(0),
-	combout => \gin~2_combout\);
-
--- Location: LCCOMB_X44_Y35_N14
-\Add13~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \Add13~0_combout\ = \Add3~2_combout\ $ (VCC)
--- \Add13~1\ = CARRY(\Add3~2_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001111001100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \Add3~2_combout\,
+	dataa => \iCtlVga|beamX\(8),
+	datab => \Add15~14_combout\,
 	datad => VCC,
-	combout => \Add13~0_combout\,
-	cout => \Add13~1\);
+	cin => \LessThan15~15_cout\,
+	cout => \LessThan15~17_cout\);
 
--- Location: LCCOMB_X44_Y35_N16
-\Add13~2\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y37_N22
+\LessThan15~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~2_combout\ = (\Add3~4_combout\ & (!\Add13~1\)) # (!\Add3~4_combout\ & ((\Add13~1\) # (GND)))
--- \Add13~3\ = CARRY((!\Add13~1\) # (!\Add3~4_combout\))
+-- \LessThan15~18_combout\ = (\iCtlVga|beamX\(9) & (\LessThan15~17_cout\ & \Add15~16_combout\)) # (!\iCtlVga|beamX\(9) & ((\LessThan15~17_cout\) # (\Add15~16_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111001100110000",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => \iCtlVga|beamX\(9),
+	datad => \Add15~16_combout\,
+	cin => \LessThan15~17_cout\,
+	combout => \LessThan15~18_combout\);
+
+-- Location: LCCOMB_X50_Y38_N0
+\Add16~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add16~0_combout\ = \Add6~2_combout\ $ (VCC)
+-- \Add16~1\ = CARRY(\Add6~2_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101010110101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add6~2_combout\,
+	datad => VCC,
+	combout => \Add16~0_combout\,
+	cout => \Add16~1\);
+
+-- Location: LCCOMB_X50_Y38_N2
+\Add16~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \Add16~2_combout\ = (\Add6~4_combout\ & (!\Add16~1\)) # (!\Add6~4_combout\ & ((\Add16~1\) # (GND)))
+-- \Add16~3\ = CARRY((!\Add16~1\) # (!\Add6~4_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10714,53 +11989,53 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~4_combout\,
+	datab => \Add6~4_combout\,
 	datad => VCC,
-	cin => \Add13~1\,
-	combout => \Add13~2_combout\,
-	cout => \Add13~3\);
+	cin => \Add16~1\,
+	combout => \Add16~2_combout\,
+	cout => \Add16~3\);
 
--- Location: LCCOMB_X44_Y35_N18
-\Add13~4\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y38_N4
+\Add16~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~4_combout\ = (\Add3~6_combout\ & ((GND) # (!\Add13~3\))) # (!\Add3~6_combout\ & (\Add13~3\ $ (GND)))
--- \Add13~5\ = CARRY((\Add3~6_combout\) # (!\Add13~3\))
+-- \Add16~4_combout\ = (\Add6~6_combout\ & ((GND) # (!\Add16~3\))) # (!\Add6~6_combout\ & (\Add16~3\ $ (GND)))
+-- \Add16~5\ = CARRY((\Add6~6_combout\) # (!\Add16~3\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011110011001111",
+	lut_mask => "0101101010101111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~6_combout\,
+	dataa => \Add6~6_combout\,
 	datad => VCC,
-	cin => \Add13~3\,
-	combout => \Add13~4_combout\,
-	cout => \Add13~5\);
+	cin => \Add16~3\,
+	combout => \Add16~4_combout\,
+	cout => \Add16~5\);
 
--- Location: LCCOMB_X44_Y35_N20
-\Add13~6\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y38_N6
+\Add16~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~6_combout\ = (\Add3~8_combout\ & (!\Add13~5\)) # (!\Add3~8_combout\ & ((\Add13~5\) # (GND)))
--- \Add13~7\ = CARRY((!\Add13~5\) # (!\Add3~8_combout\))
+-- \Add16~6_combout\ = (\Add6~8_combout\ & (!\Add16~5\)) # (!\Add6~8_combout\ & ((\Add16~5\) # (GND)))
+-- \Add16~7\ = CARRY((!\Add16~5\) # (!\Add6~8_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101001011111",
+	lut_mask => "0011110000111111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~8_combout\,
+	datab => \Add6~8_combout\,
 	datad => VCC,
-	cin => \Add13~5\,
-	combout => \Add13~6_combout\,
-	cout => \Add13~7\);
+	cin => \Add16~5\,
+	combout => \Add16~6_combout\,
+	cout => \Add16~7\);
 
--- Location: LCCOMB_X44_Y35_N22
-\Add13~8\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y38_N8
+\Add16~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~8_combout\ = (\Add3~10_combout\ & (\Add13~7\ $ (GND))) # (!\Add3~10_combout\ & (!\Add13~7\ & VCC))
--- \Add13~9\ = CARRY((\Add3~10_combout\ & !\Add13~7\))
+-- \Add16~8_combout\ = (\Add6~10_combout\ & (\Add16~7\ $ (GND))) # (!\Add6~10_combout\ & (!\Add16~7\ & VCC))
+-- \Add16~9\ = CARRY((\Add6~10_combout\ & !\Add16~7\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10768,35 +12043,35 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~10_combout\,
+	datab => \Add6~10_combout\,
 	datad => VCC,
-	cin => \Add13~7\,
-	combout => \Add13~8_combout\,
-	cout => \Add13~9\);
+	cin => \Add16~7\,
+	combout => \Add16~8_combout\,
+	cout => \Add16~9\);
 
--- Location: LCCOMB_X44_Y35_N24
-\Add13~10\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y38_N10
+\Add16~10\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~10_combout\ = (\Add3~12_combout\ & ((\Add13~9\) # (GND))) # (!\Add3~12_combout\ & (!\Add13~9\))
--- \Add13~11\ = CARRY((\Add3~12_combout\) # (!\Add13~9\))
+-- \Add16~10_combout\ = (\Add6~12_combout\ & ((\Add16~9\) # (GND))) # (!\Add6~12_combout\ & (!\Add16~9\))
+-- \Add16~11\ = CARRY((\Add6~12_combout\) # (!\Add16~9\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1100001111001111",
+	lut_mask => "1010010110101111",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	datab => \Add3~12_combout\,
+	dataa => \Add6~12_combout\,
 	datad => VCC,
-	cin => \Add13~9\,
-	combout => \Add13~10_combout\,
-	cout => \Add13~11\);
+	cin => \Add16~9\,
+	combout => \Add16~10_combout\,
+	cout => \Add16~11\);
 
--- Location: LCCOMB_X44_Y35_N26
-\Add13~12\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y38_N12
+\Add16~12\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~12_combout\ = (\Add13~11\ & ((\Add3~12_combout\ $ (\Add3~14_combout\)))) # (!\Add13~11\ & (\Add3~12_combout\ $ (\Add3~14_combout\ $ (VCC))))
--- \Add13~13\ = CARRY((!\Add13~11\ & (\Add3~12_combout\ $ (\Add3~14_combout\))))
+-- \Add16~12_combout\ = (\Add16~11\ & ((\Add6~12_combout\ $ (\Add6~14_combout\)))) # (!\Add16~11\ & (\Add6~12_combout\ $ (\Add6~14_combout\ $ (VCC))))
+-- \Add16~13\ = CARRY((!\Add16~11\ & (\Add6~12_combout\ $ (\Add6~14_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10804,18 +12079,18 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~12_combout\,
-	datab => \Add3~14_combout\,
+	dataa => \Add6~12_combout\,
+	datab => \Add6~14_combout\,
 	datad => VCC,
-	cin => \Add13~11\,
-	combout => \Add13~12_combout\,
-	cout => \Add13~13\);
+	cin => \Add16~11\,
+	combout => \Add16~12_combout\,
+	cout => \Add16~13\);
 
--- Location: LCCOMB_X44_Y35_N28
-\Add13~14\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y38_N14
+\Add16~14\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~14_combout\ = (\Add13~13\ & (\Add4~1_combout\ $ ((\Add3~16_combout\)))) # (!\Add13~13\ & ((\Add4~1_combout\ $ (!\Add3~16_combout\)) # (GND)))
--- \Add13~15\ = CARRY((\Add4~1_combout\ $ (\Add3~16_combout\)) # (!\Add13~13\))
+-- \Add16~14_combout\ = (\Add16~13\ & (\Add6~16_combout\ $ ((\Add7~1_combout\)))) # (!\Add16~13\ & ((\Add6~16_combout\ $ (!\Add7~1_combout\)) # (GND)))
+-- \Add16~15\ = CARRY((\Add6~16_combout\ $ (\Add7~1_combout\)) # (!\Add16~13\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10823,33 +12098,33 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add4~1_combout\,
-	datab => \Add3~16_combout\,
+	dataa => \Add6~16_combout\,
+	datab => \Add7~1_combout\,
 	datad => VCC,
-	cin => \Add13~13\,
-	combout => \Add13~14_combout\,
-	cout => \Add13~15\);
+	cin => \Add16~13\,
+	combout => \Add16~14_combout\,
+	cout => \Add16~15\);
 
--- Location: LCCOMB_X44_Y35_N30
-\Add13~16\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X50_Y38_N16
+\Add16~16\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \Add13~16_combout\ = \Add3~18_combout\ $ (\Add13~15\ $ (!\Add4~0_combout\))
+-- \Add16~16_combout\ = \Add6~18_combout\ $ (\Add16~15\ $ (!\Add7~0_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0101101010100101",
+	lut_mask => "0011110011000011",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add3~18_combout\,
-	datad => \Add4~0_combout\,
-	cin => \Add13~15\,
-	combout => \Add13~16_combout\);
+	datab => \Add6~18_combout\,
+	datad => \Add7~0_combout\,
+	cin => \Add16~15\,
+	combout => \Add16~16_combout\);
 
--- Location: LCCOMB_X45_Y35_N4
-\LessThan11~1\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N0
+\LessThan16~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~1_cout\ = CARRY((!\UUT_accel|resX1\(0) & \iCtlVga|beamX\(0)))
+-- \LessThan16~1_cout\ = CARRY((!\UUT_accel|resX1\(0) & \iCtlVga|beamX\(0)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10860,29 +12135,12 @@ PORT MAP (
 	dataa => \UUT_accel|resX1\(0),
 	datab => \iCtlVga|beamX\(0),
 	datad => VCC,
-	cout => \LessThan11~1_cout\);
+	cout => \LessThan16~1_cout\);
 
--- Location: LCCOMB_X45_Y35_N6
-\LessThan11~3\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N2
+\LessThan16~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~3_cout\ = CARRY((\Add13~0_combout\ & ((!\LessThan11~1_cout\) # (!\iCtlVga|beamX\(1)))) # (!\Add13~0_combout\ & (!\iCtlVga|beamX\(1) & !\LessThan11~1_cout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000101011",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \Add13~0_combout\,
-	datab => \iCtlVga|beamX\(1),
-	datad => VCC,
-	cin => \LessThan11~1_cout\,
-	cout => \LessThan11~3_cout\);
-
--- Location: LCCOMB_X45_Y35_N8
-\LessThan11~5\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan11~5_cout\ = CARRY((\Add13~2_combout\ & (\iCtlVga|beamX\(2) & !\LessThan11~3_cout\)) # (!\Add13~2_combout\ & ((\iCtlVga|beamX\(2)) # (!\LessThan11~3_cout\))))
+-- \LessThan16~3_cout\ = CARRY((\iCtlVga|beamX\(1) & (\Add16~0_combout\ & !\LessThan16~1_cout\)) # (!\iCtlVga|beamX\(1) & ((\Add16~0_combout\) # (!\LessThan16~1_cout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10890,33 +12148,33 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add13~2_combout\,
+	dataa => \iCtlVga|beamX\(1),
+	datab => \Add16~0_combout\,
+	datad => VCC,
+	cin => \LessThan16~1_cout\,
+	cout => \LessThan16~3_cout\);
+
+-- Location: LCCOMB_X49_Y38_N4
+\LessThan16~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan16~5_cout\ = CARRY((\Add16~2_combout\ & (\iCtlVga|beamX\(2) & !\LessThan16~3_cout\)) # (!\Add16~2_combout\ & ((\iCtlVga|beamX\(2)) # (!\LessThan16~3_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add16~2_combout\,
 	datab => \iCtlVga|beamX\(2),
 	datad => VCC,
-	cin => \LessThan11~3_cout\,
-	cout => \LessThan11~5_cout\);
+	cin => \LessThan16~3_cout\,
+	cout => \LessThan16~5_cout\);
 
--- Location: LCCOMB_X45_Y35_N10
-\LessThan11~7\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N6
+\LessThan16~7\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~7_cout\ = CARRY((\iCtlVga|beamX\(3) & (\Add13~4_combout\ & !\LessThan11~5_cout\)) # (!\iCtlVga|beamX\(3) & ((\Add13~4_combout\) # (!\LessThan11~5_cout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000001001101",
-	sum_lutc_input => "cin")
--- pragma translate_on
-PORT MAP (
-	dataa => \iCtlVga|beamX\(3),
-	datab => \Add13~4_combout\,
-	datad => VCC,
-	cin => \LessThan11~5_cout\,
-	cout => \LessThan11~7_cout\);
-
--- Location: LCCOMB_X45_Y35_N12
-\LessThan11~9\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \LessThan11~9_cout\ = CARRY((\iCtlVga|beamX\(4) & ((!\LessThan11~7_cout\) # (!\Add13~6_combout\))) # (!\iCtlVga|beamX\(4) & (!\Add13~6_combout\ & !\LessThan11~7_cout\)))
+-- \LessThan16~7_cout\ = CARRY((\Add16~4_combout\ & ((!\LessThan16~5_cout\) # (!\iCtlVga|beamX\(3)))) # (!\Add16~4_combout\ & (!\iCtlVga|beamX\(3) & !\LessThan16~5_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10924,16 +12182,33 @@ GENERIC MAP (
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|beamX\(4),
-	datab => \Add13~6_combout\,
+	dataa => \Add16~4_combout\,
+	datab => \iCtlVga|beamX\(3),
 	datad => VCC,
-	cin => \LessThan11~7_cout\,
-	cout => \LessThan11~9_cout\);
+	cin => \LessThan16~5_cout\,
+	cout => \LessThan16~7_cout\);
 
--- Location: LCCOMB_X45_Y35_N14
-\LessThan11~11\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N8
+\LessThan16~9\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~11_cout\ = CARRY((\iCtlVga|beamX\(5) & (\Add13~8_combout\ & !\LessThan11~9_cout\)) # (!\iCtlVga|beamX\(5) & ((\Add13~8_combout\) # (!\LessThan11~9_cout\))))
+-- \LessThan16~9_cout\ = CARRY((\Add16~6_combout\ & (\iCtlVga|beamX\(4) & !\LessThan16~7_cout\)) # (!\Add16~6_combout\ & ((\iCtlVga|beamX\(4)) # (!\LessThan16~7_cout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000001001101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add16~6_combout\,
+	datab => \iCtlVga|beamX\(4),
+	datad => VCC,
+	cin => \LessThan16~7_cout\,
+	cout => \LessThan16~9_cout\);
+
+-- Location: LCCOMB_X49_Y38_N10
+\LessThan16~11\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \LessThan16~11_cout\ = CARRY((\iCtlVga|beamX\(5) & (\Add16~8_combout\ & !\LessThan16~9_cout\)) # (!\iCtlVga|beamX\(5) & ((\Add16~8_combout\) # (!\LessThan16~9_cout\))))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10942,15 +12217,15 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamX\(5),
-	datab => \Add13~8_combout\,
+	datab => \Add16~8_combout\,
 	datad => VCC,
-	cin => \LessThan11~9_cout\,
-	cout => \LessThan11~11_cout\);
+	cin => \LessThan16~9_cout\,
+	cout => \LessThan16~11_cout\);
 
--- Location: LCCOMB_X45_Y35_N16
-\LessThan11~13\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N12
+\LessThan16~13\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~13_cout\ = CARRY((\iCtlVga|beamX\(6) & ((!\LessThan11~11_cout\) # (!\Add13~10_combout\))) # (!\iCtlVga|beamX\(6) & (!\Add13~10_combout\ & !\LessThan11~11_cout\)))
+-- \LessThan16~13_cout\ = CARRY((\iCtlVga|beamX\(6) & ((!\LessThan16~11_cout\) # (!\Add16~10_combout\))) # (!\iCtlVga|beamX\(6) & (!\Add16~10_combout\ & !\LessThan16~11_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10959,32 +12234,32 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamX\(6),
-	datab => \Add13~10_combout\,
+	datab => \Add16~10_combout\,
 	datad => VCC,
-	cin => \LessThan11~11_cout\,
-	cout => \LessThan11~13_cout\);
+	cin => \LessThan16~11_cout\,
+	cout => \LessThan16~13_cout\);
 
--- Location: LCCOMB_X45_Y35_N18
-\LessThan11~15\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N14
+\LessThan16~15\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~15_cout\ = CARRY((\Add13~12_combout\ & ((!\LessThan11~13_cout\) # (!\iCtlVga|beamX\(7)))) # (!\Add13~12_combout\ & (!\iCtlVga|beamX\(7) & !\LessThan11~13_cout\)))
+-- \LessThan16~15_cout\ = CARRY((\iCtlVga|beamX\(7) & (\Add16~12_combout\ & !\LessThan16~13_cout\)) # (!\iCtlVga|beamX\(7) & ((\Add16~12_combout\) # (!\LessThan16~13_cout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000000101011",
+	lut_mask => "0000000001001101",
 	sum_lutc_input => "cin")
 -- pragma translate_on
 PORT MAP (
-	dataa => \Add13~12_combout\,
-	datab => \iCtlVga|beamX\(7),
+	dataa => \iCtlVga|beamX\(7),
+	datab => \Add16~12_combout\,
 	datad => VCC,
-	cin => \LessThan11~13_cout\,
-	cout => \LessThan11~15_cout\);
+	cin => \LessThan16~13_cout\,
+	cout => \LessThan16~15_cout\);
 
--- Location: LCCOMB_X45_Y35_N20
-\LessThan11~17\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N16
+\LessThan16~17\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~17_cout\ = CARRY((\iCtlVga|beamX\(8) & ((!\LessThan11~15_cout\) # (!\Add13~14_combout\))) # (!\iCtlVga|beamX\(8) & (!\Add13~14_combout\ & !\LessThan11~15_cout\)))
+-- \LessThan16~17_cout\ = CARRY((\iCtlVga|beamX\(8) & ((!\LessThan16~15_cout\) # (!\Add16~14_combout\))) # (!\iCtlVga|beamX\(8) & (!\Add16~14_combout\ & !\LessThan16~15_cout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -10993,15 +12268,15 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \iCtlVga|beamX\(8),
-	datab => \Add13~14_combout\,
+	datab => \Add16~14_combout\,
 	datad => VCC,
-	cin => \LessThan11~15_cout\,
-	cout => \LessThan11~17_cout\);
+	cin => \LessThan16~15_cout\,
+	cout => \LessThan16~17_cout\);
 
--- Location: LCCOMB_X45_Y35_N22
-\LessThan11~18\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y38_N18
+\LessThan16~18\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \LessThan11~18_combout\ = (\iCtlVga|beamX\(9) & ((\LessThan11~17_cout\) # (!\Add13~16_combout\))) # (!\iCtlVga|beamX\(9) & (\LessThan11~17_cout\ & !\Add13~16_combout\))
+-- \LessThan16~18_combout\ = (\iCtlVga|beamX\(9) & ((\LessThan16~17_cout\) # (!\Add16~16_combout\))) # (!\iCtlVga|beamX\(9) & (\LessThan16~17_cout\ & !\Add16~16_combout\))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -11010,62 +12285,59 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	datab => \iCtlVga|beamX\(9),
-	datad => \Add13~16_combout\,
-	cin => \LessThan11~17_cout\,
-	combout => \LessThan11~18_combout\);
+	datad => \Add16~16_combout\,
+	cin => \LessThan16~17_cout\,
+	combout => \LessThan16~18_combout\);
 
--- Location: LCCOMB_X46_Y35_N20
-\gin~15\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y37_N16
+\gin~6\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \gin~15_combout\ = (!\LessThan10~18_combout\ & (\gin~3_combout\ & (\gin~2_combout\ & !\LessThan11~18_combout\)))
+-- \gin~6_combout\ = (\gin~5_combout\ & (!\Equal19~0_combout\ & (!\LessThan15~18_combout\ & !\LessThan16~18_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0000000001000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \LessThan10~18_combout\,
-	datab => \gin~3_combout\,
-	datac => \gin~2_combout\,
-	datad => \LessThan11~18_combout\,
-	combout => \gin~15_combout\);
-
--- Location: LCCOMB_X46_Y35_N18
-\gin~16\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \gin~16_combout\ = (\gin~5_combout\ & (\gin~6_combout\ & (\gin~4_combout\ & \gin~15_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1000000000000000",
+	lut_mask => "0000000000000010",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	dataa => \gin~5_combout\,
-	datab => \gin~6_combout\,
-	datac => \gin~4_combout\,
-	datad => \gin~15_combout\,
-	combout => \gin~16_combout\);
+	datab => \Equal19~0_combout\,
+	datac => \LessThan15~18_combout\,
+	datad => \LessThan16~18_combout\,
+	combout => \gin~6_combout\);
 
--- Location: LCCOMB_X46_Y35_N14
-\iCtlVga|greenComb[0]~6\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X49_Y37_N24
+\iCtlVga|greenComb[0]~2\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|greenComb[0]~6_combout\ = (!\iCtlVga|blank~6_combout\ & ((\gin~16_combout\) # ((\iCtlVga|greenComb[0]~4_combout\ & \iCtlVga|greenComb[0]~5_combout\))))
+-- \iCtlVga|greenComb[0]~2_combout\ = (!\iCtlVga|blank~6_combout\ & ((\gin~13_combout\) # ((\iCtlVga|greenComb[0]~1_combout\) # (\gin~6_combout\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "0011001100100000",
+	lut_mask => "0000111100001110",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \iCtlVga|greenComb[0]~4_combout\,
-	datab => \iCtlVga|blank~6_combout\,
-	datac => \iCtlVga|greenComb[0]~5_combout\,
-	datad => \gin~16_combout\,
-	combout => \iCtlVga|greenComb[0]~6_combout\);
+	dataa => \gin~13_combout\,
+	datab => \iCtlVga|greenComb[0]~1_combout\,
+	datac => \iCtlVga|blank~6_combout\,
+	datad => \gin~6_combout\,
+	combout => \iCtlVga|greenComb[0]~2_combout\);
 
--- Location: FF_X46_Y35_N13
+-- Location: LCCOMB_X49_Y37_N8
+\iCtlVga|gOut[0]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|gOut[0]~feeder_combout\ = \iCtlVga|greenComb[0]~2_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|greenComb[0]~2_combout\,
+	combout => \iCtlVga|gOut[0]~feeder_combout\);
+
+-- Location: FF_X49_Y37_N9
 \iCtlVga|gOut[0]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11074,13 +12346,26 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	asdata => \iCtlVga|greenComb[0]~6_combout\,
-	sload => VCC,
+	d => \iCtlVga|gOut[0]~feeder_combout\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \iCtlVga|gOut\(0));
 
--- Location: FF_X46_Y35_N27
+-- Location: LCCOMB_X49_Y37_N22
+\iCtlVga|gOut[1]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|gOut[1]~feeder_combout\ = \iCtlVga|greenComb[0]~2_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|greenComb[0]~2_combout\,
+	combout => \iCtlVga|gOut[1]~feeder_combout\);
+
+-- Location: FF_X49_Y37_N23
 \iCtlVga|gOut[1]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11089,27 +12374,26 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	asdata => \iCtlVga|greenComb[0]~6_combout\,
-	sload => VCC,
+	d => \iCtlVga|gOut[1]~feeder_combout\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \iCtlVga|gOut\(1));
 
--- Location: LCCOMB_X46_Y35_N0
+-- Location: LCCOMB_X49_Y37_N20
 \iCtlVga|gOut[2]~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|gOut[2]~feeder_combout\ = \iCtlVga|greenComb[0]~6_combout\
+-- \iCtlVga|gOut[2]~feeder_combout\ = \iCtlVga|greenComb[0]~2_combout\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011110000",
+	lut_mask => "1111111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \iCtlVga|greenComb[0]~6_combout\,
+	datad => \iCtlVga|greenComb[0]~2_combout\,
 	combout => \iCtlVga|gOut[2]~feeder_combout\);
 
--- Location: FF_X46_Y35_N1
+-- Location: FF_X49_Y37_N21
 \iCtlVga|gOut[2]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11123,21 +12407,21 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|gOut\(2));
 
--- Location: LCCOMB_X46_Y35_N6
+-- Location: LCCOMB_X49_Y37_N30
 \iCtlVga|gOut[3]~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|gOut[3]~feeder_combout\ = \iCtlVga|greenComb[0]~6_combout\
+-- \iCtlVga|gOut[3]~feeder_combout\ = \iCtlVga|greenComb[0]~2_combout\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011110000",
+	lut_mask => "1111111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \iCtlVga|greenComb[0]~6_combout\,
+	datad => \iCtlVga|greenComb[0]~2_combout\,
 	combout => \iCtlVga|gOut[3]~feeder_combout\);
 
--- Location: FF_X46_Y35_N7
+-- Location: FF_X49_Y37_N31
 \iCtlVga|gOut[3]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11151,53 +12435,37 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|gOut\(3));
 
--- Location: LCCOMB_X46_Y35_N26
+-- Location: LCCOMB_X49_Y37_N2
 \iCtlVga|blueComb[0]~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|blueComb[0]~0_combout\ = (\gin~11_combout\ & \gin~9_combout\)
+-- \iCtlVga|blueComb[0]~0_combout\ = (!\iCtlVga|blank~6_combout\ & ((\gin~13_combout\) # (\gin~6_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1010101000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \gin~11_combout\,
-	datad => \gin~9_combout\,
-	combout => \iCtlVga|blueComb[0]~0_combout\);
-
--- Location: LCCOMB_X46_Y35_N22
-\iCtlVga|blueComb[0]~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \iCtlVga|blueComb[0]~1_combout\ = (!\iCtlVga|blank~6_combout\ & ((\gin~16_combout\) # ((\gin~13_combout\ & \iCtlVga|blueComb[0]~0_combout\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0011001100100000",
+	lut_mask => "0000111100001010",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
 	dataa => \gin~13_combout\,
-	datab => \iCtlVga|blank~6_combout\,
-	datac => \iCtlVga|blueComb[0]~0_combout\,
-	datad => \gin~16_combout\,
-	combout => \iCtlVga|blueComb[0]~1_combout\);
+	datac => \iCtlVga|blank~6_combout\,
+	datad => \gin~6_combout\,
+	combout => \iCtlVga|blueComb[0]~0_combout\);
 
--- Location: LCCOMB_X46_Y35_N16
+-- Location: LCCOMB_X49_Y37_N4
 \iCtlVga|bOut[0]~feeder\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \iCtlVga|bOut[0]~feeder_combout\ = \iCtlVga|blueComb[0]~1_combout\
+-- \iCtlVga|bOut[0]~feeder_combout\ = \iCtlVga|blueComb[0]~0_combout\
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111000011110000",
+	lut_mask => "1111111100000000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \iCtlVga|blueComb[0]~1_combout\,
+	datad => \iCtlVga|blueComb[0]~0_combout\,
 	combout => \iCtlVga|bOut[0]~feeder_combout\);
 
--- Location: FF_X46_Y35_N17
+-- Location: FF_X49_Y37_N5
 \iCtlVga|bOut[0]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11211,7 +12479,21 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \iCtlVga|bOut\(0));
 
--- Location: FF_X46_Y35_N31
+-- Location: LCCOMB_X49_Y37_N10
+\iCtlVga|bOut[1]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|bOut[1]~feeder_combout\ = \iCtlVga|blueComb[0]~0_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|blueComb[0]~0_combout\,
+	combout => \iCtlVga|bOut[1]~feeder_combout\);
+
+-- Location: FF_X49_Y37_N11
 \iCtlVga|bOut[1]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11220,13 +12502,26 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	asdata => \iCtlVga|blueComb[0]~1_combout\,
-	sload => VCC,
+	d => \iCtlVga|bOut[1]~feeder_combout\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \iCtlVga|bOut\(1));
 
--- Location: FF_X46_Y35_N29
+-- Location: LCCOMB_X49_Y37_N12
+\iCtlVga|bOut[2]~feeder\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iCtlVga|bOut[2]~feeder_combout\ = \iCtlVga|blueComb[0]~0_combout\
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111100000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datad => \iCtlVga|blueComb[0]~0_combout\,
+	combout => \iCtlVga|bOut[2]~feeder_combout\);
+
+-- Location: FF_X49_Y37_N13
 \iCtlVga|bOut[2]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11235,13 +12530,12 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	asdata => \iCtlVga|blueComb[0]~1_combout\,
-	sload => VCC,
+	d => \iCtlVga|bOut[2]~feeder_combout\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \iCtlVga|bOut\(2));
 
--- Location: FF_X46_Y35_N23
+-- Location: FF_X49_Y37_N3
 \iCtlVga|bOut[3]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11250,12 +12544,28 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	clk => \iCtlVga|ckdiv2~clkctrl_outclk\,
-	d => \iCtlVga|blueComb[0]~1_combout\,
+	d => \iCtlVga|blueComb[0]~0_combout\,
 	devclrn => ww_devclrn,
 	devpor => ww_devpor,
 	q => \iCtlVga|bOut\(3));
 
--- Location: FF_X44_Y42_N11
+-- Location: LCCOMB_X46_Y46_N10
+\UUT_accel|iacc|WideOr1~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|WideOr1~0_combout\ = (\UUT_accel|iacc|currentState.stIDLE~q\ & (!\UUT_accel|iacc|currentState.st35~q\ & !\UUT_accel|iacc|currentState.st00~q\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000001010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.stIDLE~q\,
+	datac => \UUT_accel|iacc|currentState.st35~q\,
+	datad => \UUT_accel|iacc|currentState.st00~q\,
+	combout => \UUT_accel|iacc|WideOr1~0_combout\);
+
+-- Location: FF_X46_Y50_N11
 \UUT_accel|iacc|address_reg[4]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11271,23 +12581,23 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|address_reg\(4));
 
--- Location: LCCOMB_X44_Y42_N20
+-- Location: LCCOMB_X46_Y50_N12
 \UUT_accel|WideOr3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|WideOr3~combout\ = (\UUT_accel|currentState.ST07~q\) # ((\UUT_accel|currentState.ST06~q\) # (\UUT_accel|currentState.ST02~q\))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111011111110",
+	lut_mask => "1111111111111100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST07~q\,
-	datab => \UUT_accel|currentState.ST06~q\,
-	datac => \UUT_accel|currentState.ST02~q\,
+	datab => \UUT_accel|currentState.ST07~q\,
+	datac => \UUT_accel|currentState.ST06~q\,
+	datad => \UUT_accel|currentState.ST02~q\,
 	combout => \UUT_accel|WideOr3~combout\);
 
--- Location: FF_X44_Y42_N21
+-- Location: FF_X46_Y50_N13
 \UUT_accel|iacc|address_reg[2]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11303,7 +12613,7 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|address_reg\(2));
 
--- Location: LCCOMB_X46_Y42_N18
+-- Location: LCCOMB_X47_Y42_N6
 \UUT_accel|iacc|Selector37~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|Selector37~4_combout\ = (\UUT_accel|iacc|address_reg\(2) & ((\UUT_accel|iacc|currentState.st13~q\) # (\UUT_accel|iacc|currentState.st14~q\)))
@@ -11319,24 +12629,138 @@ PORT MAP (
 	datad => \UUT_accel|iacc|address_reg\(2),
 	combout => \UUT_accel|iacc|Selector37~4_combout\);
 
--- Location: LCCOMB_X46_Y42_N6
+-- Location: LCCOMB_X46_Y46_N18
 \UUT_accel|iacc|Selector37~5\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|Selector37~5_combout\ = (\UUT_accel|iacc|Selector37~4_combout\) # ((\UUT_accel|iacc|address_reg\(4) & ((\UUT_accel|iacc|currentState.st09~q\) # (\UUT_accel|iacc|currentState.st10~q\))))
+-- \UUT_accel|iacc|Selector37~5_combout\ = (\UUT_accel|iacc|Selector37~4_combout\) # ((\UUT_accel|iacc|address_reg\(4) & ((\UUT_accel|iacc|currentState.st10~q\) # (\UUT_accel|iacc|currentState.st09~q\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111110101000",
+	lut_mask => "1111111111100000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|address_reg\(4),
+	dataa => \UUT_accel|iacc|currentState.st10~q\,
 	datab => \UUT_accel|iacc|currentState.st09~q\,
-	datac => \UUT_accel|iacc|currentState.st10~q\,
+	datac => \UUT_accel|iacc|address_reg\(4),
 	datad => \UUT_accel|iacc|Selector37~4_combout\,
 	combout => \UUT_accel|iacc|Selector37~5_combout\);
 
--- Location: FF_X44_Y42_N19
+-- Location: LCCOMB_X46_Y50_N0
+\UUT_accel|WideOr1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|WideOr1~combout\ = (\UUT_accel|iacc|address_mux~0_combout\) # (\UUT_accel|currentState.ST02~q\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111110101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|address_mux~0_combout\,
+	datad => \UUT_accel|currentState.ST02~q\,
+	combout => \UUT_accel|WideOr1~combout\);
+
+-- Location: FF_X46_Y50_N1
+\UUT_accel|iacc|address_reg[5]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|WideOr1~combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|address_reg[7]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|address_reg\(5));
+
+-- Location: LCCOMB_X45_Y42_N16
+\UUT_accel|iacc|Selector37~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|Selector37~6_combout\ = (\UUT_accel|iacc|address_reg\(5) & ((\UUT_accel|iacc|currentState.st07~q\) # (\UUT_accel|iacc|currentState.st08~q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100100011001000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.st07~q\,
+	datab => \UUT_accel|iacc|address_reg\(5),
+	datac => \UUT_accel|iacc|currentState.st08~q\,
+	combout => \UUT_accel|iacc|Selector37~6_combout\);
+
+-- Location: LCCOMB_X46_Y50_N26
+\UUT_accel|WideOr0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|WideOr0~combout\ = (\UUT_accel|currentState.ST06~q\) # ((\UUT_accel|address[1]~0_combout\) # ((\UUT_accel|currentState.ST07~q\) # (!\UUT_accel|WideOr0~0_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111011111111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|currentState.ST06~q\,
+	datab => \UUT_accel|address[1]~0_combout\,
+	datac => \UUT_accel|currentState.ST07~q\,
+	datad => \UUT_accel|WideOr0~0_combout\,
+	combout => \UUT_accel|WideOr0~combout\);
+
+-- Location: FF_X46_Y50_N27
+\UUT_accel|iacc|address_reg[7]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \UUT_accel|WideOr0~combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \UUT_accel|iacc|address_reg[7]~0_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => \UUT_accel|iacc|address_reg\(7));
+
+-- Location: LCCOMB_X46_Y46_N4
+\UUT_accel|iacc|Selector37~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|Selector37~7_combout\ = (\UUT_accel|iacc|Selector37~6_combout\) # ((\UUT_accel|iacc|address_reg\(7) & ((\UUT_accel|iacc|currentState.st04~q\) # (\UUT_accel|iacc|currentState.st03~q\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.st04~q\,
+	datab => \UUT_accel|iacc|Selector37~6_combout\,
+	datac => \UUT_accel|iacc|currentState.st03~q\,
+	datad => \UUT_accel|iacc|address_reg\(7),
+	combout => \UUT_accel|iacc|Selector37~7_combout\);
+
+-- Location: LCCOMB_X47_Y42_N18
+\UUT_accel|iacc|Selector37~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|Selector37~2_combout\ = (\UUT_accel|iacc|currentState.st27~q\) # ((\UUT_accel|iacc|currentState.st12~q\) # ((\UUT_accel|iacc|currentState.st28~q\) # (\UUT_accel|iacc|currentState.st11~q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111111110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.st27~q\,
+	datab => \UUT_accel|iacc|currentState.st12~q\,
+	datac => \UUT_accel|iacc|currentState.st28~q\,
+	datad => \UUT_accel|iacc|currentState.st11~q\,
+	combout => \UUT_accel|iacc|Selector37~2_combout\);
+
+-- Location: FF_X46_Y50_N15
 \UUT_accel|iacc|address_reg[1]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11352,24 +12776,24 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|address_reg\(1));
 
--- Location: LCCOMB_X49_Y42_N28
+-- Location: LCCOMB_X47_Y42_N12
 \UUT_accel|iacc|Selector37~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|Selector37~1_combout\ = (\UUT_accel|iacc|currentState.st02~q\) # ((\UUT_accel|iacc|address_reg\(1) & ((\UUT_accel|iacc|currentState.st16~q\) # (\UUT_accel|iacc|currentState.st15~q\))))
+-- \UUT_accel|iacc|Selector37~1_combout\ = (\UUT_accel|iacc|currentState.st02~q\) # ((\UUT_accel|iacc|address_reg\(1) & ((\UUT_accel|iacc|currentState.st15~q\) # (\UUT_accel|iacc|currentState.st16~q\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111001000",
+	lut_mask => "1111111011001100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st16~q\,
-	datab => \UUT_accel|iacc|address_reg\(1),
-	datac => \UUT_accel|iacc|currentState.st15~q\,
-	datad => \UUT_accel|iacc|currentState.st02~q\,
+	dataa => \UUT_accel|iacc|currentState.st15~q\,
+	datab => \UUT_accel|iacc|currentState.st02~q\,
+	datac => \UUT_accel|iacc|currentState.st16~q\,
+	datad => \UUT_accel|iacc|address_reg\(1),
 	combout => \UUT_accel|iacc|Selector37~1_combout\);
 
--- Location: LCCOMB_X46_Y42_N20
+-- Location: LCCOMB_X46_Y46_N30
 \UUT_accel|iacc|address_mux~1\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|address_mux~1_combout\ = (\UUT_accel|currentState.ST02~q\) # ((\UUT_accel|WideOr0~0_combout\ & (\UUT_accel|iacc|address_reg\(3) & !\UUT_accel|iacc|address_mux~0_combout\)))
@@ -11386,7 +12810,7 @@ PORT MAP (
 	datad => \UUT_accel|iacc|address_mux~0_combout\,
 	combout => \UUT_accel|iacc|address_mux~1_combout\);
 
--- Location: FF_X46_Y42_N21
+-- Location: FF_X46_Y46_N31
 \UUT_accel|iacc|address_reg[3]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11402,41 +12826,24 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|address_reg\(3));
 
--- Location: LCCOMB_X46_Y39_N8
-\UUT_accel|iacc|Selector37~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|Selector37~2_combout\ = (\UUT_accel|iacc|currentState.st12~q\) # ((\UUT_accel|iacc|currentState.st27~q\) # ((\UUT_accel|iacc|currentState.st28~q\) # (\UUT_accel|iacc|currentState.st11~q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111111110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st12~q\,
-	datab => \UUT_accel|iacc|currentState.st27~q\,
-	datac => \UUT_accel|iacc|currentState.st28~q\,
-	datad => \UUT_accel|iacc|currentState.st11~q\,
-	combout => \UUT_accel|iacc|Selector37~2_combout\);
-
--- Location: LCCOMB_X44_Y42_N16
+-- Location: LCCOMB_X46_Y50_N20
 \UUT_accel|WideOr4~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|WideOr4~0_combout\ = (\UUT_accel|currentState.ST07~q\) # ((\UUT_accel|currentState.ST02~q\) # ((\UUT_accel|currentState.ST04~q\) # (!\UUT_accel|currentState.ST01~q\)))
+-- \UUT_accel|WideOr4~0_combout\ = (\UUT_accel|currentState.ST04~q\) # ((\UUT_accel|currentState.ST02~q\) # ((\UUT_accel|currentState.ST07~q\) # (!\UUT_accel|currentState.ST01~q\)))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111101111",
+	lut_mask => "1111111011111111",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST07~q\,
+	dataa => \UUT_accel|currentState.ST04~q\,
 	datab => \UUT_accel|currentState.ST02~q\,
-	datac => \UUT_accel|currentState.ST01~q\,
-	datad => \UUT_accel|currentState.ST04~q\,
+	datac => \UUT_accel|currentState.ST07~q\,
+	datad => \UUT_accel|currentState.ST01~q\,
 	combout => \UUT_accel|WideOr4~0_combout\);
 
--- Location: FF_X44_Y42_N17
+-- Location: FF_X46_Y50_N21
 \UUT_accel|iacc|address_reg[0]\ : dffeas
 -- pragma translate_off
 GENERIC MAP (
@@ -11452,77 +12859,129 @@ PORT MAP (
 	devpor => ww_devpor,
 	q => \UUT_accel|iacc|address_reg\(0));
 
--- Location: LCCOMB_X49_Y42_N4
+-- Location: LCCOMB_X47_Y42_N24
 \UUT_accel|iacc|Selector37~0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
 -- \UUT_accel|iacc|Selector37~0_combout\ = (\UUT_accel|iacc|currentState.st01~q\) # ((\UUT_accel|iacc|address_reg\(0) & ((\UUT_accel|iacc|currentState.st17~q\) # (\UUT_accel|iacc|currentState.st18~q\))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111110101000",
+	lut_mask => "1111111111001000",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|address_reg\(0),
-	datab => \UUT_accel|iacc|currentState.st17~q\,
+	dataa => \UUT_accel|iacc|currentState.st17~q\,
+	datab => \UUT_accel|iacc|address_reg\(0),
 	datac => \UUT_accel|iacc|currentState.st18~q\,
 	datad => \UUT_accel|iacc|currentState.st01~q\,
 	combout => \UUT_accel|iacc|Selector37~0_combout\);
 
--- Location: LCCOMB_X46_Y39_N18
+-- Location: LCCOMB_X46_Y46_N12
 \UUT_accel|iacc|Selector37~3\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|Selector37~3_combout\ = (\UUT_accel|iacc|Selector37~1_combout\) # ((\UUT_accel|iacc|Selector37~0_combout\) # ((\UUT_accel|iacc|address_reg\(3) & \UUT_accel|iacc|Selector37~2_combout\)))
+-- \UUT_accel|iacc|Selector37~3_combout\ = (\UUT_accel|iacc|Selector37~1_combout\) # ((\UUT_accel|iacc|Selector37~0_combout\) # ((\UUT_accel|iacc|Selector37~2_combout\ & \UUT_accel|iacc|address_reg\(3))))
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111101010",
+	lut_mask => "1111111111101100",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|iacc|Selector37~1_combout\,
-	datab => \UUT_accel|iacc|address_reg\(3),
-	datac => \UUT_accel|iacc|Selector37~2_combout\,
+	dataa => \UUT_accel|iacc|Selector37~2_combout\,
+	datab => \UUT_accel|iacc|Selector37~1_combout\,
+	datac => \UUT_accel|iacc|address_reg\(3),
 	datad => \UUT_accel|iacc|Selector37~0_combout\,
 	combout => \UUT_accel|iacc|Selector37~3_combout\);
 
--- Location: LCCOMB_X44_Y42_N26
-\UUT_accel|WideOr0\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y46_N8
+\UUT_accel|iacc|Selector37~8\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|WideOr0~combout\ = (\UUT_accel|currentState.ST07~q\) # ((\UUT_accel|currentState.ST06~q\) # ((\UUT_accel|address[1]~0_combout\) # (!\UUT_accel|WideOr0~0_combout\)))
+-- \UUT_accel|iacc|Selector37~8_combout\ = ((\UUT_accel|iacc|Selector37~5_combout\) # ((\UUT_accel|iacc|Selector37~7_combout\) # (\UUT_accel|iacc|Selector37~3_combout\))) # (!\UUT_accel|iacc|WideOr1~0_combout\)
 
 -- pragma translate_off
 GENERIC MAP (
-	lut_mask => "1111111111101111",
+	lut_mask => "1111111111111101",
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	dataa => \UUT_accel|currentState.ST07~q\,
-	datab => \UUT_accel|currentState.ST06~q\,
-	datac => \UUT_accel|WideOr0~0_combout\,
-	datad => \UUT_accel|address[1]~0_combout\,
-	combout => \UUT_accel|WideOr0~combout\);
+	dataa => \UUT_accel|iacc|WideOr1~0_combout\,
+	datab => \UUT_accel|iacc|Selector37~5_combout\,
+	datac => \UUT_accel|iacc|Selector37~7_combout\,
+	datad => \UUT_accel|iacc|Selector37~3_combout\,
+	combout => \UUT_accel|iacc|Selector37~8_combout\);
 
--- Location: FF_X44_Y42_N27
-\UUT_accel|iacc|address_reg[7]\ : dffeas
+-- Location: LCCOMB_X46_Y44_N8
+\UUT_accel|iacc|WideOr0~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|WideOr0~3_combout\ = (\UUT_accel|iacc|currentState.st21~q\) # ((\UUT_accel|iacc|currentState.st15~q\) # ((\UUT_accel|iacc|currentState.st17~q\) # (\UUT_accel|iacc|currentState.st19~q\)))
+
 -- pragma translate_off
 GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
+	lut_mask => "1111111111111110",
+	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|WideOr0~combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|address_reg[7]~0_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|address_reg\(7));
+	dataa => \UUT_accel|iacc|currentState.st21~q\,
+	datab => \UUT_accel|iacc|currentState.st15~q\,
+	datac => \UUT_accel|iacc|currentState.st17~q\,
+	datad => \UUT_accel|iacc|currentState.st19~q\,
+	combout => \UUT_accel|iacc|WideOr0~3_combout\);
 
--- Location: LCCOMB_X44_Y42_N24
-\UUT_accel|WideOr1\ : fiftyfivenm_lcell_comb
+-- Location: LCCOMB_X46_Y43_N8
+\UUT_accel|iacc|WideOr0~4\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|WideOr1~combout\ = (\UUT_accel|currentState.ST02~q\) # (\UUT_accel|iacc|address_mux~0_combout\)
+-- \UUT_accel|iacc|WideOr0~4_combout\ = (\UUT_accel|iacc|currentState.st29~q\) # ((\UUT_accel|iacc|currentState.st25~q\) # ((\UUT_accel|iacc|currentState.st23~q\) # (\UUT_accel|iacc|currentState.st31~q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111111110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.st29~q\,
+	datab => \UUT_accel|iacc|currentState.st25~q\,
+	datac => \UUT_accel|iacc|currentState.st23~q\,
+	datad => \UUT_accel|iacc|currentState.st31~q\,
+	combout => \UUT_accel|iacc|WideOr0~4_combout\);
+
+-- Location: LCCOMB_X45_Y42_N12
+\UUT_accel|iacc|WideOr0~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|WideOr0~1_combout\ = (\UUT_accel|iacc|currentState.st07~q\) # ((\UUT_accel|iacc|currentState.st13~q\) # ((\UUT_accel|iacc|currentState.st05~q\) # (\UUT_accel|iacc|currentState.st09~q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111111110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.st07~q\,
+	datab => \UUT_accel|iacc|currentState.st13~q\,
+	datac => \UUT_accel|iacc|currentState.st05~q\,
+	datad => \UUT_accel|iacc|currentState.st09~q\,
+	combout => \UUT_accel|iacc|WideOr0~1_combout\);
+
+-- Location: LCCOMB_X46_Y43_N12
+\UUT_accel|iacc|WideOr0~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|WideOr0~0_combout\ = (\UUT_accel|iacc|currentState.st02~q\) # ((\UUT_accel|iacc|currentState.st03~q\) # ((\UUT_accel|iacc|currentState.st11~q\) # (\UUT_accel|iacc|currentState.st27~q\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111111110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \UUT_accel|iacc|currentState.st02~q\,
+	datab => \UUT_accel|iacc|currentState.st03~q\,
+	datac => \UUT_accel|iacc|currentState.st11~q\,
+	datad => \UUT_accel|iacc|currentState.st27~q\,
+	combout => \UUT_accel|iacc|WideOr0~0_combout\);
+
+-- Location: LCCOMB_X46_Y43_N18
+\UUT_accel|iacc|WideOr0~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \UUT_accel|iacc|WideOr0~2_combout\ = (\UUT_accel|iacc|WideOr0~1_combout\) # (\UUT_accel|iacc|WideOr0~0_combout\)
 
 -- pragma translate_off
 GENERIC MAP (
@@ -11530,179 +12989,14 @@ GENERIC MAP (
 	sum_lutc_input => "datac")
 -- pragma translate_on
 PORT MAP (
-	datac => \UUT_accel|currentState.ST02~q\,
-	datad => \UUT_accel|iacc|address_mux~0_combout\,
-	combout => \UUT_accel|WideOr1~combout\);
-
--- Location: FF_X44_Y42_N25
-\UUT_accel|iacc|address_reg[5]\ : dffeas
--- pragma translate_off
-GENERIC MAP (
-	is_wysiwyg => "true",
-	power_up => "low")
--- pragma translate_on
-PORT MAP (
-	clk => \clk50~inputclkctrl_outclk\,
-	d => \UUT_accel|WideOr1~combout\,
-	clrn => \ALT_INV_reset~input_o\,
-	ena => \UUT_accel|iacc|address_reg[7]~0_combout\,
-	devclrn => ww_devclrn,
-	devpor => ww_devpor,
-	q => \UUT_accel|iacc|address_reg\(5));
-
--- Location: LCCOMB_X46_Y42_N2
-\UUT_accel|iacc|Selector37~6\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|Selector37~6_combout\ = (\UUT_accel|iacc|address_reg\(5) & ((\UUT_accel|iacc|currentState.st07~q\) # (\UUT_accel|iacc|currentState.st08~q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111101000000000",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st07~q\,
-	datac => \UUT_accel|iacc|currentState.st08~q\,
-	datad => \UUT_accel|iacc|address_reg\(5),
-	combout => \UUT_accel|iacc|Selector37~6_combout\);
-
--- Location: LCCOMB_X46_Y39_N0
-\UUT_accel|iacc|Selector37~7\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|Selector37~7_combout\ = (\UUT_accel|iacc|Selector37~6_combout\) # ((\UUT_accel|iacc|address_reg\(7) & ((\UUT_accel|iacc|currentState.st04~q\) # (\UUT_accel|iacc|currentState.st03~q\))))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1110111011101100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|address_reg\(7),
-	datab => \UUT_accel|iacc|Selector37~6_combout\,
-	datac => \UUT_accel|iacc|currentState.st04~q\,
-	datad => \UUT_accel|iacc|currentState.st03~q\,
-	combout => \UUT_accel|iacc|Selector37~7_combout\);
-
--- Location: LCCOMB_X49_Y42_N30
-\UUT_accel|iacc|WideOr1~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|WideOr1~0_combout\ = (\UUT_accel|iacc|currentState.stIDLE~q\ & (!\UUT_accel|iacc|currentState.st35~q\ & !\UUT_accel|iacc|currentState.st00~q\))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "0000000000001010",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.stIDLE~q\,
-	datac => \UUT_accel|iacc|currentState.st35~q\,
-	datad => \UUT_accel|iacc|currentState.st00~q\,
-	combout => \UUT_accel|iacc|WideOr1~0_combout\);
-
--- Location: LCCOMB_X45_Y39_N24
-\UUT_accel|iacc|Selector37~8\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|Selector37~8_combout\ = (\UUT_accel|iacc|Selector37~5_combout\) # ((\UUT_accel|iacc|Selector37~3_combout\) # ((\UUT_accel|iacc|Selector37~7_combout\) # (!\UUT_accel|iacc|WideOr1~0_combout\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111011111111",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|Selector37~5_combout\,
-	datab => \UUT_accel|iacc|Selector37~3_combout\,
-	datac => \UUT_accel|iacc|Selector37~7_combout\,
-	datad => \UUT_accel|iacc|WideOr1~0_combout\,
-	combout => \UUT_accel|iacc|Selector37~8_combout\);
-
--- Location: LCCOMB_X46_Y40_N28
-\UUT_accel|iacc|WideOr0~0\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|WideOr0~0_combout\ = (\UUT_accel|iacc|currentState.st03~q\) # ((\UUT_accel|iacc|currentState.st11~q\) # ((\UUT_accel|iacc|currentState.st27~q\) # (\UUT_accel|iacc|currentState.st02~q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111111110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st03~q\,
-	datab => \UUT_accel|iacc|currentState.st11~q\,
-	datac => \UUT_accel|iacc|currentState.st27~q\,
-	datad => \UUT_accel|iacc|currentState.st02~q\,
-	combout => \UUT_accel|iacc|WideOr0~0_combout\);
-
--- Location: LCCOMB_X46_Y42_N24
-\UUT_accel|iacc|WideOr0~1\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|WideOr0~1_combout\ = (\UUT_accel|iacc|currentState.st09~q\) # ((\UUT_accel|iacc|currentState.st13~q\) # ((\UUT_accel|iacc|currentState.st05~q\) # (\UUT_accel|iacc|currentState.st07~q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111111110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st09~q\,
-	datab => \UUT_accel|iacc|currentState.st13~q\,
-	datac => \UUT_accel|iacc|currentState.st05~q\,
-	datad => \UUT_accel|iacc|currentState.st07~q\,
-	combout => \UUT_accel|iacc|WideOr0~1_combout\);
-
--- Location: LCCOMB_X46_Y40_N18
-\UUT_accel|iacc|WideOr0~2\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|WideOr0~2_combout\ = (\UUT_accel|iacc|WideOr0~0_combout\) # (\UUT_accel|iacc|WideOr0~1_combout\)
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111110011111100",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	datab => \UUT_accel|iacc|WideOr0~0_combout\,
 	datac => \UUT_accel|iacc|WideOr0~1_combout\,
+	datad => \UUT_accel|iacc|WideOr0~0_combout\,
 	combout => \UUT_accel|iacc|WideOr0~2_combout\);
 
--- Location: LCCOMB_X46_Y39_N6
-\UUT_accel|iacc|WideOr0~4\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|WideOr0~4_combout\ = (\UUT_accel|iacc|currentState.st25~q\) # ((\UUT_accel|iacc|currentState.st29~q\) # ((\UUT_accel|iacc|currentState.st23~q\) # (\UUT_accel|iacc|currentState.st31~q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111111110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st25~q\,
-	datab => \UUT_accel|iacc|currentState.st29~q\,
-	datac => \UUT_accel|iacc|currentState.st23~q\,
-	datad => \UUT_accel|iacc|currentState.st31~q\,
-	combout => \UUT_accel|iacc|WideOr0~4_combout\);
-
--- Location: LCCOMB_X47_Y40_N8
-\UUT_accel|iacc|WideOr0~3\ : fiftyfivenm_lcell_comb
--- Equation(s):
--- \UUT_accel|iacc|WideOr0~3_combout\ = (\UUT_accel|iacc|currentState.st17~q\) # ((\UUT_accel|iacc|currentState.st21~q\) # ((\UUT_accel|iacc|currentState.st19~q\) # (\UUT_accel|iacc|currentState.st15~q\)))
-
--- pragma translate_off
-GENERIC MAP (
-	lut_mask => "1111111111111110",
-	sum_lutc_input => "datac")
--- pragma translate_on
-PORT MAP (
-	dataa => \UUT_accel|iacc|currentState.st17~q\,
-	datab => \UUT_accel|iacc|currentState.st21~q\,
-	datac => \UUT_accel|iacc|currentState.st19~q\,
-	datad => \UUT_accel|iacc|currentState.st15~q\,
-	combout => \UUT_accel|iacc|WideOr0~3_combout\);
-
--- Location: LCCOMB_X47_Y36_N8
+-- Location: LCCOMB_X46_Y43_N14
 \UUT_accel|iacc|WideOr0\ : fiftyfivenm_lcell_comb
 -- Equation(s):
--- \UUT_accel|iacc|WideOr0~combout\ = (\UUT_accel|iacc|currentState.st33~q\) # ((\UUT_accel|iacc|WideOr0~2_combout\) # ((\UUT_accel|iacc|WideOr0~4_combout\) # (\UUT_accel|iacc|WideOr0~3_combout\)))
+-- \UUT_accel|iacc|WideOr0~combout\ = (\UUT_accel|iacc|currentState.st33~q\) # ((\UUT_accel|iacc|WideOr0~3_combout\) # ((\UUT_accel|iacc|WideOr0~4_combout\) # (\UUT_accel|iacc|WideOr0~2_combout\)))
 
 -- pragma translate_off
 GENERIC MAP (
@@ -11711,10 +13005,694 @@ GENERIC MAP (
 -- pragma translate_on
 PORT MAP (
 	dataa => \UUT_accel|iacc|currentState.st33~q\,
-	datab => \UUT_accel|iacc|WideOr0~2_combout\,
+	datab => \UUT_accel|iacc|WideOr0~3_combout\,
 	datac => \UUT_accel|iacc|WideOr0~4_combout\,
-	datad => \UUT_accel|iacc|WideOr0~3_combout\,
+	datad => \UUT_accel|iacc|WideOr0~2_combout\,
 	combout => \UUT_accel|iacc|WideOr0~combout\);
+
+-- Location: LCCOMB_X45_Y39_N8
+\score[0]~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[0]~7_combout\ = score(0) $ (((!\mux~1_combout\ & (!\LessThan3~20_combout\ & !\LessThan1~18_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011100001",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \mux~1_combout\,
+	datab => \LessThan3~20_combout\,
+	datac => score(0),
+	datad => \LessThan1~18_combout\,
+	combout => \score[0]~7_combout\);
+
+-- Location: FF_X45_Y39_N9
+\score[0]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[0]~7_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(0));
+
+-- Location: LCCOMB_X52_Y43_N30
+\ch0_reg[0]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \ch0_reg[0]~0_combout\ = (\LessThan0~0_combout\ & ((timer_sec(0)))) # (!\LessThan0~0_combout\ & (score(0)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101001010000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \LessThan0~0_combout\,
+	datac => score(0),
+	datad => timer_sec(0),
+	combout => \ch0_reg[0]~0_combout\);
+
+-- Location: LCCOMB_X45_Y39_N14
+\score[1]~8\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[1]~8_combout\ = (score(0) & (score(1) $ (VCC))) # (!score(0) & (score(1) & VCC))
+-- \score[1]~9\ = CARRY((score(0) & score(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0110011010001000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => score(0),
+	datab => score(1),
+	datad => VCC,
+	combout => \score[1]~8_combout\,
+	cout => \score[1]~9\);
+
+-- Location: LCCOMB_X46_Y39_N4
+\mux~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \mux~2_combout\ = (\mux~0_combout\) # (((!\Add8~8_combout\ & \LessThan3~18_combout\)) # (!\LessThan0~0_combout\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1011111110101111",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \mux~0_combout\,
+	datab => \Add8~8_combout\,
+	datac => \LessThan0~0_combout\,
+	datad => \LessThan3~18_combout\,
+	combout => \mux~2_combout\);
+
+-- Location: LCCOMB_X46_Y39_N2
+\mux~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \mux~3_combout\ = (\mux~2_combout\) # (\LessThan4~18_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111111111110000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datac => \mux~2_combout\,
+	datad => \LessThan4~18_combout\,
+	combout => \mux~3_combout\);
+
+-- Location: LCCOMB_X45_Y39_N12
+\mux~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \mux~4_combout\ = (!\LessThan2~18_combout\ & (!\mux~3_combout\ & ((\Add7~2_combout\) # (!\LessThan1~16_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000000001011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \Add7~2_combout\,
+	datab => \LessThan1~16_combout\,
+	datac => \LessThan2~18_combout\,
+	datad => \mux~3_combout\,
+	combout => \mux~4_combout\);
+
+-- Location: FF_X45_Y39_N15
+\score[1]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[1]~8_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \mux~4_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(1));
+
+-- Location: LCCOMB_X52_Y43_N16
+\ch0_reg[1]~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \ch0_reg[1]~3_combout\ = (\LessThan0~0_combout\ & ((timer_sec(1)))) # (!\LessThan0~0_combout\ & (score(1)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101001010000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \LessThan0~0_combout\,
+	datac => score(1),
+	datad => timer_sec(1),
+	combout => \ch0_reg[1]~3_combout\);
+
+-- Location: LCCOMB_X45_Y39_N16
+\score[2]~10\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[2]~10_combout\ = (score(2) & (!\score[1]~9\)) # (!score(2) & ((\score[1]~9\) # (GND)))
+-- \score[2]~11\ = CARRY((!\score[1]~9\) # (!score(2)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => score(2),
+	datad => VCC,
+	cin => \score[1]~9\,
+	combout => \score[2]~10_combout\,
+	cout => \score[2]~11\);
+
+-- Location: FF_X45_Y39_N17
+\score[2]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[2]~10_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \mux~4_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(2));
+
+-- Location: LCCOMB_X45_Y39_N18
+\score[3]~12\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[3]~12_combout\ = (score(3) & (\score[2]~11\ $ (GND))) # (!score(3) & (!\score[2]~11\ & VCC))
+-- \score[3]~13\ = CARRY((score(3) & !\score[2]~11\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100001100001100",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => score(3),
+	datad => VCC,
+	cin => \score[2]~11\,
+	combout => \score[3]~12_combout\,
+	cout => \score[3]~13\);
+
+-- Location: FF_X45_Y39_N19
+\score[3]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[3]~12_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \mux~4_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(3));
+
+-- Location: LCCOMB_X52_Y43_N0
+\ch0_reg[3]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \ch0_reg[3]~1_combout\ = (\LessThan0~0_combout\ & ((timer_sec(3)))) # (!\LessThan0~0_combout\ & (score(3)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101001010000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \LessThan0~0_combout\,
+	datac => score(3),
+	datad => timer_sec(3),
+	combout => \ch0_reg[3]~1_combout\);
+
+-- Location: LCCOMB_X52_Y43_N14
+\ch0_reg[2]~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \ch0_reg[2]~2_combout\ = (\LessThan0~0_combout\ & ((timer_sec(2)))) # (!\LessThan0~0_combout\ & (score(2)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => score(2),
+	datac => timer_sec(2),
+	datad => \LessThan0~0_combout\,
+	combout => \ch0_reg[2]~2_combout\);
+
+-- Location: LCCOMB_X60_Y50_N12
+\iaff|hex0[0]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex0[0]~0_combout\ = (\ch0_reg[3]~1_combout\ & (\ch0_reg[0]~0_combout\ & (\ch0_reg[1]~3_combout\ $ (\ch0_reg[2]~2_combout\)))) # (!\ch0_reg[3]~1_combout\ & (!\ch0_reg[1]~3_combout\ & (\ch0_reg[0]~0_combout\ $ (\ch0_reg[2]~2_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0010000110000010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch0_reg[0]~0_combout\,
+	datab => \ch0_reg[1]~3_combout\,
+	datac => \ch0_reg[3]~1_combout\,
+	datad => \ch0_reg[2]~2_combout\,
+	combout => \iaff|hex0[0]~0_combout\);
+
+-- Location: LCCOMB_X60_Y50_N18
+\iaff|hex0[1]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex0[1]~1_combout\ = (\ch0_reg[1]~3_combout\ & ((\ch0_reg[0]~0_combout\ & (\ch0_reg[3]~1_combout\)) # (!\ch0_reg[0]~0_combout\ & ((\ch0_reg[2]~2_combout\))))) # (!\ch0_reg[1]~3_combout\ & (\ch0_reg[2]~2_combout\ & (\ch0_reg[0]~0_combout\ $ 
+-- (\ch0_reg[3]~1_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1101011010000000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch0_reg[0]~0_combout\,
+	datab => \ch0_reg[1]~3_combout\,
+	datac => \ch0_reg[3]~1_combout\,
+	datad => \ch0_reg[2]~2_combout\,
+	combout => \iaff|hex0[1]~1_combout\);
+
+-- Location: LCCOMB_X60_Y50_N16
+\iaff|hex0[2]~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex0[2]~2_combout\ = (\ch0_reg[3]~1_combout\ & (\ch0_reg[2]~2_combout\ & ((\ch0_reg[1]~3_combout\) # (!\ch0_reg[0]~0_combout\)))) # (!\ch0_reg[3]~1_combout\ & (!\ch0_reg[0]~0_combout\ & (\ch0_reg[1]~3_combout\ & !\ch0_reg[2]~2_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1101000000000100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch0_reg[0]~0_combout\,
+	datab => \ch0_reg[1]~3_combout\,
+	datac => \ch0_reg[3]~1_combout\,
+	datad => \ch0_reg[2]~2_combout\,
+	combout => \iaff|hex0[2]~2_combout\);
+
+-- Location: LCCOMB_X60_Y50_N10
+\iaff|hex0[3]~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex0[3]~3_combout\ = (\ch0_reg[1]~3_combout\ & ((\ch0_reg[0]~0_combout\ & ((\ch0_reg[2]~2_combout\))) # (!\ch0_reg[0]~0_combout\ & (\ch0_reg[3]~1_combout\ & !\ch0_reg[2]~2_combout\)))) # (!\ch0_reg[1]~3_combout\ & (!\ch0_reg[3]~1_combout\ & 
+-- (\ch0_reg[0]~0_combout\ $ (\ch0_reg[2]~2_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1000100101000010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch0_reg[0]~0_combout\,
+	datab => \ch0_reg[1]~3_combout\,
+	datac => \ch0_reg[3]~1_combout\,
+	datad => \ch0_reg[2]~2_combout\,
+	combout => \iaff|hex0[3]~3_combout\);
+
+-- Location: LCCOMB_X60_Y50_N4
+\iaff|hex0[4]~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex0[4]~4_combout\ = (\ch0_reg[1]~3_combout\ & (\ch0_reg[0]~0_combout\ & (!\ch0_reg[3]~1_combout\))) # (!\ch0_reg[1]~3_combout\ & ((\ch0_reg[2]~2_combout\ & ((!\ch0_reg[3]~1_combout\))) # (!\ch0_reg[2]~2_combout\ & (\ch0_reg[0]~0_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000101100101010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch0_reg[0]~0_combout\,
+	datab => \ch0_reg[1]~3_combout\,
+	datac => \ch0_reg[3]~1_combout\,
+	datad => \ch0_reg[2]~2_combout\,
+	combout => \iaff|hex0[4]~4_combout\);
+
+-- Location: LCCOMB_X60_Y50_N22
+\iaff|hex0[5]~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex0[5]~5_combout\ = (\ch0_reg[0]~0_combout\ & (\ch0_reg[3]~1_combout\ $ (((\ch0_reg[1]~3_combout\) # (!\ch0_reg[2]~2_combout\))))) # (!\ch0_reg[0]~0_combout\ & (\ch0_reg[1]~3_combout\ & (!\ch0_reg[3]~1_combout\ & !\ch0_reg[2]~2_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0010100000001110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch0_reg[0]~0_combout\,
+	datab => \ch0_reg[1]~3_combout\,
+	datac => \ch0_reg[3]~1_combout\,
+	datad => \ch0_reg[2]~2_combout\,
+	combout => \iaff|hex0[5]~5_combout\);
+
+-- Location: LCCOMB_X60_Y50_N8
+\iaff|hex0[6]~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex0[6]~6_combout\ = (\ch0_reg[0]~0_combout\ & ((\ch0_reg[3]~1_combout\) # (\ch0_reg[1]~3_combout\ $ (\ch0_reg[2]~2_combout\)))) # (!\ch0_reg[0]~0_combout\ & ((\ch0_reg[1]~3_combout\) # (\ch0_reg[3]~1_combout\ $ (\ch0_reg[2]~2_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1110011111111100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch0_reg[0]~0_combout\,
+	datab => \ch0_reg[1]~3_combout\,
+	datac => \ch0_reg[3]~1_combout\,
+	datad => \ch0_reg[2]~2_combout\,
+	combout => \iaff|hex0[6]~6_combout\);
+
+-- Location: LCCOMB_X45_Y39_N20
+\score[4]~14\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[4]~14_combout\ = (score(4) & (!\score[3]~13\)) # (!score(4) & ((\score[3]~13\) # (GND)))
+-- \score[4]~15\ = CARRY((!\score[3]~13\) # (!score(4)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0101101001011111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => score(4),
+	datad => VCC,
+	cin => \score[3]~13\,
+	combout => \score[4]~14_combout\,
+	cout => \score[4]~15\);
+
+-- Location: FF_X45_Y39_N21
+\score[4]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[4]~14_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \mux~4_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(4));
+
+-- Location: LCCOMB_X52_Y43_N2
+\ch1_reg[0]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \ch1_reg[0]~0_combout\ = (\LessThan0~0_combout\ & ((timer_sec(4)))) # (!\LessThan0~0_combout\ & (score(4)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111000011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => score(4),
+	datac => timer_sec(4),
+	datad => \LessThan0~0_combout\,
+	combout => \ch1_reg[0]~0_combout\);
+
+-- Location: LCCOMB_X45_Y39_N22
+\score[5]~16\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[5]~16_combout\ = (score(5) & (\score[4]~15\ $ (GND))) # (!score(5) & (!\score[4]~15\ & VCC))
+-- \score[5]~17\ = CARRY((score(5) & !\score[4]~15\))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010100001010",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => score(5),
+	datad => VCC,
+	cin => \score[4]~15\,
+	combout => \score[5]~16_combout\,
+	cout => \score[5]~17\);
+
+-- Location: FF_X45_Y39_N23
+\score[5]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[5]~16_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \mux~4_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(5));
+
+-- Location: LCCOMB_X45_Y39_N24
+\score[6]~18\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[6]~18_combout\ = (score(6) & (!\score[5]~17\)) # (!score(6) & ((\score[5]~17\) # (GND)))
+-- \score[6]~19\ = CARRY((!\score[5]~17\) # (!score(6)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0011110000111111",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	datab => score(6),
+	datad => VCC,
+	cin => \score[5]~17\,
+	combout => \score[6]~18_combout\,
+	cout => \score[6]~19\);
+
+-- Location: FF_X45_Y39_N25
+\score[6]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[6]~18_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \mux~4_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(6));
+
+-- Location: LCCOMB_X61_Y49_N18
+\ch1_reg[2]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \ch1_reg[2]~1_combout\ = (score(6) & !\LessThan0~0_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => score(6),
+	datad => \LessThan0~0_combout\,
+	combout => \ch1_reg[2]~1_combout\);
+
+-- Location: LCCOMB_X52_Y43_N8
+\ch1_reg[1]~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \ch1_reg[1]~2_combout\ = (\LessThan0~0_combout\ & ((timer_sec(5)))) # (!\LessThan0~0_combout\ & (score(5)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1111101001010000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \LessThan0~0_combout\,
+	datac => score(5),
+	datad => timer_sec(5),
+	combout => \ch1_reg[1]~2_combout\);
+
+-- Location: LCCOMB_X45_Y39_N26
+\score[7]~20\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \score[7]~20_combout\ = score(7) $ (!\score[6]~19\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1010010110100101",
+	sum_lutc_input => "cin")
+-- pragma translate_on
+PORT MAP (
+	dataa => score(7),
+	cin => \score[6]~19\,
+	combout => \score[7]~20_combout\);
+
+-- Location: FF_X45_Y39_N27
+\score[7]\ : dffeas
+-- pragma translate_off
+GENERIC MAP (
+	is_wysiwyg => "true",
+	power_up => "low")
+-- pragma translate_on
+PORT MAP (
+	clk => \clk50~inputclkctrl_outclk\,
+	d => \score[7]~20_combout\,
+	clrn => \ALT_INV_reset~input_o\,
+	ena => \mux~4_combout\,
+	devclrn => ww_devclrn,
+	devpor => ww_devpor,
+	q => score(7));
+
+-- Location: LCCOMB_X61_Y49_N20
+\iaff|hex1[0]~0\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[0]~0_combout\ = (score(7) & !\LessThan0~0_combout\)
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000000011001100",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	datab => score(7),
+	datad => \LessThan0~0_combout\,
+	combout => \iaff|hex1[0]~0_combout\);
+
+-- Location: LCCOMB_X61_Y49_N16
+\iaff|hex1[0]~1\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[0]~1_combout\ = (\ch1_reg[2]~1_combout\ & (!\ch1_reg[1]~2_combout\ & (\ch1_reg[0]~0_combout\ $ (!\iaff|hex1[0]~0_combout\)))) # (!\ch1_reg[2]~1_combout\ & (\ch1_reg[0]~0_combout\ & (\ch1_reg[1]~2_combout\ $ (!\iaff|hex1[0]~0_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0010100000000110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch1_reg[0]~0_combout\,
+	datab => \ch1_reg[2]~1_combout\,
+	datac => \ch1_reg[1]~2_combout\,
+	datad => \iaff|hex1[0]~0_combout\,
+	combout => \iaff|hex1[0]~1_combout\);
+
+-- Location: LCCOMB_X61_Y49_N10
+\iaff|hex1[1]~2\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[1]~2_combout\ = (\ch1_reg[1]~2_combout\ & ((\ch1_reg[0]~0_combout\ & ((\iaff|hex1[0]~0_combout\))) # (!\ch1_reg[0]~0_combout\ & (\ch1_reg[2]~1_combout\)))) # (!\ch1_reg[1]~2_combout\ & (\ch1_reg[2]~1_combout\ & (\ch1_reg[0]~0_combout\ $ 
+-- (\iaff|hex1[0]~0_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1110010001001000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch1_reg[0]~0_combout\,
+	datab => \ch1_reg[2]~1_combout\,
+	datac => \ch1_reg[1]~2_combout\,
+	datad => \iaff|hex1[0]~0_combout\,
+	combout => \iaff|hex1[1]~2_combout\);
+
+-- Location: LCCOMB_X61_Y49_N28
+\iaff|hex1[2]~3\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[2]~3_combout\ = (\ch1_reg[2]~1_combout\ & (\iaff|hex1[0]~0_combout\ & ((\ch1_reg[1]~2_combout\) # (!\ch1_reg[0]~0_combout\)))) # (!\ch1_reg[2]~1_combout\ & (!\ch1_reg[0]~0_combout\ & (\ch1_reg[1]~2_combout\ & !\iaff|hex1[0]~0_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1100010000010000",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch1_reg[0]~0_combout\,
+	datab => \ch1_reg[2]~1_combout\,
+	datac => \ch1_reg[1]~2_combout\,
+	datad => \iaff|hex1[0]~0_combout\,
+	combout => \iaff|hex1[2]~3_combout\);
+
+-- Location: LCCOMB_X61_Y49_N6
+\iaff|hex1[3]~4\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[3]~4_combout\ = (\ch1_reg[1]~2_combout\ & ((\ch1_reg[0]~0_combout\ & (\ch1_reg[2]~1_combout\)) # (!\ch1_reg[0]~0_combout\ & (!\ch1_reg[2]~1_combout\ & \iaff|hex1[0]~0_combout\)))) # (!\ch1_reg[1]~2_combout\ & (!\iaff|hex1[0]~0_combout\ & 
+-- (\ch1_reg[0]~0_combout\ $ (\ch1_reg[2]~1_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "1001000010000110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch1_reg[0]~0_combout\,
+	datab => \ch1_reg[2]~1_combout\,
+	datac => \ch1_reg[1]~2_combout\,
+	datad => \iaff|hex1[0]~0_combout\,
+	combout => \iaff|hex1[3]~4_combout\);
+
+-- Location: LCCOMB_X61_Y49_N12
+\iaff|hex1[4]~5\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[4]~5_combout\ = (\ch1_reg[1]~2_combout\ & (\ch1_reg[0]~0_combout\ & ((!\iaff|hex1[0]~0_combout\)))) # (!\ch1_reg[1]~2_combout\ & ((\ch1_reg[2]~1_combout\ & ((!\iaff|hex1[0]~0_combout\))) # (!\ch1_reg[2]~1_combout\ & (\ch1_reg[0]~0_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000001010101110",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch1_reg[0]~0_combout\,
+	datab => \ch1_reg[2]~1_combout\,
+	datac => \ch1_reg[1]~2_combout\,
+	datad => \iaff|hex1[0]~0_combout\,
+	combout => \iaff|hex1[4]~5_combout\);
+
+-- Location: LCCOMB_X61_Y49_N22
+\iaff|hex1[5]~6\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[5]~6_combout\ = (\ch1_reg[0]~0_combout\ & (\iaff|hex1[0]~0_combout\ $ (((\ch1_reg[1]~2_combout\) # (!\ch1_reg[2]~1_combout\))))) # (!\ch1_reg[0]~0_combout\ & (!\ch1_reg[2]~1_combout\ & (\ch1_reg[1]~2_combout\ & !\iaff|hex1[0]~0_combout\)))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000100010110010",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch1_reg[0]~0_combout\,
+	datab => \ch1_reg[2]~1_combout\,
+	datac => \ch1_reg[1]~2_combout\,
+	datad => \iaff|hex1[0]~0_combout\,
+	combout => \iaff|hex1[5]~6_combout\);
+
+-- Location: LCCOMB_X61_Y49_N4
+\iaff|hex1[6]~7\ : fiftyfivenm_lcell_comb
+-- Equation(s):
+-- \iaff|hex1[6]~7_combout\ = (\ch1_reg[0]~0_combout\ & (!\iaff|hex1[0]~0_combout\ & (\ch1_reg[2]~1_combout\ $ (!\ch1_reg[1]~2_combout\)))) # (!\ch1_reg[0]~0_combout\ & (!\ch1_reg[1]~2_combout\ & (\ch1_reg[2]~1_combout\ $ (!\iaff|hex1[0]~0_combout\))))
+
+-- pragma translate_off
+GENERIC MAP (
+	lut_mask => "0000010010000011",
+	sum_lutc_input => "datac")
+-- pragma translate_on
+PORT MAP (
+	dataa => \ch1_reg[0]~0_combout\,
+	datab => \ch1_reg[2]~1_combout\,
+	datac => \ch1_reg[1]~2_combout\,
+	datad => \iaff|hex1[0]~0_combout\,
+	combout => \iaff|hex1[6]~7_combout\);
 
 -- Location: IOIBUF_X51_Y54_N22
 \swiX~input\ : fiftyfivenm_io_ibuf
